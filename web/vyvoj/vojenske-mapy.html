@@ -1,0 +1,59 @@
+<!doctype html><html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vojenské mapy Pozořic · Pozořice v čase</title>
+<style>*{box-sizing:border-box}body{max-width:65rem;margin:0 auto;background:#faf8f1;color:#252e29;padding:1.5rem clamp(1rem,4vw,3rem) 4rem;font:1rem/1.55 system-ui,sans-serif}a{color:#245943;text-underline-offset:3px}h1,h2{font-family:Georgia,serif;line-height:1.2}h1{font-size:clamp(2rem,5vw,3.6rem);margin-bottom:.4em}nav{display:flex;gap:.7rem;flex-wrap:wrap}nav a{padding:.4em .75em;border:1px solid #abb6a7;border-radius:.25em}section{margin-top:2.4rem;border-top:1px solid #bec6b7;padding-top:.7rem}img{width:auto;max-width:100%;height:auto;max-height:80vh;display:block;cursor:zoom-in}.credit{font-size:.9rem;color:#444e46}p{max-width:75ch}</style>
+<main><a href="./">← Pozořice v čase</a><h1>Vojenské mapy Pozořic a okolí</h1><p>Klepnutím na výřez otevřete mapu v plném rozlišení.</p>
+<section id="porovnani" aria-labelledby="compare-title">
+<h2 id="compare-title">Vojenské mapy v čase</h2>
+<label for="blend">Období <strong id="visible-year">1805</strong></label>
+<input id="blend" type="range" min="0" max="400" value="0" aria-valuetext="1805">
+<div class="year-marks" aria-hidden="true"><span>1805</span><span>1879</span><span>1914</span><span>1942</span><span>1945</span></div>
+<svg id="comparison" viewBox="70 485 980 575" role="img" aria-label="Vojenská mapa 1805"><image data-year="1805" href="maps/vojenske-1805.webp" width="1454" height="735" transform="matrix(1.3954736 0.0146098 -0.4109741 1.626354 -312.629827 436.0293727)" opacity="1"/>
+<image data-year="1879" href="maps/vojenske-1879.webp" width="1136" height="1168" transform="matrix(0.9923693 0.0042047 -0.009754 0.9998408 55.0614207 -9.9590758)" opacity="0"/>
+<image data-year="1914" href="maps/vojenske-1914.webp" width="1136" height="1120" transform="matrix(0.9886731 -0.0066612 0.0101425 0.9933795 14.3899484 -1.832842)" opacity="0"/>
+<image data-year="1942" href="maps/vojenske-1942.webp" width="1448" height="1504" transform="matrix(0.987214 0.0010485 -0.0097701 1.0025866 -271.0579799 -394.6654824)" opacity="0"/>
+<image data-year="1945" href="maps/vojenske-1945.webp" width="1136" height="1184" transform="matrix(1.0 0.0 0.0 1.0 0.0 0.0)" opacity="0"/></svg>
+<p class="credit">Plán bitvy z roku 1805 má schematickou kresbu. List z roku 1942 zachycuje hranice obcí.</p>
+</section>
+<style>
+#porovnani{margin:1rem 0 2rem}#visible-year{margin-left:.4em}#blend{display:block;width:100%;margin:.5rem 0 0;accent-color:#245943}
+.year-marks{display:flex;justify-content:space-between;font-size:.85rem;margin-bottom:.6rem;font-variant-numeric:tabular-nums}
+#comparison{display:block;width:100%;height:auto;background:#eae6d9}
+</style>
+<script>
+(() => {
+  const slider = document.getElementById('blend');
+  const label = document.getElementById('visible-year');
+  const map = document.getElementById('comparison');
+  const layers = [...map.querySelectorAll('image')];
+  function render() {
+    const position = Number(slider.value);
+    const index = Math.floor(position / 100);
+    const next = Math.min(index + 1, layers.length - 1);
+    // Each 100-step interval holds the first and last maps for 20 steps each.
+    const mix = Math.max(0, Math.min(1, (position % 100 - 20) / 60));
+    layers.forEach((layer, i) => {
+      const opacity = i === index ? 1 : i === next ? mix : 0;
+      layer.setAttribute('opacity', opacity);
+    });
+    const firstYear = layers[index].dataset.year;
+    const nextYear = layers[next].dataset.year;
+    const caption = mix === 0 ? firstYear : mix === 1 ? nextYear : firstYear + ' → ' + nextYear;
+    label.textContent = caption;
+    slider.setAttribute('aria-valuetext', caption);
+    map.setAttribute('aria-label', 'Vojenské mapy · ' + caption);
+  }
+  slider.addEventListener('input', render);
+  render();
+})();
+</script>
+<nav aria-label="Rok mapy"><a href="#rok-1805">1805</a><a href="#rok-1879">1879</a><a href="#rok-1914">1914</a><a href="#rok-1942">1942</a><a href="#rok-1945">1945</a></nav><section id="rok-1805"><h2>1805 · Bitva u Slavkova</h2><p>Pozořice najdete jako Posoritz u horního okraje. Jižně od obce jsou barevně zakreslené sestavy vojsk pro bitvu 2. prosince 1805.</p>
+<a href="maps/vojenske-1805.webp" aria-label="Zvětšit výřez mapy pro rok 1805"><img src="maps/vojenske-1805.webp" width="1454" height="735" alt="Bitva u Slavkova na historickém mapovém výřezu" loading="lazy"></a>
+<p class="credit">A. H. de Jomini, tabule VI, Brusel 1841. ETH-Bibliothek Zürich, Rar 9613. Public Domain Mark. <a href="https://www.e-rara.ch/zut/content/pageview/13700501">Celý mapový list ↗</a></p></section><section id="rok-1879"><h2>1879 · Pozořice a Jezera</h2><p>Na brněnském listu třetího vojenského mapování je vidět zástavba pod lesem a síť cest spojujících Pozořice s okolními obcemi.</p>
+<a href="maps/vojenske-1879.webp" aria-label="Zvětšit výřez mapy pro rok 1879"><img src="maps/vojenske-1879.webp" width="1136" height="1168" alt="Pozořice a Jezera na historickém mapovém výřezu" loading="lazy"></a>
+<p class="credit">Brünn, 1 : 75 000. Historický ústav AV ČR, digitální sbírka Chartae Antiquae. <a href="https://www.chartae-antiquae.cz/cs/maps/70605">Celý mapový list ↗</a></p></section><section id="rok-1914"><h2>1914 · Obec a pozořická pošta</h2><p>Pozořice jsou označené jako Posoritz, Jezera jako Jesera. Na jihovýchodě výřezu je u hlavní silnice zvlášť popsaná Posoritzer Post.</p>
+<a href="maps/vojenske-1914.webp" aria-label="Zvětšit výřez mapy pro rok 1914"><img src="maps/vojenske-1914.webp" width="1136" height="1120" alt="Obec a pozořická pošta na historickém mapovém výřezu" loading="lazy"></a>
+<p class="credit">Brünn, zóna 9, sloupec XV, 1 : 75 000. Národní technické muzeum, digitální sbírka Chartae Antiquae. <a href="https://www.chartae-antiquae.cz/cs/maps/76512">Celý mapový list ↗</a></p></section><section id="rok-1942"><h2>1942 · Hranice obcí za protektorátu</h2><p>Dvojjazyčné názvy a hranice ukazují, jak na sebe navazovala území Pozořic, Mokré, Hostěnic a Kovalovic.</p>
+<a href="maps/vojenske-1942.webp" aria-label="Zvětšit výřez mapy pro rok 1942"><img src="maps/vojenske-1942.webp" width="1448" height="1504" alt="Hranice obcí za protektorátu na historickém mapovém výřezu" loading="lazy"></a>
+<p class="credit">Karte der Gemeindegrenzen, list 4357 Brünn, 1 : 75 000. Historický ústav AV ČR, digitální sbírka Chartae Antiquae. <a href="https://www.chartae-antiquae.cz/cs/maps/83180">Celý mapový list ↗</a></p></section><section id="rok-1945"><h2>1945 · Pozořice na brněnském listu</h2><p>Na topografické mapě lze sledovat silnici mezi Pozořicemi a Sivicemi, okraj lesa nad Jezerami i polohu Pozořické Pošty.</p>
+<a href="maps/vojenske-1945.webp" aria-label="Zvětšit výřez mapy pro rok 1945"><img src="maps/vojenske-1945.webp" width="1136" height="1184" alt="Pozořice na brněnském listu na historickém mapovém výřezu" loading="lazy"></a>
+<p class="credit">Brno, list 4357, prozatímní vydání, 1 : 75 000. Národní technické muzeum, digitální sbírka Chartae Antiquae. <a href="https://www.chartae-antiquae.cz/cs/maps/75399">Celý mapový list ↗</a></p></section><aside><h2>Další prameny</h2><p><a href="https://vilemwalter.cz/mapabrna/">Vojenské mapy Brna a okolí z let 1835–1872</a> · <a href="https://www.oldmapsonline.org/cs/maps/a91d44ed-e942-5656-beb4-04367b6e6e6c">Slavkovsko na listu 4358/1 z roku 1944</a> · <a href="https://siluvky.cz/wp-content/uploads/2020/06/zpravodaj_38_4_duben_2002.pdf">Přehled bojů o Brno v roce 1945</a></p></aside></main></html>

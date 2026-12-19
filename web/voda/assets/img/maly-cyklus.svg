@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="t d">
+  <title id="t">Malý vodní cyklus v povodí Roketnice</title>
+  <desc id="d">Schéma: les na severu zadržuje déšť a sytí prameny, potok teče přes Jezera a Pozořice do polí na jihu. Kde je voda zadržena v lese, tůních a mokřadech, vypařuje se zpět a padá jako místní déšť. Kde steče drenáží a zatrubněním, odchází z území bez užitku.</desc>
+  <rect width="640" height="260" fill="#fbfaf6"/>
+  <!-- terén -->
+  <path d="M0 200 L0 110 Q90 70 180 90 Q260 108 330 130 Q440 160 640 185 L640 200 Z" fill="#dfe8d3"/>
+  <path d="M0 200 L0 125 Q80 95 170 105 Q240 115 300 140 Q420 175 640 195 L640 200 Z" fill="#c9d8b5"/>
+  <!-- les -->
+  <g fill="#3d6b3a">
+    <path d="M30 118 l10 -22 l10 22 z M55 112 l10 -22 l10 22 z M80 116 l10 -22 l10 22 z M105 112 l10 -22 l10 22 z M130 118 l10 -22 l10 22 z M155 116 l10 -22 l10 22 z M180 122 l10 -22 l10 22 z"/>
+  </g>
+  <text x="40" y="150" font-family="system-ui, sans-serif" font-size="12" fill="#2d4f2b">les (69 % katastru)</text>
+  <!-- osada a městys -->
+  <g fill="#8a7a60"><rect x="250" y="128" width="12" height="10"/><path d="M248 128 l8 -8 l8 8 z"/><rect x="268" y="132" width="12" height="10"/><path d="M266 132 l8 -8 l8 8 z"/></g>
+  <text x="240" y="160" font-family="system-ui, sans-serif" font-size="12" fill="#1f2a2e">Jezera</text>
+  <g fill="#8a7a60"><rect x="340" y="150" width="14" height="12"/><path d="M338 150 l9 -9 l9 9 z"/><rect x="360" y="154" width="14" height="12"/><path d="M358 154 l9 -9 l9 9 z"/><rect x="380" y="158" width="14" height="12"/><path d="M378 158 l9 -9 l9 9 z"/></g>
+  <text x="340" y="186" font-family="system-ui, sans-serif" font-size="12" fill="#1f2a2e">Pozořice</text>
+  <!-- pole -->
+  <g stroke="#b8782a" stroke-width="1" opacity=".6"><path d="M470 186 l160 8 M470 192 l160 8 M470 198 l160 8"/></g>
+  <text x="520" y="222" font-family="system-ui, sans-serif" font-size="12" fill="#7a4f16">pole, drenáže</text>
+  <!-- potok -->
+  <path d="M120 125 Q200 130 250 140 Q300 150 330 165 Q400 180 470 190 Q560 198 640 205" stroke="#2b6f9e" stroke-width="3" fill="none"/>
+  <text x="140" y="140" font-family="system-ui, sans-serif" font-size="12" fill="#1d4f72">Roketnice</text>
+  <!-- tůně / mokřad -->
+  <ellipse cx="210" cy="136" rx="12" ry="4" fill="#5a9fd0"/>
+  <ellipse cx="300" cy="152" rx="12" ry="4" fill="#5a9fd0"/>
+  <!-- cyklus šipky -->
+  <g fill="none" stroke="#2b6f9e" stroke-width="2" stroke-linecap="round">
+    <path d="M210 128 C205 90 150 60 100 70" stroke-dasharray="4 4"/>
+    <path d="M100 70 l8 -4 M100 70 l9 3"/>
+    <path d="M60 80 c0 10 -6 14 -6 22" opacity=".7"/>
+  </g>
+  <text x="130" y="56" font-family="system-ui, sans-serif" font-size="12" fill="#1d4f72">výpar → místní déšť</text>
+  <!-- odtok -->
+  <g fill="none" stroke="#b8782a" stroke-width="2" stroke-linecap="round">
+    <path d="M560 200 l60 8" stroke-dasharray="4 4"/>
+    <path d="M620 208 l-8 -6 M620 208 l-9 3"/>
+  </g>
+  <text x="520" y="245" font-family="system-ui, sans-serif" font-size="12" fill="#7a4f16">odtok bez užitku</text>
+</svg>

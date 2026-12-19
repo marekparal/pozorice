@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#eef0e7">
+  <title>Okolí kostela ve 3D · Pozořice v čase</title>
+  <link rel="stylesheet" href="maketa/pohled.css?v=2">
+  <script defer src="../3D/three.min.js"></script>
+  <script defer src="../3D/OrbitControls.js"></script>
+  <script defer src="maketa/geometrie.js?v=1"></script>
+  <script defer src="maketa/pohled.js?v=4"></script>
+</head>
+<body>
+  <header><a href="./">← Pozořice v čase</a><a href="maketa-obec.html">Barevná maketa celé obce →</a><a id="town" href="../3D/">Celá obec ve 3D ↗</a></header>
+  <main>
+    <section class="intro">
+      <h1>Okolí kostela <i>v čase</i></h1>
+      <p>Kostel Nanebevzetí Panny Marie a okolní ulice ve stejném výřezu napříč dvěma staletími.</p>
+    </section>
+    <section class="model" aria-label="Prostorový model okolí kostela">
+      <div class="topbar">
+        <div class="years" role="group" aria-label="Období"><button data-year="1826" aria-pressed="false">1826</button><button data-year="1953" aria-pressed="false">1953</button><button data-year="2024" aria-pressed="true">2024</button></div>
+        <div class="modes" role="group" aria-label="Pohled"><button type="button" data-mode="model" aria-pressed="true">3D maketa</button><button type="button" data-mode="plan" aria-pressed="false">Schéma shora</button></div>
+        <button id="home" type="button" hidden>Obnovit pohled</button>
+      </div>
+      <div id="view"><img id="underlay" src="maketa/2024.webp" alt="Mapový podklad okolí kostela shora"><img id="plan" hidden alt="Schematické půdorysy okolí kostela při pohledu shora"><p id="status" role="status">Připravuji 3D model…</p></div>
+      <div class="bottom"><span id="gesture">Výřez 376 × 336 m</span><label id="option" hidden><input type="checkbox" id="detail" checked> <span id="optionText">Koruny stromů</span></label></div>
+    </section>
+    <section class="caption" aria-live="polite" aria-atomic="true"><h2 id="title">Zahrady kolem kostela</h2><p id="note">Současné tvary domů na podkladu z roku 2024. Poloha a velikost korun jsou odvozené z ortofota a výšky povrchu.</p></section>
+    <p id="allPlans" hidden><a href="./">Domy v čase · schéma a časová osa celé obce →</a></p>
+    <details><summary>Podklady a přesnost modelu</summary>
+      <p>Všechna období leží na dnešním reliéfu. Barevnost domů a korun je ilustrativní. Zobrazeny jsou stavby, které se celé vejdou do výřezu.</p>
+      <p><b>1826.</b> Půdorysy jsou obkreslené ze stabilního katastru. Přepínač umožňuje položit půdorysy naplocho, nebo je zvednout na jednotných 6 m. Dobové výšky a tvary střech v těchto podkladech chybějí.</p>
+      <p><b>1953.</b> Letecký snímek zachycuje i zaniklé stavby a dobovou zeleň. Do prostoru vystupují jen dochované domy s evidovaným rokem dokončení nejpozději 1953. Mají tvar ze současného modelu a datace je u části domů přibližná.</p>
+      <p><b>2024.</b> Pod dnešním modelem je barevně upravené ortofoto ze 17. června 2024. Domy s evidovaným pozdějším dokončením jsou vynechány. U nedatovaných staveb není jejich tehdejší přítomnost ověřena. Koruny jsou schematické, jejich barvy neurčují druh stromu.</p>
+      <p>Podklady ČÚZK, RÚIAN a místní atlas Pozořic. Současná síť cest © <a href="https://www.openstreetmap.org/copyright">přispěvatelé OpenStreetMap, ODbL 1.0</a>. Historická ortofotomapa © CENIA 2010 a © GEODIS BRNO, spol. s r.o. 2010. Podkladové letecké snímky poskytl VGHMÚř Dobruška, © MO ČR 2009. Výřez a tónování podle <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </details>
+    <noscript><p>Pro otáčení modelu a přepínání období povolte JavaScript.</p></noscript>
+  </main>
+</body>
+</html>

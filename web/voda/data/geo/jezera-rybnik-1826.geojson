@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "name": "Vodní parcela na Jezerách v roce 1826",
+  "podklad": {
+    "soubor": "assets/img/jezera-1826-otisk.webp",
+    "meze": [
+      [
+        49.215744448435906,
+        16.795044384792394
+      ],
+      [
+        49.21818543800882,
+        16.801116996113045
+      ]
+    ],
+    "zdroj": "Císařské povinné otisky ČÚZK, georeferencovaná mozaika JMK"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.7980179,
+              49.2169372
+            ],
+            [
+              16.7979706,
+              49.2167507
+            ],
+            [
+              16.7981406,
+              49.2167234
+            ],
+            [
+              16.7981803,
+              49.2169685
+            ],
+            [
+              16.7980179,
+              49.2169372
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcela_1826": 70,
+        "rok": 1826,
+        "obec_1826": "Jezera (Jesera)",
+        "plocha_m2_priblizne": 290,
+        "zdroj": "Císařský otisk stabilního katastru v měřítku 1 : 2 880. Ruční překreslení čtyř rohů vodní parcely z georeferencované mozaiky JMK.",
+        "zdroj_url": "https://mapy.jmk.cz/geoportal/DATA/MAPOVE-SLUZBY.aspx",
+        "kontrola": "Indikační skica Jezera 1826, Moravský zemský archiv v Brně. Na II. vojenském mapování nelze samostatně odečíst obrys.",
+        "skica_url": "https://www.mza.cz/indikacniskici/skica/detail/MOR091318260",
+        "presnost": "Orientační poloha historické parcely. Plocha je vypočtena z překresleného obrysu."
+      }
+    }
+  ]
+}

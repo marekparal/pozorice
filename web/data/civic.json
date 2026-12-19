@@ -1,0 +1,308 @@
+{
+    "schemaVersion": 1,
+    "checkedAt": "2026-11-06",
+    "author": "",
+    "coverage": {
+        "from": "2026-05-12",
+        "to": "2026-10-13",
+        "documents": [
+            {
+                "id": "rm-1",
+                "date": "2026-10-13",
+                "body": "rada",
+                "label": "20. schůze rady",
+                "url": "https://pozorice.cz/files/pozorice/gallery/8291/6ad8c0a3ce830_Vypis-usneseni-20.RM-13.10.2026.pdf",
+                "sha256": "d04168241ae76ce3814c7131451812ab8701250d328e6b685f31bc13f01ac979"
+            },
+            {
+                "id": "rm-2",
+                "date": "2026-09-22",
+                "body": "rada",
+                "label": "19. schůze rady",
+                "url": "https://pozorice.cz/files/pozorice/gallery/8291/6ac5f213e815b_Vypis-usneseni-19.RM-22.9.2026.pdf",
+                "sha256": "ca48de9faec17eeab788294d845595227321d4ac27f294bbf60d08d995e4522a"
+            },
+            {
+                "id": "rm-3",
+                "date": "2026-09-10",
+                "body": "rada",
+                "label": "18. schůze rady",
+                "url": "https://pozorice.cz/files/pozorice/gallery/8291/6ac5f2139d612_Vypis-usneseni-18.RM-10.9.2026.pdf",
+                "sha256": "e1af1f0fd7e66834fa24e2102677278f91bcce3c63851a1673dd31253c07b0cd"
+            },
+            {
+                "id": "zm-1",
+                "date": "2026-09-29",
+                "body": "zastupitelstvo",
+                "label": "28. zasedání zastupitelstva",
+                "url": "https://pozorice.cz/files/pozorice/gallery/8293/6ac8a7283edd7_Vypis-usneseni-28.ZM-29.9.2026.pdf",
+                "sha256": "f8ac5c401bb6f6d17d51425a7a8490629d205059a58475e96b368109c072303f"
+            },
+            {
+                "id": "zm-2",
+                "date": "2026-06-24",
+                "body": "zastupitelstvo",
+                "label": "27. zasedání zastupitelstva",
+                "url": "https://pozorice.cz/files/pozorice/gallery/8293/6a47b1cf14221_Vypis-usneseni-27.ZM-24.06.2026.pdf",
+                "sha256": "2a7f8c45f1186acc92c6d48c03c652ac384a7fecb7cf8c79b6067d54aa309e29"
+            },
+            {
+                "id": "zm-3",
+                "date": "2026-05-12",
+                "body": "zastupitelstvo",
+                "label": "26. zasedání zastupitelstva",
+                "url": "https://pozorice.cz/files/pozorice/gallery/8293/6a47b1af2d7b8_Vypis-usneseni-26.zasedani-ZM-ze-dne-12.05.2026.pdf",
+                "sha256": "d28f0e08296c3d0acdcd1b794031ea40304fe59a34ed46f3a72ba6acfb4d7f83"
+            }
+        ]
+    },
+    "buildings": [
+        {
+            "id": 24216631,
+            "name": "Základní škola Pozořice",
+            "note": "Značka je u hlavní budovy U Školy 386; zprávy se týkají školního projektu, nikoli přesného rozsahu staveniště."
+        },
+        {
+            "id": 24215686,
+            "name": "Dělnický dům",
+            "note": "Horní Kopec 291."
+        },
+        {
+            "id": 24212938,
+            "name": "Úřad městyse Pozořice",
+            "note": "Na Městečku 14. Zobrazuje se jen zpráva o budově, nikoli všechny úkony městyse."
+        }
+    ],
+    "events": [
+        {
+            "id": "dd-telekomunikace-20261013",
+            "date": "2026-10-13",
+            "body": "rada",
+            "buildings": [
+                24215686
+            ],
+            "title": "Prodloužení nájmu podkroví a střechy",
+            "summary": "Rada schválila prodloužení nájmu prostor pro elektronické komunikace společnosti CETIN do 31. května 2036. Výpis dokládá rozhodnutí rady, nikoli následný podpis smlouvy.",
+            "status": "schvaleno",
+            "resolution": null,
+            "sources": [
+                {
+                    "document": "rm-1",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8291/6ad8c0a3ce830_Vypis-usneseni-20.RM-13.10.2026.pdf#page=1",
+                    "page": 1,
+                    "sha256": "d04168241ae76ce3814c7131451812ab8701250d328e6b685f31bc13f01ac979",
+                    "excerpt": "prodloužení Nájemní smlouvy k užívání prostor",
+                    "label": "20. schůze rady · str. 1"
+                }
+            ]
+        },
+        {
+            "id": "dd-austerlitz-20261013",
+            "date": "2026-10-13",
+            "body": "rada",
+            "buildings": [
+                24215686
+            ],
+            "title": "Ubytování účastníků Austerlitz 2026",
+            "summary": "Rada schválila nájem Dělnického domu pro ubytování účastníků historických vojsk od 27. do 29. listopadu 2026, nejvýše pro 150 osob. Jde o schválený budoucí pobyt.",
+            "status": "schvaleno",
+            "resolution": null,
+            "sources": [
+                {
+                    "document": "rm-1",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8291/6ad8c0a3ce830_Vypis-usneseni-20.RM-13.10.2026.pdf#page=1",
+                    "page": 1,
+                    "sha256": "d04168241ae76ce3814c7131451812ab8701250d328e6b685f31bc13f01ac979",
+                    "excerpt": "za účelem ubytování příslušníků historických vojsk",
+                    "label": "20. schůze rady · str. 1"
+                }
+            ],
+            "eventFrom": "2026-11-27",
+            "eventTo": "2026-11-29"
+        },
+        {
+            "id": "dd-restaurace-20261013",
+            "date": "2026-10-13",
+            "body": "rada",
+            "buildings": [
+                24215686
+            ],
+            "title": "Vícepráce v restauraci",
+            "summary": "Rada schválila vícepráce související s restaurací na Dělnickém domě od Keller technology za 120 216 Kč bez DPH. Výpis neuvádí, zda už byly práce dokončeny.",
+            "status": "schvaleno",
+            "resolution": null,
+            "sources": [
+                {
+                    "document": "rm-1",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8291/6ad8c0a3ce830_Vypis-usneseni-20.RM-13.10.2026.pdf#page=1",
+                    "page": 1,
+                    "sha256": "d04168241ae76ce3814c7131451812ab8701250d328e6b685f31bc13f01ac979",
+                    "excerpt": "vícepráce spojené s restaurací na DD",
+                    "label": "20. schůze rady · str. 1"
+                }
+            ]
+        },
+        {
+            "id": "zs-dodatek4-20260929",
+            "date": "2026-09-29",
+            "body": "zastupitelstvo",
+            "buildings": [
+                24216631
+            ],
+            "title": "Škola: schválen dodatek č. 4",
+            "summary": "Zastupitelstvo schválilo dodatek ke smlouvě na rozšíření a modernizaci základní školy. Kvůli vícepracím a méněpracím uvádí novou smluvní cenu 300 616 863,46 Kč bez DPH. Nejde o potvrzení dokončení stavby.",
+            "status": "schvaleno",
+            "resolution": "238/ZM/4-2026",
+            "sources": [
+                {
+                    "document": "zm-1",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8293/6ac8a7283edd7_Vypis-usneseni-28.ZM-29.9.2026.pdf#page=1",
+                    "page": 1,
+                    "sha256": "f8ac5c401bb6f6d17d51425a7a8490629d205059a58475e96b368109c072303f",
+                    "excerpt": "schvaluje Dodatek č. 4",
+                    "label": "28. zasedání zastupitelstva · str. 1"
+                }
+            ],
+            "related": [
+                "zs-dodatek3-20260624"
+            ]
+        },
+        {
+            "id": "zs-program-20260922",
+            "date": "2026-09-22",
+            "body": "rada",
+            "buildings": [
+                24216631
+            ],
+            "title": "Dodatek ke škole zařazen na jednání",
+            "summary": "Rada schválila program zastupitelstva na 29. září, včetně dodatku č. 4 k modernizaci školy. Toto rozhodnutí je pouze zařazením na program; schválení dodatku dokládá až následné zastupitelstvo.",
+            "status": "program",
+            "resolution": null,
+            "sources": [
+                {
+                    "document": "rm-2",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8291/6ac5f213e815b_Vypis-usneseni-19.RM-22.9.2026.pdf#page=2",
+                    "page": 2,
+                    "sha256": "ca48de9faec17eeab788294d845595227321d4ac27f294bbf60d08d995e4522a",
+                    "excerpt": "Dodatek č. 4 ke Smlouvě o dílo",
+                    "label": "19. schůze rady · str. 2"
+                }
+            ],
+            "related": [
+                "zs-dodatek4-20260929"
+            ]
+        },
+        {
+            "id": "zs-avt-20260910",
+            "date": "2026-09-10",
+            "body": "rada",
+            "buildings": [
+                24216631
+            ],
+            "title": "Vybavení velké učebny",
+            "summary": "Rada souhlasila s výběrem dodavatele AVT vybavení pro velkou učebnu v rámci modernizace školy a schválila kupní smlouvu s AV MEDIA SYSTEMS. Cena dodávky činí 164 439 Kč včetně DPH.",
+            "status": "schvaleno",
+            "resolution": "Kupní smlouva 18/2026/SoD/St",
+            "sources": [
+                {
+                    "document": "rm-3",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8291/6ac5f2139d612_Vypis-usneseni-18.RM-10.9.2026.pdf#page=1",
+                    "page": 1,
+                    "sha256": "e1af1f0fd7e66834fa24e2102677278f91bcce3c63851a1673dd31253c07b0cd",
+                    "excerpt": "celková cena dodávky vč. DPH činí 164 439 Kč.",
+                    "label": "18. schůze rady · str. 1"
+                }
+            ]
+        },
+        {
+            "id": "zs-dodatek3-20260624",
+            "date": "2026-06-24",
+            "body": "zastupitelstvo",
+            "buildings": [
+                24216631
+            ],
+            "title": "Nahrazení květnového usnesení ke škole",
+            "summary": "Zastupitelstvo zrušilo usnesení 220/ZM/2-2026 a schválilo nové znění dodatku č. 3. Uvádí cenu 297 789 913,07 Kč bez DPH, změnu rozdělení etapy B a posun dokončení etapy A. V září následoval dodatek č. 4.",
+            "status": "schvaleno",
+            "resolution": "231/ZM/3-2026",
+            "sources": [
+                {
+                    "document": "zm-2",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8293/6a47b1cf14221_Vypis-usneseni-27.ZM-24.06.2026.pdf#page=1",
+                    "page": 1,
+                    "sha256": "2a7f8c45f1186acc92c6d48c03c652ac384a7fecb7cf8c79b6067d54aa309e29",
+                    "excerpt": "revokuje usnesení č. 220/ZM/2-",
+                    "label": "27. zasedání zastupitelstva · str. 1"
+                },
+                {
+                    "document": "zm-2",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8293/6a47b1cf14221_Vypis-usneseni-27.ZM-24.06.2026.pdf#page=2",
+                    "page": 2,
+                    "sha256": "2a7f8c45f1186acc92c6d48c03c652ac384a7fecb7cf8c79b6067d54aa309e29",
+                    "excerpt": "297 789 913,07 Kč bez DPH",
+                    "label": "27. zasedání zastupitelstva · str. 2"
+                }
+            ],
+            "related": [
+                "zs-dodatek4-20260929",
+                "zs-puvodni-20260512"
+            ]
+        },
+        {
+            "id": "zs-puvodni-20260512",
+            "date": "2026-05-12",
+            "body": "zastupitelstvo",
+            "buildings": [
+                24216631
+            ],
+            "title": "Původní znění dodatku č. 3 — nahrazeno",
+            "summary": "Květnové schválení dodatku č. 3 uvádělo cenu 295 923 605,69 Kč bez DPH. Usnesení bylo 24. června výslovně zrušeno a nahrazeno. Zůstává zde jako součást historie rozhodování.",
+            "status": "nahrazeno",
+            "resolution": "220/ZM/2-2026",
+            "sources": [
+                {
+                    "document": "zm-3",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8293/6a47b1af2d7b8_Vypis-usneseni-26.zasedani-ZM-ze-dne-12.05.2026.pdf#page=1",
+                    "page": 1,
+                    "sha256": "d28f0e08296c3d0acdcd1b794031ea40304fe59a34ed46f3a72ba6acfb4d7f83",
+                    "excerpt": "schvaluje Dodatek č. 3",
+                    "label": "26. zasedání zastupitelstva · str. 1"
+                },
+                {
+                    "document": "zm-2",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8293/6a47b1cf14221_Vypis-usneseni-27.ZM-24.06.2026.pdf#page=1",
+                    "page": 1,
+                    "sha256": "2a7f8c45f1186acc92c6d48c03c652ac384a7fecb7cf8c79b6067d54aa309e29",
+                    "excerpt": "revokuje usnesení č. 220/ZM/2-",
+                    "label": "27. zasedání zastupitelstva · str. 1"
+                }
+            ],
+            "related": [
+                "zs-dodatek3-20260624"
+            ]
+        },
+        {
+            "id": "fve-20260512",
+            "date": "2026-05-12",
+            "body": "zastupitelstvo",
+            "buildings": [
+                24212938,
+                24215686
+            ],
+            "title": "Příprava výběru dodavatele fotovoltaiky",
+            "summary": "Zastupitelstvo vzalo na vědomí projekt FVE a pověřilo místostarostu zajištěním výběrového řízení. Zpráva se týká radnice, Dělnického domu i MŠ. Konkrétní pracoviště MŠ výpis neurčuje, proto je v mapě neoznačujeme. Instalaci ani její dokončení toto usnesení nepotvrzuje.",
+            "status": "priprava",
+            "resolution": "224/ZM/2-2026",
+            "sources": [
+                {
+                    "document": "zm-3",
+                    "url": "https://pozorice.cz/files/pozorice/gallery/8293/6a47b1af2d7b8_Vypis-usneseni-26.zasedani-ZM-ze-dne-12.05.2026.pdf#page=3",
+                    "page": 3,
+                    "sha256": "d28f0e08296c3d0acdcd1b794031ea40304fe59a34ed46f3a72ba6acfb4d7f83",
+                    "excerpt": "radnice Pozořice, MŠ Pozořice, Dělnický dům.",
+                    "label": "26. zasedání zastupitelstva · str. 3"
+                }
+            ]
+        }
+    ]
+}

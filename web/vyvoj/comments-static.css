@@ -1,0 +1,7 @@
+/* Komentáře jen ke čtení (comments.js nad ../data/comments.json). */
+#atlasComments .static-comments{display:flex;flex-direction:column;gap:10px}
+#atlasComments .static-comment{background:#fffef9;border:1px solid #acb8a6;border-radius:6px;padding:10px 12px}
+#atlasComments .static-comment p{margin:0}
+#atlasComments .static-comment__meta{font-size:12px;font-weight:650;color:#506452;margin-bottom:4px!important}
+#atlasComments .static-comment__text{white-space:pre-wrap}
+#atlasComments .static-comments__empty,#atlasComments .static-comments__note{margin:0;font-size:13px;color:#506452}

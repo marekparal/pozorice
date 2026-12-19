@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-labelledby="t d">
+  <title id="t">Schematický řez lesní přibližovací linkou upravenou metodou jáma–hráz–jáma</title>
+  <desc id="d">Podélný řez svahem: zhutněná linka je rozdělena na jámy asi 3 × 2 × 1,5 m, mezi nimi zůstává 0,7 až 1,5 m původní linky jako hrázka. Déšť se zachytí v jámách a vsakuje do podloží místo toho, aby stekl po lince dolů.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4f7"/><stop offset="1" stop-color="#fbfaf6"/></linearGradient>
+    <pattern id="soil" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#c9b08a"/><circle cx="2" cy="3" r="1" fill="#a98a5e"/><circle cx="6" cy="6" r=".8" fill="#a98a5e"/></pattern>
+  </defs>
+  <rect width="640" height="220" fill="url(#sky)"/>
+  <!-- původní linka (přerušovaně) -->
+  <path d="M20 60 L620 150" stroke="#8a7a60" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <text x="26" y="52" font-family="system-ui, sans-serif" font-size="12" fill="#6b5e48">původní zhutněná linka (odvádí vodu)</text>
+  <!-- svah s jámami -->
+  <path d="M0 220 L0 70 L20 60
+    L80 69 L80 110 L150 120 L150 80
+    L185 85
+    L245 94 L245 135 L315 145 L315 105
+    L350 110
+    L410 119 L410 160 L480 170 L480 130
+    L515 135
+    L620 150 L640 153 L640 220 Z" fill="url(#soil)" stroke="#8a7a60" stroke-width="2"/>
+  <!-- voda v jámách -->
+  <path d="M80 92 L80 110 L150 120 L150 102 Z" fill="#5a9fd0" opacity=".85"/>
+  <path d="M245 118 L245 135 L315 145 L315 128 Z" fill="#5a9fd0" opacity=".85"/>
+  <path d="M410 143 L410 160 L480 170 L480 153 Z" fill="#5a9fd0" opacity=".85"/>
+  <!-- vsak -->
+  <g stroke="#2b6f9e" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M100 125 v18 M125 128 v18 M265 150 v18 M290 153 v18 M430 175 v18 M455 178 v18"/>
+    <path d="M96 143 l4 6 l4 -6 M121 146 l4 6 l4 -6 M261 168 l4 6 l4 -6 M286 171 l4 6 l4 -6 M426 193 l4 6 l4 -6 M451 196 l4 6 l4 -6"/>
+  </g>
+  <!-- popisky -->
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#1f2a2e">
+    <text x="88" y="86">jáma 3 × 2 × 1,5 m</text>
+    <text x="160" y="76">hrázka 0,7–1,5 m</text>
+    <text x="100" y="168" fill="#1d4f72">vsak</text>
+    <text x="520" y="128">spád svahu →</text>
+  </g>
+  <!-- déšť -->
+  <g stroke="#2b6f9e" stroke-width="1.5" stroke-linecap="round" opacity=".7">
+    <path d="M300 20 l-4 12 M330 14 l-4 12 M360 24 l-4 12 M390 16 l-4 12 M420 26 l-4 12 M450 18 l-4 12"/>
+  </g>
+</svg>

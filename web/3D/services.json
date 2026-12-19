@@ -1,0 +1,719 @@
+{
+  "author": "",
+  "checked": "2026-11-06",
+  "timezone": "Europe/Prague",
+  "maxAgeDays": 90,
+  "groups": [
+    {
+      "id": "zdravotni",
+      "name": "Zdravotní středisko",
+      "address": "V Zámku 7, Pozořice",
+      "building": 24212865
+    },
+    {
+      "id": "radnice",
+      "name": "Pošta a knihovna",
+      "address": "Na Městečku 14, Pozořice",
+      "building": 24212938
+    },
+    {
+      "id": "hruska",
+      "name": "Potraviny Hruška",
+      "address": "Na Městečku ev. č. 57, Pozořice",
+      "building": 30297389
+    },
+    {
+      "id": "obchody",
+      "name": "Pekařství a lékárna",
+      "address": "Na Městečku 56, Pozořice",
+      "building": 24213357
+    },
+    {
+      "id": "delnak",
+      "name": "Dělnický dům",
+      "address": "Horní Kopec 291, Pozořice",
+      "building": 24215686
+    }
+  ],
+  "items": [
+    {
+      "id": "blazkova",
+      "name": "MUDr. Anna Blažková · praktický lékař",
+      "group": "zdravotni",
+      "category": "Lékaři",
+      "phones": [
+        "+420544226099",
+        "+420607684541"
+      ],
+      "week": [
+        [
+          [
+            "06:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "13:00"
+          ]
+        ],
+        [],
+        []
+      ],
+      "sources": [
+        {
+          "label": "Ordinace – ordinační doba",
+          "url": "https://www.lekarpozorice.cz/provoz-ordinace/"
+        },
+        {
+          "label": "Ordinace – kontakty",
+          "url": "https://www.lekarpozorice.cz/kontakt/"
+        },
+        {
+          "label": "Aktuální změny",
+          "url": "https://www.lekarpozorice.cz/aktualne/"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "email": "ordinace@lekarpozorice.cz",
+      "note": "Objednaní mají přednost. V úterý před 9:00 jen po domluvě. Odběry Po, St–Pá 6:30–9:00. Případnou nepřítomnost ověřte v aktualitách ordinace."
+    },
+    {
+      "id": "kopackova",
+      "name": "MUDr. Ivana Kopáčková · praktický lékař",
+      "group": "zdravotni",
+      "category": "Lékaři",
+      "phones": [
+        "+420544250340",
+        "+420736712873"
+      ],
+      "week": [
+        [
+          [
+            "07:00",
+            "13:00"
+          ],
+          [
+            "13:00",
+            "16:00",
+            "Pro objednané"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ],
+          [
+            "17:00",
+            "18:00",
+            "Pro objednané"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        [],
+        []
+      ],
+      "sources": [
+        {
+          "label": "Obec Hostěnice – zdravotní středisko",
+          "url": "https://www.hostenice.cz/zdravotni-stredisko-pozorice"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "note": "Rozpis převzat z webu obce Hostěnice. Objednání a případné změny ověřte telefonicky."
+    },
+    {
+      "id": "kovalikova",
+      "name": "MUDr. Miriama Kovalíková · pediatrie",
+      "group": "zdravotni",
+      "category": "Lékaři",
+      "phones": [
+        "+420544226157"
+      ],
+      "week": [
+        [
+          [
+            "12:00",
+            "16:00",
+            "Ambulance"
+          ],
+          [
+            "16:00",
+            "18:00",
+            "Pro objednané"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "08:00",
+            "Odběry"
+          ],
+          [
+            "08:00",
+            "10:30",
+            "Ambulance"
+          ],
+          [
+            "10:30",
+            "12:00",
+            "Pro objednané"
+          ],
+          [
+            "12:00",
+            "15:00",
+            "Poradna"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "08:00",
+            "Odběry"
+          ],
+          [
+            "08:00",
+            "10:30",
+            "Ambulance"
+          ],
+          [
+            "10:30",
+            "12:00",
+            "Pro objednané"
+          ],
+          [
+            "12:00",
+            "15:00",
+            "Poradna"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "08:00",
+            "Odběry"
+          ],
+          [
+            "08:00",
+            "10:30",
+            "Ambulance"
+          ],
+          [
+            "10:30",
+            "12:00",
+            "Pro objednané"
+          ],
+          [
+            "12:00",
+            "15:00",
+            "Poradna"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "08:00",
+            "Odběry"
+          ],
+          [
+            "08:00",
+            "11:00",
+            "Ambulance"
+          ],
+          [
+            "11:00",
+            "12:00",
+            "Pro objednané"
+          ]
+        ],
+        [],
+        []
+      ],
+      "sources": [
+        {
+          "label": "MediClinic – ordinace Pozořice",
+          "url": "https://www.mediclinic.cz/lekar/pozorice-kovalikova"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "email": "detske1-Pozorice@ordinace.mediclinic.cz",
+      "note": "Pacienti se objednávají na konkrétní čas. Rozlišujte ambulanci, odběry a poradnu."
+    },
+    {
+      "id": "reskova",
+      "name": "MUDr. Monika Rešková · interna",
+      "group": "zdravotni",
+      "category": "Lékaři",
+      "phones": [
+        "+420544251006"
+      ],
+      "week": [
+        [],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "sources": [
+        {
+          "label": "Obec Hostěnice – zdravotní středisko",
+          "url": "https://www.hostenice.cz/zdravotni-stredisko-pozorice"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "note": "Dle webu obce ordinuje v Pozořicích v úterý. Před návštěvou se objednejte."
+    },
+    {
+      "id": "zubari",
+      "name": "ZUOP · zubní ordinace",
+      "group": "zdravotni",
+      "category": "Lékaři",
+      "phones": [
+        "+420544226108"
+      ],
+      "week": [
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "13:00"
+          ]
+        ],
+        [],
+        []
+      ],
+      "sources": [
+        {
+          "label": "Firmy.cz – ZUOP",
+          "url": "https://www.firmy.cz/detail/12931462-zuop-pozorice.html"
+        },
+        {
+          "label": "Web ordinace",
+          "url": "https://www.zubaripozorice.cz/"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "email": "info@zubaripozorice.cz",
+      "note": "Rozpis z katalogu Firmy.cz; web ordinace při kontrole neodpovídal. Návštěva po objednání. Dentální hygiena má vlastní rozpis, zde není zahrnuta. Katalog používá také adresu Holubická 7 – zdravotní středisko."
+    },
+    {
+      "id": "posta",
+      "name": "Česká pošta · Pozořice 66407",
+      "group": "radnice",
+      "category": "Pošta",
+      "phones": [
+        "+420954266407"
+      ],
+      "week": [
+        [
+          [
+            "10:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        [],
+        []
+      ],
+      "sources": [
+        {
+          "label": "Česká pošta – detail pobočky",
+          "url": "https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/66407"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "note": "Respektována polední přestávka. Krátkodobá omezení se nemusejí projevit ani na webu pošty."
+    },
+    {
+      "id": "knihovna",
+      "name": "Místní knihovna Pozořice",
+      "group": "radnice",
+      "category": "Knihovna",
+      "phones": [
+        "+420544226260"
+      ],
+      "week": [
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "08:00",
+            "11:00"
+          ]
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Městys Pozořice – knihovna",
+          "url": "https://pozorice.cz/default/default/8882_knihovna-pozorice"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "email": "mkpozorice@seznam.cz"
+    },
+    {
+      "id": "hruska",
+      "name": "Potraviny Hruška",
+      "group": "hruska",
+      "category": "Obchody",
+      "phones": [
+        "+420544250201"
+      ],
+      "week": [
+        [
+          [
+            "05:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        null
+      ],
+      "sources": [
+        {
+          "label": "Firmy.cz – Hruška Pozořice",
+          "url": "https://www.firmy.cz/detail/12841752-hruska-pozorice.html"
+        },
+        {
+          "label": "Živéobce – Hruška Pozořice",
+          "url": "https://www.ziveobce.cz/potraviny-hruska_f1110370"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "note": "Nedělní hodiny se rozcházejí: Firmy.cz 7:00–18:00, Živéobce 7:00–14:00. V neděli proto stav neodhadujeme; ověřte telefonicky."
+    },
+    {
+      "id": "pekarna",
+      "name": "Kulhánek & Drápal · pekařství",
+      "group": "obchody",
+      "category": "Obchody",
+      "phones": [
+        "+420601089902"
+      ],
+      "week": [
+        [
+          [
+            "06:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "18:00"
+          ]
+        ],
+        [],
+        []
+      ],
+      "sources": [
+        {
+          "label": "Pekárna – seznam vlastních prodejen",
+          "url": "https://kulhanek-drapal.cz/prodejny"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {}
+    },
+    {
+      "id": "lekarna",
+      "name": "Lékárna Pozořice",
+      "group": "obchody",
+      "category": "Lékárna",
+      "phones": [
+        "+420544226328",
+        "+420731486563"
+      ],
+      "week": [
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        [],
+        []
+      ],
+      "sources": [
+        {
+          "label": "Moje lékárna – Pozořice",
+          "url": "https://www.mojelekarna.cz/lekarny/lekarna-pozorice"
+        },
+        {
+          "label": "Vaše lékárny – Na Městečku",
+          "url": "https://www.vase-lekarny.cz/pobocka/lekarna-na-mestecku"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "email": "lekarna.pozorice@seznam.cz",
+      "note": "Použit rozpis lékárenských sítí; starší obecní a katalogové přehledy uvádějí jiné hodiny."
+    },
+    {
+      "id": "delnak",
+      "name": "Restaurace Dělnický dům",
+      "group": "delnak",
+      "category": "Restaurace",
+      "phones": [
+        "+420602481185"
+      ],
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dělnický dům – oficiální web",
+          "url": "https://delnickydumpozorice.cz/"
+        }
+      ],
+      "checked": "2026-11-06",
+      "exceptions": {},
+      "email": "tvrhem@seznam.cz",
+      "note": "Jde o otevírací dobu restaurace; výdej jídel může končit dříve."
+    }
+  ]
+}

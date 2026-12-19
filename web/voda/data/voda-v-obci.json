@@ -1,0 +1,91 @@
+{
+ "zdroj": "OpenStreetMap (Overpass), stav 2026-11-17",
+ "predpoklady": {
+  "srazky_mm_rok": 550,
+  "soucinitel_strechy": 0.9,
+  "soucinitel_cesty": 0.8,
+  "sirky_m": {
+   "secondary": 6.5,
+   "tertiary": 6.0,
+   "residential": 5.0,
+   "living_street": 5.0,
+   "unclassified": 5.0,
+   "service": 3.5,
+   "track": 3.0,
+   "cycleway": 3.0,
+   "footway": 1.8,
+   "steps": 1.8
+  }
+ },
+ "katastr_m2": {
+  "stav": "2026-11-17",
+  "celkem": 15487755,
+  "les": 10746282,
+  "orna": 2773735,
+  "zahrady": 736627,
+  "zastavena_plocha_a_nadvori": 347145,
+  "silnice": 126892,
+  "ostatni_komunikace": 252202,
+  "vodni_plochy": 27048,
+  "budov_v_katastru": 1034
+ },
+ "strechy": {
+  "pocet": 1097,
+  "ha": 13.18,
+  "median_m2": 103
+ },
+ "zpevnene": {
+  "ha": 13.83,
+  "ha_zastavba": 7.08,
+  "tridy": {
+   "silnice III. třídy": {
+    "km": 2.94,
+    "km_zastavba": 2.56,
+    "ha": 1.76,
+    "ha_zastavba": 1.54
+   },
+   "místní ulice": {
+    "km": 5.24,
+    "km_zastavba": 5.0,
+    "ha": 2.62,
+    "ha_zastavba": 2.5
+   },
+   "chodníky a pěšiny": {
+    "km": 1.54,
+    "km_zastavba": 1.3,
+    "ha": 0.28,
+    "ha_zastavba": 0.23
+   },
+   "účelové a příjezdové cesty": {
+    "km": 1.43,
+    "km_zastavba": 1.16,
+    "ha": 0.5,
+    "ha_zastavba": 0.41
+   },
+   "silnice II. třídy": {
+    "km": 8.24,
+    "km_zastavba": 2.82,
+    "ha": 5.36,
+    "ha_zastavba": 1.83
+   },
+   "zpevněné polní a lesní cesty": {
+    "km": 8.63,
+    "km_zastavba": 0.85,
+    "ha": 2.59,
+    "ha_zastavba": 0.25
+   },
+   "cyklostezky": {
+    "km": 1.33,
+    "km_zastavba": 0.0,
+    "ha": 0.4,
+    "ha_zastavba": 0.0
+   },
+   "parkoviště": {
+    "km": 0,
+    "km_zastavba": 0,
+    "ha": 0.32,
+    "ha_zastavba": 0.32
+   }
+  }
+ }
+}

@@ -1,0 +1,96 @@
+/* Keep the map at a stable size when the reader opens a tool. */
+body.map-led {--atlas-nav-height:48px;--ml-ink:#203f37;--ml-paper:#faf9f2;--ml-edge:#cbd2c2;--ml-dock:36px;overflow:hidden}
+body.map-led > main {display:block;height:calc(100dvh - var(--atlas-nav-height));min-height:0}
+body.map-led main > .viewer {position:relative;display:flex;flex-flow:column nowrap;height:100%;min-height:0;padding:0;overflow:hidden}
+body.map-led .viewer > #viewport {flex:1 1 0;height:auto;min-height:0;width:100%;border:0;border-radius:0;box-shadow:none}
+body.map-led #atlasNavigation {padding:0 clamp(8px,2vw,28px);gap:6px;border-bottom:1px solid var(--ml-edge);box-shadow:none;background:var(--ml-paper)}
+body.map-led #atlasNavigation .atlas-nav-primary {margin-right:auto;gap:16px}
+body.map-led #atlasNavigation .brand {font:600 clamp(16px,2vw,22px)/1 Georgia,serif;letter-spacing:-.035em;color:var(--ml-ink)}
+.ml-actions,.ml-dock,.ml-button,.ml-panel-heading {display:flex;align-items:center}
+.ml-actions {gap:3px}
+body.map-led .ml-button {gap:7px;justify-content:center;min-height:36px;flex-shrink:0;border:1px solid transparent;border-radius:7px;background:transparent;color:var(--ml-ink);padding:6px 10px;font:650 13px/1.2 system-ui,sans-serif;cursor:pointer}
+.map-led .ml-button svg {display:block;flex:none}
+.map-led .ml-button:hover,.map-led .ml-button[aria-expanded=true]{background:#e6ecdf}
+.map-led .ml-button:focus-visible,.ml-panel button:focus-visible,.ml-sites summary:focus-visible,.ml-dock input:focus-visible {outline:2px solid #a9662e;outline-offset:-2px}
+.map-led #atlasNavToggle {height:35px;min-height:35px;margin-left:4px;padding:5px 9px}
+.ml-dock {height:var(--ml-dock);flex:0 0 var(--ml-dock);gap:3px;padding:0 clamp(8px,2vw,30px);background:var(--ml-paper);border-top:1px solid var(--ml-edge);color:var(--ml-ink)}
+.map-led .ml-panel {position:fixed;z-index:1200;box-sizing:border-box;max-height:calc(100dvh - var(--atlas-nav-height) - var(--ml-dock) - 12px);overflow:auto;overscroll-behavior:contain;background:var(--ml-paper);color:var(--ml-ink);border:1px solid #bac8b8;border-radius:12px;box-shadow:0 12px 38px #1e342b33;font:14px/1.45 system-ui,sans-serif}
+.map-led .ml-panel[hidden]{display:none!important}
+.ml-panel-heading {position:sticky;top:0;z-index:2;justify-content:space-between;gap:10px;background:var(--ml-paper);border-bottom:1px solid var(--ml-edge);padding:7px 10px 7px 16px}
+.ml-panel-heading strong {font:600 18px/1.2 Georgia,serif}
+.ml-panel-heading .ml-button {height:32px;min-height:32px;width:32px;padding:0}
+.ml-layers {top:calc(var(--atlas-nav-height) + 6px);right:10px}
+.ml-base {display:grid;gap:6px;margin:12px;font:600 14px/1.3 system-ui,sans-serif}
+.ml-base select {width:100%;min-height:44px;padding:6px 9px;border:1px solid var(--ml-edge);border-radius:5px;background:white;color:#203b36;font:inherit}
+.map-led .ml-layers .view-switch {display:grid;grid-template-columns:1fr;gap:2px;margin:6px;padding:0;background:none}
+.map-led .ml-layers .view-switch button,.ml-plan-link {text-align:left;border-radius:5px;font:600 13px/1.3 system-ui,sans-serif;padding:10px 12px}
+.ml-plan-link {margin:0 6px;width:calc(100% - 12px);text-decoration:underline;text-underline-offset:3px}
+.ml-layers {width:min(350px,calc(100vw - 20px))}
+.map-led .ml-layers aside {display:block;width:auto;padding:12px 15px 18px;background:#233f37;color:#f1f1e7;overflow:visible}
+.map-led .ml-layers aside > :is(h1,.intro,.eyebrow,.rule){display:none}
+.map-led .ml-layers aside h2 {font-size:23px;margin:12px 0 6px}
+.map-led .ml-sketch {margin:0 0 9px;border-bottom:1px solid #82978a;padding:4px 0 9px}
+.ml-sketch summary,.ml-sites summary {font-weight:650;cursor:pointer}
+.map-led .ml-sketch fieldset {min-width:0;border:0!important;margin:5px 0!important;padding:0!important;text-align:left}
+.ml-sketch legend {display:none}
+.ml-dock {justify-content:center}
+.map-led .ml-dock .ml-button {width:100%;height:100%;font-size:15px}
+.ml-dock .ml-button:after {content:'⌃';margin-inline-start:5px}
+.ml-year {font:600 16px Georgia,serif}
+.map-led .ml-time {bottom:0;inset-inline:0;width:100%;max-height:calc(100dvh - var(--atlas-nav-height) - 6px);border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+.map-led .ml-time .ml-panel-heading {position:absolute;inset:2px 4px auto auto;padding:0;border:0;background:transparent}
+.map-led .ml-time .ml-panel-heading strong {display:none}
+.map-led .ml-time :is(.timeline,.building-timeline) {padding:4px 10px 5px;min-width:0}
+.map-led .ml-time .timelinehead {flex-wrap:wrap;gap:3px 8px;margin:0 0 2px}
+.map-led .ml-time .timeline .timelinehead,
+.map-led .ml-time .period-totals {padding-right:36px;min-height:30px;align-items:center}
+.map-led .ml-time .period-totals {margin:0;gap:2px 12px}
+.map-led .ml-time .house-ticks {height:35px}
+.map-led .ml-time .house-ticks button {height:34px;padding-top:3px}
+.map-led .ml-time .timeline input[type=range] {width:100%;min-height:32px}
+@media(prefers-reduced-motion:no-preference){
+  .map-led .ml-time:not([hidden]) {animation:ml-slide-up .22s ease-out}
+  @keyframes ml-slide-up {from{transform:translateY(100%)}}
+}
+.map-led .ml-time .house-axis-scroll {max-width:100%}
+.map-led #atlasMore footer {display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start}
+.map-led #houseCard {top:calc(var(--atlas-nav-height) + 8px);z-index:1100}
+.map-led .housing-scenario {display:none}
+body.map-led.building-mode.plan-mode .viewer > .housing-scenario {position:absolute;top:10px;left:12px;z-index:5;display:flex;align-items:center;flex-wrap:nowrap;gap:3px;margin:0;padding:3px;border:1px solid #c3cbbd;border-radius:9px;background:var(--ml-paper);box-shadow:0 2px 10px #172e251a}
+.map-led .housing-choices {border:0;background:#e8ecdf}
+.map-led .housing-choices button {min-height:31px}
+.ml-sites {position:relative;color:#365b45}
+.ml-sites summary {list-style:none;padding:7px 9px;font-size:12px}
+.ml-sites summary::-webkit-details-marker {display:none}
+.ml-sites summary:after {content:' ▾'}
+.ml-sites .ml-site-content {display:grid;gap:9px;position:absolute;top:calc(100% + 7px);left:0;width:min(245px,75vw);padding:12px;border:1px solid var(--ml-edge);border-radius:9px;background:var(--ml-paper);box-shadow:0 8px 20px #284a3626}
+.ml-sites:not([open]) .ml-site-content {display:none}
+.map-led .ml-sites select {width:100%;max-width:100%}
+.map-led.building-mode.plan-mode #leftTag {display:none}
+.map-led .mapnote {max-width:68%;pointer-events:none}
+.map-led .housing-from-today {flex:none;font-size:11px}
+@media(max-width:740px){
+  body.map-led {--ml-dock:36px;--atlas-nav-height:46px}
+  body.map-led #atlasNavigation .eyebrow {display:none}
+  .ml-dock {padding:0 6px}
+  .ml-sites .ml-site-content {left:auto;right:0}
+  body.map-led.building-mode.plan-mode .viewer > .housing-scenario {left:6px;top:6px;max-width:calc(100% - 52px)}
+  .map-led .viewer .zoom {top:6px;right:6px}
+  .map-led .zoom button {width:33px;height:34px}
+  .ml-layers {right:5px}
+  .map-led .ml-actions .ml-button {padding:5px 7px;font-size:12px}
+  .map-led .ml-panel {max-height:calc(100dvh - var(--atlas-nav-height) - var(--ml-dock) - 10px)}
+}
+@media(max-width:430px){
+  body.map-led #atlasNavigation .atlas-nav-primary {gap:0}
+  .map-led #atlasNavigation {gap:1px}
+  .map-led .ml-actions .ml-button {gap:4px;padding:4px}
+  .ml-sites summary {padding:6px 5px}
+  .map-led .housing-choices button {font-size:11px;padding:5px 6px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .ml-panel:not([hidden]) {animation:ml-open .14s ease-out}
+  @keyframes ml-open {from{opacity:0;transform:translateY(4px)}}
+}
+
+body.map-led.building-mode.plan-mode:has(.housing-choices [data-layout=built][aria-pressed=true]) .mapnote:after {content:'Modelové domy · ilustrativní zastavění';font:600 11px/1.25 system-ui,sans-serif;color:#71417c}

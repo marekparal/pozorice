@@ -1,0 +1,35 @@
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>113 prověřených míst · Pozořice v čase</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2e9;color:#203b36;font:16px/1.55 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:25px clamp(14px,4vw,50px) 60px}a{color:#05665e}h1,h2{font-family:Georgia,serif;line-height:1.12}h1{font-size:clamp(32px,6vw,58px);margin:24px 0 10px}h2{font-size:30px}.deck{max-width:72ch}.controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin:25px 0}label{display:grid;gap:4px;font-size:13px}button,select{background:#fffdf5;color:#203b36;border:1px solid #a4b2a4;border-radius:6px;padding:9px;font:inherit}button{cursor:pointer}.panel{background:#fffdf5;padding:clamp(12px,3vw,28px);border-radius:12px;border:1px solid #d4d9ca}.panel h2{margin:4px 0 12px}.images{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:18px 0}.images figure{margin:0;min-width:0}.images svg{display:block;width:100%;background:#ddd;aspect-ratio:1}.images figcaption{font-size:12px;padding:5px 1px}.images b{display:block;font-size:14px}.metric{font-size:14px}.muted,summary{font-size:14px}.muted{color:#52655b}.detail-image{max-width:100%}summary{cursor:pointer;font-weight:650}details{padding:14px 0}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #bd632e}@media(max-width:720px){.images{grid-template-columns:repeat(3,1fr)}}@media(max-width:450px){.images{grid-template-columns:repeat(2,1fr)}.controls{gap:8px}}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Pozořice">
+<meta property="og:title" content="Kam se poděly staré stavby? · Pozořice v čase">
+<meta property="og:description" content="Prozkoumejte 113 míst v Pozořicích a Jezerách na katastrální mapě a leteckých snímcích.">
+<meta property="og:url" content="https://arcs.cz/pozorice/vyvoj/revize.html">
+<meta property="og:image" content="https://arcs.cz/pozorice/vyvoj/pozorice-v-case-sdileni.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pozořice na katastru z roku 1826 a na současném leteckém snímku ve stejném výřezu.">
+</head><body><main>
+<a href="./#rozdily">← Zpět do atlasu</a><h1>Kam se poděly staré stavby?</h1>
+<p class="deck">Pro každý z 27 půdorysů bez blízkého protějšku v RÚIAN a pro všech 86 nejistých shod jsme porovnali stejné místo na třech leteckých snímcích. Tyrkysová přerušovaná čára ukazuje polohu půdorysu z roku 1826.</p>
+<section id="vysledky" aria-labelledby="vysledky-title">
+<h2 id="vysledky-title">Co se podařilo zjistit a co zůstává otevřené</h2>
+<p>Ze 27 míst bez blízkého půdorysu v dnešní evidenci je na aktuálním leteckém snímku 14 otevřených. Na třech místech je vidět střecha nebo její část. U zbývajících deseti brání rozhodnutí stromy, stín nebo malé rozměry stavby. Zvlášť dobře je rozdíl mezi evidencí a snímkem vidět u <a href="#268">půdorysu 268</a>, kde stále rozeznáme podlouhlou střechu.</p>
+<p>U 86 míst s možnou návazností na dnešní stavbu je na snímku ve 41 případech vidět alespoň část střechy, ve 23 otevřená plocha a ve 22 zůstává obraz neurčitý. U 18 z těchto 86 míst vznikne významný překryv při některém z vyzkoušených posunů staré mapy. Přestavba, nová budova na stejném místě i nepřesnost zákresu proto mohou na mapě vypadat podobně.</p>
+<p><strong>Kdy stavba zmizela?</strong> U <a href="#100">půdorysu 100</a> vidíme stavbu v roce 1826 a otevřenou plochu už v roce 1953. Přesnější rok zatím neznáme. U <a href="#64">místa 64</a> zachycují snímky proměnu areálu mezi lety 2009 a 2012. K určení osudu jednotlivého domu by pomohl stavební spis, datovaná fotografie nebo kronika.</p>
+<p class="muted">Počty z roku 1826 zahrnují i stodoly a další hospodářské stavby. Čísla půdorysů označují místa v tomto atlasu. Pro spojení s historickým číslem popisným je potřeba další pramen.</p>
+</section>
+<div class="controls"><label>Výběr míst<select id="group"><option value="unmatched">27 bez blízkého obrysu v RÚIAN</option><option value="near">86 nejistých shod</option></select></label>
+<label>Půdorys<select id="site" aria-label="Vybrat půdorys"></select></label><button id="previous">← Předchozí</button><button id="next">Další →</button></div>
+<p id="groupSummary" class="deck"></p><article class="panel" id="case"><p role="status">Načítám výřezy…</p></article>
+<details><summary>Jak porovnání vzniklo a jakou má přesnost</summary>
+<p>Každá pětice zobrazuje stejný výřez v souřadnicích S-JTSK. Na prvních čtyřech obrázcích je vyznačena neupravená poloha ručně obkreslené stavby. Na pátém je historický obrys vínový a současná evidence RÚIAN zelená. Snímky se liší ostrostí, úhlem pohledu i stíny. Střecha na stejném místě může patřit novější stavbě. „Otevřená plocha“ znamená, že je v zákresu rozeznatelná například zahrada, cesta nebo dvůr. „Neurčitelné“ zahrnuje i překrytí stromy a malé objekty pod rozlišovací schopností snímku.</p>
+<p>Zkouška polohy používá 14 jiných, tvarově podobných párů obrysů (5 v Jezerách a 9 v Pozořicích). Původní a současný tvar musí po srovnání středů sdílet alespoň 70 % plochy sjednocení. Pro hledání byly použity dosud překrývající se půdorysy o ploše alespoň 45 m². Posun středů byl nejvýše 12 m a druhý kandidát musel mít poměr překryvu alespoň o 0,12 nižší, pokud existoval. Jde o geometrické srovnávací objekty. Historická kontinuita staveb ani přesnost jejich jednotlivých rohů nebyla geodeticky ověřena.</p>
+<p>Pro každé místo se zkouší medián posunů nejvýše pěti nejbližších párů ve stejném historickém katastru do 350 m. Při méně než třech párech se použije celý soubor pro daný katastr. Dále se testují posuny jednotlivých párů. Pro významný překryv vyžadujeme alespoň 4 m² a 30 % menšího půdorysu. Malý dotyk může mít vzdálenost 0 m a současně zůstat nejistou shodou. Medián je zkouška citlivosti. Zobrazené historické obrysy zůstávají v souřadnicích zveřejněné krajské mozaiky.</p>
+<p>Podklady: císařské otisky ČÚZK / Jihomoravský kraj, historické ortofoto 1953 CENIA / GEODIS BRNO (podkladové snímky VGHMÚř Dobruška, MO ČR), archivní a aktuální ortofoto ČÚZK a RÚIAN. Pro aktuální snímek je znám stav služby při stažení 1. 11. 2026. Výřezy a vyznačení byly zpracovány pro atlas. <a href="https://cenia.gov.cz/2022/02/17/historicka-ortofotomapa-z-50-let-se-otevira/">Historická ortofotomapa a licence CC BY 4.0</a> · <a href="https://mapy.jmk.cz/geoportal/DATA/MAPOVE-SLUZBY.aspx">Geoportál JMK</a> · <a href="https://ags.cuzk.gov.cz/geoprohlizec/">ČÚZK</a>.</p>
+</details>
+</main><script src="revize.js?v=2"></script></body></html>

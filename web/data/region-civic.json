@@ -1,0 +1,277 @@
+{
+    "schemaVersion": 1,
+    "checkedAt": "2026-11-08",
+    "author": "",
+    "buildings": [
+        {
+            "id": "building:13194852",
+            "name": "Obecní úřad Viničné Šumice",
+            "municipality": "Viničné Šumice",
+            "category": "building",
+            "x": 2438.25,
+            "z": 85.89,
+            "y": 92.27,
+            "buildingId": 13194852,
+            "tile": "4-3",
+            "source": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/13194852"
+        },
+        {
+            "id": "building:13195042",
+            "name": "Základní škola Viničné Šumice",
+            "municipality": "Viničné Šumice",
+            "category": "building",
+            "x": 2177.95,
+            "z": -72.33,
+            "y": 111.86,
+            "buildingId": 13195042,
+            "tile": "4-3",
+            "source": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/13195042"
+        },
+        {
+            "id": "building:23612177",
+            "name": "Dům č. 162",
+            "municipality": "Sivice",
+            "category": "building",
+            "x": -810.12,
+            "z": 893.64,
+            "y": 99.43,
+            "buildingId": 23612177,
+            "tile": "1-4",
+            "source": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/23612177"
+        },
+        {
+            "id": "building:23570628",
+            "name": "Obecní úřad Kovalovice",
+            "municipality": "Kovalovice",
+            "category": "building",
+            "x": 1910.46,
+            "z": 923.76,
+            "y": 60.58,
+            "buildingId": 23570628,
+            "tile": "4-4",
+            "source": "https://vdp.cuzk.gov.cz/vdp/ruian/stavebniobjekty/23570628"
+        }
+    ],
+    "events": [
+        {
+            "id": "kovalovice-ustavujici-20261105",
+            "municipality": "Kovalovice",
+            "date": "2026-11-05",
+            "dateLabel": "Ohlášený termín",
+            "status": "pozvanka",
+            "title": "Ustavující zasedání na obecním úřadě",
+            "summary": "Obec zveřejnila pozvánku na 5. listopadu v 18:00 do zasedací místnosti obecního úřadu. Termín již uplynul; zdroj nepotvrzuje průběh ani přijatá rozhodnutí.",
+            "buildings": [
+                23570628
+            ],
+            "sources": [
+                {
+                    "id": "kov-invite",
+                    "url": "https://www.kovalovice.cz/aktualne/aktuality/pozvanka-na-ustavujici-zasedani-zastupitelstva-obce-kovalovice-382cs.html",
+                    "label": "Obec Kovalovice · pozvánka zveřejněná 4. 11. 2026",
+                    "sha256": "a901782feca8d235df73aeec61834eb86c787b8b29c427c6f09cfebb0e003f7d",
+                    "checkedAt": "2026-11-08"
+                }
+            ],
+            "locationNote": "Vazba na místo ohlášeného jednání, nikoli stavební zásah. Úřad č. p. 10 ověřen podle oficiální adresy a mapového bodu.",
+            "evidence": "v zasedací místnosti obecního úřadu"
+        },
+        {
+            "id": "sivice-program-20261005",
+            "municipality": "Sivice",
+            "date": "2026-10-05",
+            "dateLabel": "Jednání",
+            "status": "schvaleno",
+            "title": "Program rozvoje obce 2027–2035",
+            "summary": "Zastupitelstvo schválilo program rozvoje pro období 2027–2035 jako závazný strategický dokument obce.",
+            "buildings": [],
+            "sources": [
+                {
+                    "id": "siv-oct",
+                    "url": "https://www.sivice.cz/e_download.php?file=%2Fdata%2Feditor%2F137cs_157.pdf&original=image131026130047.pdf#page=1",
+                    "label": "Usnesení 2026/5 · str. 1",
+                    "sha256": "55abda3f32e85dbcc4dd1f98297bd4316830b3ff36b8485630f948f8e5773ba1",
+                    "checkedAt": "2026-11-08",
+                    "page": 1
+                }
+            ],
+            "locationNote": "Týká se celé obce; bez značky u konkrétní budovy.",
+            "evidence": "Program rozvoje obce Sivice na období 2027–2035"
+        },
+        {
+            "id": "sumice-strikacka-20260930",
+            "municipality": "Viničné Šumice",
+            "date": "2026-09-30",
+            "dateLabel": "Jednání",
+            "status": "schvaleno",
+            "title": "Pořízení motorové stříkačky pro JSDH",
+            "summary": "Usnesení 9/04/26 schvaluje pořízení přenosné motorové stříkačky za 550 000 Kč a příspěvek obce 300 000 Kč. Dokládá schválení, nikoli dodání.",
+            "buildings": [],
+            "sources": [
+                {
+                    "id": "vs-sep",
+                    "url": "https://www.vinicne-sumice.cz/modules/file_storage/download.php?file=90567696%7C238&inline=1#page=2",
+                    "label": "Usnesení 4/2026 · str. 2",
+                    "sha256": "44441df14072d993fedd0ddd76b538037af8ea07ef7457e5cf201903ed644f84",
+                    "checkedAt": "2026-11-08",
+                    "page": 2
+                }
+            ],
+            "locationNote": "Zdroj neurčuje budovu ani uložení techniky; bez mapové značky.",
+            "evidence": "pořízení nové přenosné motorové stříkačky"
+        },
+        {
+            "id": "sivice-dum162-20260831",
+            "municipality": "Sivice",
+            "date": "2026-08-31",
+            "dateLabel": "Jednání",
+            "status": "schvaleno",
+            "title": "Směna nemovitosti s domem č. 162",
+            "summary": "Zastupitelstvo schválilo uzavření směnné smlouvy zahrnující nemovitost s domem č. 162. Usnesení pověřuje starostu podpisem; neprokazuje dokončení převodu.",
+            "buildings": [
+                23612177
+            ],
+            "sources": [
+                {
+                    "id": "siv-aug",
+                    "url": "https://www.sivice.cz/e_download.php?file=%2Fdata%2Feditor%2F137cs_155.pdf&original=image180926115700.pdf#page=1",
+                    "label": "Usnesení 2026/4 · str. 1",
+                    "sha256": "0228f3ea28808e9880c68ef654b97a935ce2019cb959ed14ef687750d51a0d85",
+                    "checkedAt": "2026-11-08",
+                    "page": 1
+                }
+            ],
+            "locationNote": "Přímá vazba: usnesení jmenuje č. p. 162. Značka označuje dům, nikoli rozsah pozemků.",
+            "evidence": "jehož součástí je stavba č. p. 162"
+        },
+        {
+            "id": "sumice-skola-generel-20260602",
+            "municipality": "Viničné Šumice",
+            "date": "2026-06-02",
+            "dateLabel": "Zveřejnění podkladu",
+            "status": "studie",
+            "title": "Dopravní studie u základní školy",
+            "summary": "Zveřejněný generel obsahuje návrh parkování K+R, úprav pohybu pěších a zklidnění dopravy u školy. Jde o studii, nikoli potvrzení realizace.",
+            "buildings": [
+                13195042
+            ],
+            "sources": [
+                {
+                    "id": "vs-school",
+                    "url": "https://www.vinicne-sumice.cz/modules/file_storage/download.php?file=98457c17%7C229&inline=1#page=1",
+                    "label": "Dopravní studie · základní škola",
+                    "sha256": "fed34e09b330e58d278a4867a2629766ade462b8c843e4820279c85dd55a1e76",
+                    "checkedAt": "2026-11-08",
+                    "page": 1
+                },
+                {
+                    "id": "vs-generel",
+                    "url": "https://www.vinicne-sumice.cz/obec/uzemni-plan/dopravni-generel/",
+                    "label": "Obecní stránka generelu · zveřejnění 2. 6. 2026",
+                    "sha256": "9b102efc6b687d62ee731b4b360e142ba19170f47260620e2edc1f7112cf3e99",
+                    "checkedAt": "2026-11-08"
+                }
+            ],
+            "locationNote": "Značka u školy č. p. 42 označuje související budovu; návrh řeší její okolí.",
+            "evidence": "Dopravní studie lokality: Základní škola"
+        },
+        {
+            "id": "sumice-urad-generel-20260602",
+            "municipality": "Viničné Šumice",
+            "date": "2026-06-02",
+            "dateLabel": "Zveřejnění podkladu",
+            "status": "studie",
+            "title": "Dopravní studie před obecním úřadem",
+            "summary": "Zveřejněná studie navrhuje uspořádání veřejného prostoru, chodníků a zastávky u obecního úřadu. Návrh není dokladem provedených prací.",
+            "buildings": [
+                13194852
+            ],
+            "sources": [
+                {
+                    "id": "vs-office",
+                    "url": "https://www.vinicne-sumice.cz/modules/file_storage/download.php?file=ea471502%7C233&inline=1#page=1",
+                    "label": "Dopravní studie · obecní úřad 1/2",
+                    "sha256": "a97bb24635c900c2357bdaa6711793b27b6724c07e781bf9441dd853c932472e",
+                    "checkedAt": "2026-11-08",
+                    "page": 1
+                },
+                {
+                    "id": "vs-generel",
+                    "url": "https://www.vinicne-sumice.cz/obec/uzemni-plan/dopravni-generel/",
+                    "label": "Obecní stránka generelu · zveřejnění 2. 6. 2026",
+                    "sha256": "9b102efc6b687d62ee731b4b360e142ba19170f47260620e2edc1f7112cf3e99",
+                    "checkedAt": "2026-11-08"
+                }
+            ],
+            "locationNote": "Úřad č. p. 23 je orientační vazba studie okolí, nikoli rozsah stavby.",
+            "evidence": "Dopravní studie lokality: Obecní úřad 1/2"
+        }
+    ],
+    "pasports": [
+        {
+            "municipality": "Sivice",
+            "title": "Veřejné osvětlení",
+            "url": "https://sivice.gis4u.cz/mapa/pasport-osvetleni/",
+            "note": "144 poloh stožárů převzato do 3D mapy. Chybějící výšky jsou nahrazeny ilustračními 6 m."
+        },
+        {
+            "municipality": "Sivice",
+            "title": "Pasport místních komunikací",
+            "url": "https://www.sivice.cz/obec-sivice/strategicke-dokumenty/pasport-mistnich-komunikaci/",
+            "note": "Oficiální podklad; zatím odkaz, komunikace v 3D zůstávají z OSM."
+        },
+        {
+            "municipality": "Sivice",
+            "title": "Svoz odpadů",
+            "url": "https://www.sivice.cz/obec-sivice/sluzby/odpadove-hospodarstvi/",
+            "note": "Obecní harmonogram 2026 a odkazy na kalendář. Termíny ověřuj ve zdroji."
+        },
+        {
+            "municipality": "Kovalovice",
+            "title": "Obecní geoportál",
+            "url": "https://www.kovalovice.cz/obec-1/geoportal-obce/",
+            "note": "Oficiální rozcestník k veřejné mapě WEGAS. Polohy lamp dosud nepřevzaty."
+        },
+        {
+            "municipality": "Kovalovice",
+            "title": "Stav zveřejnění pasportů",
+            "url": "https://www.kovalovice.cz/obec-1/program-rozvoje-obce/strategicke-dokumenty-obce-kovalovice-pasporty/",
+            "note": "Při kontrole stránka uvádí „Připravujeme…“. Nejde o dostupný datový pasport."
+        },
+        {
+            "municipality": "Kovalovice",
+            "title": "Svoz odpadů",
+            "url": "https://www.kovalovice.cz/urad/svoz-odpadu/",
+            "note": "Obecní harmonogram 2026 a pravidla sběrného dvora; aktuální termíny ve zdroji."
+        },
+        {
+            "municipality": "Viničné Šumice",
+            "title": "Veřejné osvětlení",
+            "url": "https://vinicne-sumice.gis4u.cz/mapa/pasport-osvetleni/",
+            "note": "201 poloh stožárů převzato do 3D mapy. Provoz a závady nejsou živá data."
+        },
+        {
+            "municipality": "Viničné Šumice",
+            "title": "Dopravní generel",
+            "url": "https://www.vinicne-sumice.cz/obec/uzemni-plan/dopravni-generel/",
+            "note": "Analytické a návrhové podklady včetně školy a obecního úřadu. Návrhy nejsou skutečný stav."
+        }
+    ],
+    "coverage": [
+        {
+            "municipality": "Sivice",
+            "url": "https://www.sivice.cz/obec-sivice/zastupitelstvo/zapisy-usneseni-zastupitelstva/",
+            "note": "Prověřena usnesení 5. 10. a 31. 8. 2026. Říjnové body nelze spojit s konkrétní budovou bez parcel."
+        },
+        {
+            "municipality": "Kovalovice",
+            "url": "https://www.kovalovice.cz/urad/zastupitelstvo/usneseni-zastupitelstva/",
+            "note": "Ve zveřejněném přehledu nalezeny výpisy jen do 2024. Novější rozhodnutí nedoplňujeme odhadem; zahrnuta aktuální pozvánka."
+        },
+        {
+            "municipality": "Viničné Šumice",
+            "url": "https://www.vinicne-sumice.cz/urad/usneseni-zo/",
+            "note": "Prověřen výpis 4/2026 z 30. 9. 2026. Dále dvě studie zveřejněné 2. 6. 2026; datum zveřejnění není datum vzniku návrhu."
+        }
+    ]
+}

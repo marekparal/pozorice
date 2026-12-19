@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pozořice v čase</title>
+<script>
+const atlas=new URL('./',location.href), old=new URLSearchParams(location.search);
+atlas.searchParams.set('pohled',old.get('pohled')==='schema'?'schema':'maketa');
+atlas.searchParams.set('rok',old.get('rok')||'2024');
+atlas.hash=location.hash;location.replace(atlas.href);
+</script><a href="./?pohled=maketa&amp;rok=2024">Otevřít maketu v atlasu Pozořice v čase</a></html>

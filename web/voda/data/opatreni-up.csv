@@ -1,0 +1,17 @@
+vpo_cislo;typ;nazev;trat_lokalita;stav_2026;zdroj_stavu;lat;lon;poznamka
+97;poldr_mokrad;Poldr, mokřad Panská zahrada;Panská zahrada, JV od centra;realizovano;Pozořický zpravodaj 3/2023;;;Retenční nádrž, Aquasys, 10 490 000 Kč, 2023–24, s dotací · VPO 89 (odtrubnění Pozořického potoka) na ni navazuje
+89;revitalizace;Revitalizace Pozořického potoka včetně odtrubnění;Panská zahrada → lokalita B2 Lepky;nerealizovano;ÚP 2009 kap. 4.4.4, 5.2.6, 7.2.1;;;ÚP: „otevřít zatrubněnou část vodoteče (Pozořický potok)“
+90;revitalizace_nadrz;Revitalizace přítoku Kovalovického potoka + vodní nádrž Haltýře;trať Haltýře (bývalé obecní prameniště), V od Jezer;nerealizovano;ÚP 2009 kap. 4.4.4–4.4.5, 7.2.1;;;Změna č. 1 (2016) dílčí změna 1.6 přidala v trati Haltýře bydlení na ploše zahrad – ověřit kolizi
+124;revitalizace;Revitalizace Tvaroženského potoka;JZ část katastru, k LBC Čtvrtě;nerealizovano;ÚP 2009 kap. 7.2.1;;;Souběh s navrženou cyklotrasou (VPS 109)
+91;prikop;Záchytný příkop Vinohrádky a Katov → poldr V pekle;Vinohrádky, Katov;nerealizovano;ÚP 2009 kap. 4.4.6, 7.2.2;;;
+92;prikop;Záchytný příkop Kopaniny → poldr;Kopaniny, Z okraj sídla;nerealizovano;ÚP 2009 kap. 7.2.2;;;
+93;prikop;Záchytný příkop Kopaniny mezi poldry;Kopaniny;nerealizovano;ÚP 2009 kap. 7.2.2;;;
+94;poldr_mokrad;Poldr, mokřad Kopaniny;Kopaniny;nerealizovano;ÚP 2009 kap. 4.4.5, 7.2.3;;;
+95;poldr_mokrad;Poldr, mokřad Kopaniny u Ostrůvku;Kopaniny, u Ostrůvku (ul. Úvoz);nerealizovano;ÚP 2009 kap. 7.2.3;;;
+96;poldr_mokrad;Poldr, mokřad Vinohrádky – V pekle (Katov);Vinohrádky, V pekle, JZ od centra;nerealizovano;ÚP 2009 kap. 4.4.5, 7.2.3;;;
+98;poldr_mokrad;Poldr, mokřad Kněží hora;pod Kněží horou, S nad ul. Šumickou;nerealizovano;ÚP 2009 kap. 4.4.5, 7.2.3;;;
+122;mokrad_ip;Interakční prvek s mokřadem Vrchní lány, 2,2 ha;Vrchní lány, parc. 457 PK;nerealizovano;ÚP 2009 kap. 5.2.4, 7.2.4;;;Cílové společenstvo mokřadní, dřevinné
+101;uses;LBC Čtvrtě + 2 větve biokoridorů;jižní část katastru, u železniční vlečky;nerealizovano;ÚP 2009 kap. 5.2.3, 7.2.4;;;Jediné biocentrum k založení na orné půdě · 0,5 → 3 ha · LBK 1 vodní/dřevinná 300 m
+121;zalesneni;Ochranné zalesnění Vinohrádky, cca 1,1 ha;Vinohrádky;nerealizovano;ÚP 2009 kap. 5.2.4, 7.2.4;;;Funkce půdoochranná
+LBK7;uses;LBK 7 Niva Roketnice, 550 m, VKP;niva Roketnice;stav;ÚP 2009 kap. 5.2.3;;;Lokálně rozšířený, vodní/dřevinné společenstvo
+RBC201;uses;RBC 201 Vítovické údolí, 90 ha;Vítovické údolí, S část katastru;stav;ÚP 2009 kap. 5.2.2, 5.2.6;;;8 registrovaných VKP · převažují jehličnaté monokultury k přeměně

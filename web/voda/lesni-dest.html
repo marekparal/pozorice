@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lesní déšť v Pozořicích | Jáma–hráz–jáma</title>
+<meta name="description" content="Interaktivní animace ukazuje cestu deště lesem nad Jezerami u Pozořic a vsakování vody po úpravě metodou jáma–hráz–jáma.">
+<!-- meta:share -->
+<link rel="canonical" href="https://arcs.cz/pozorice/voda/lesni-dest.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Voda v krajině Pozořic">
+<meta property="og:title" content="Lesní déšť v Pozořicích | Jáma–hráz–jáma">
+<meta property="og:description" content="Interaktivní animace ukazuje cestu deště lesem nad Jezerami u Pozořic a vsakování vody po úpravě metodou jáma–hráz–jáma.">
+<meta property="og:url" content="https://arcs.cz/pozorice/voda/lesni-dest.html">
+<meta property="og:image" content="https://arcs.cz/pozorice/voda/assets/img/pozorice-lesni-dest-jama-hraz-jama.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="3D řez lesním svahem nad Jezerami. Po dešti se voda drží v jámách nad lesní cestou i pod ní.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d4f72">
+<!-- /meta:share -->
+<script src="assets/nav.js?v=725930e6"></script>
+<style>
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f7f6ef;color:#213e38;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1160px;padding:clamp(14px,3vw,38px);margin:auto}header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px}h1{font:normal clamp(29px,4.2vw,56px)/1.04 Georgia,serif;letter-spacing:-.045em;margin:0}.source{color:#40625b;text-underline-offset:.25em;font-size:.88rem}
+.stage{position:relative;isolation:isolate;background:radial-gradient(ellipse at 48% 25%,#f3f3e4,#d8e4df 70%,#c8d9d3);height:clamp(330px,61vh,590px);overflow:hidden;border-radius:12px 12px 0 0}
+.stage canvas{display:block;width:100%;height:100%;touch-action:pan-y}.label{position:absolute;pointer-events:none;padding:5px 9px;border-radius:4px;color:#fff;background:#20453e;font-size:.78rem;font-weight:650;box-shadow:0 1px 3px #132c261f;transform:translate(-50%,-100%);white-space:nowrap}.label::after{content:'';position:absolute;top:100%;left:50%;height:14px;border-left:1px solid #244f49}
+.caption{background:#173e38;color:#fff;padding:14px clamp(16px,3vw,30px);display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:20px;min-height:92px}.caption h2{font:normal clamp(22px,2.5vw,35px)/1.08 Georgia,serif;margin:0}.caption p{margin:0;font-size:clamp(.94rem,1.5vw,1.08rem);color:#edf7ef}
+.bar{display:flex;gap:12px;align-items:center;margin:14px 0}.bar input{accent-color:#22715d;min-width:25px;flex:1;cursor:pointer}.clock{font-variant-numeric:tabular-nums;font-size:.87rem}.bar button,nav button{font:inherit;color:inherit;cursor:pointer}.bar button{border:0;background:#205e50;color:white;border-radius:6px;min-width:0;padding:4px 8px;font-size:.8125rem}nav{display:flex;flex-wrap:wrap;gap:7px}nav button{background:transparent;border:1px solid #b4c6bd;border-radius:18px;padding:3px 8px;font-size:.8125rem}nav button[aria-current=true]{background:#d8e9df;border-color:#5a8272;font-weight:650}.note{font-size:.84rem;color:#51675f;margin:16px 0 0}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #cd8b30;outline-offset:2px}
+@media(max-width:620px){main{padding:12px}header{align-items:flex-start;flex-direction:column;gap:6px;margin:12px 0}.source{font-size:.78rem}.stage{height:clamp(230px,63vw,360px)}.caption{grid-template-columns:1fr;gap:5px;min-height:123px;padding:12px 15px}.label{font-size:.7rem;padding:3px 6px}nav{gap:6px}.bar{gap:7px}.clock{font-size:.76rem}}
+
+.stage canvas{cursor:grab;touch-action:none}.stage canvas.dragging{cursor:grabbing}
+.bar{margin:13px 0 5px}.bar #resetView{margin-left:auto;background:transparent;border:1px solid #8aa598;color:#284e43;min-width:0}
+.timeline{position:relative}.timeline input{display:block;box-sizing:border-box;width:100%;height:22px;margin:0;appearance:none;background:transparent;cursor:pointer}
+.timeline input::-webkit-slider-runnable-track{height:5px;border-radius:4px;background:linear-gradient(to right,#286954 var(--progress,0%),#cbd8cf var(--progress,0%))}
+.timeline input::-moz-range-track{height:5px;background:#cbd8cf}.timeline input::-moz-range-progress{height:5px;background:#286954}
+.timeline input::-webkit-slider-thumb{appearance:none;width:16px;height:16px;margin-top:-5.5px;border:2px solid #f7f6ef;border-radius:50%;background:#205e50;box-shadow:0 0 0 1px #205e50}
+.timeline input::-moz-range-thumb{box-sizing:border-box;width:16px;height:16px;border:2px solid #f7f6ef;border-radius:50%;background:#205e50}
+#steps{display:block;position:relative;margin:0 8px;height:60px}
+.phase{position:absolute;top:0;width:0}.phase::before{content:'';position:absolute;left:-.5px;top:-7px;height:calc(12px + var(--row));border-left:1px solid #8da69a;pointer-events:none}
+.phase button{position:absolute;top:calc(5px + var(--row));left:var(--label-left,0px);white-space:nowrap;font-weight:600;line-height:20px;font-size:.78rem;padding:2px 6px;background:#f7f6ef;z-index:1}
+.guide{color:#37574d;font-size:.87rem;margin:9px 0}.note{margin-top:8px}
+@media(max-width:620px){.bar #resetView{padding:7px 9px}.phase button{font-size:.78rem;padding-inline:6px}}
+
+.bar #pageMode{min-width:0;background:#e2ebe4;border:1px solid #92a99b;color:#264e41}
+html.page-open{overflow:hidden}
+main.full-page{position:fixed;inset:0;z-index:20;width:100%;max-width:none;height:100vh;height:100dvh;margin:0;background:#f7f6ef;display:grid;grid-template-rows:minmax(140px,1fr) auto auto auto;grid-template-areas:'scene' 'caption' 'controls' 'timeline';gap:0;padding:8px max(12px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));overflow:auto;overscroll-behavior:contain}
+main.full-page header,main.full-page .guide,main.full-page .note{display:none}
+.full-page .stage{grid-area:scene;height:100%;min-height:0}
+.full-page .caption{grid-area:caption;min-height:0;padding-block:10px}
+.full-page .bar{grid-area:controls;margin:7px 0 3px}
+.full-page .timeline{grid-area:timeline}
+@media(max-width:620px){.bar{display:grid;grid-template-columns:auto 1fr auto auto;gap:5px}.bar button,.bar #resetView,.bar #pageMode{min-width:0;padding:4px 6px;font-size:.78rem}.clock{white-space:nowrap}.full-page .caption{gap:3px}.full-page .caption p{font-size:.89rem}}
+@media(max-width:360px){.bar{grid-template-columns:auto 1fr auto}.bar #resetView{grid-column:2;grid-row:2;justify-self:end}.bar #pageMode{grid-column:3;grid-row:2}.bar .clock{grid-column:2/4;justify-self:end}}
+@media(orientation:landscape) and (max-height:510px) and (min-width:570px){
+ main.full-page{grid-template-columns:minmax(0,1fr) clamp(210px,29%,340px);grid-template-rows:minmax(90px,1fr) auto auto;grid-template-areas:'scene caption' 'scene controls' 'timeline timeline';column-gap:10px}
+ .full-page .stage{border-radius:8px}.full-page .caption{align-content:center;grid-template-columns:1fr;gap:8px;padding:10px;border-radius:6px}.full-page .caption h2{font-size:1.35rem}.full-page .caption p{font-size:.88rem}
+ .full-page .bar{display:grid;grid-template-columns:auto auto;justify-content:stretch;gap:4px}.full-page .bar button{padding:5px;min-width:0;font-size:.82rem}.full-page .bar #resetView{margin:0}.full-page .clock{justify-self:end}
+}
+#workMeter{position:absolute;top:8px;left:8px;width:clamp(146px,19vw,190px);height:auto;z-index:2;pointer-events:none;border-radius:8px;box-shadow:0 2px 8px #15362b25}
+#workMeter[hidden]{display:none}
+.work-estimate summary{cursor:pointer;width:fit-content}.work-estimate p{margin:.4rem 0}.work-estimate a{color:#285e50}
+.bar .icon-btn,.bar #resetView{display:inline-grid;place-items:center;width:30px;height:30px;min-width:0;padding:0}
+.icon-btn svg{width:18px;height:18px;pointer-events:none}
+#play svg>*{display:none}#play[data-state="play"] .icon-play,#play[data-state="pause"] .icon-pause,#play[data-state="replay"] .icon-replay{display:block}
+.bar #toggleLabels{min-width:0;background:transparent;color:#38594e;border:1px solid #8aa598}
+.bar #toggleLabels[aria-pressed="true"]{background:#205e50;color:white;border-color:#205e50}
+@media(max-width:620px){.bar{grid-template-columns:36px 1fr 36px auto auto;gap:4px;align-items:center}.bar .icon-btn,.bar #resetView{width:30px;height:30px}.bar .clock,.bar #resetView,.bar #pageMode{grid-column:auto;grid-row:auto}.bar .clock{justify-self:start}.bar #toggleLabels{padding-inline:7px}}
+@media(orientation:landscape) and (max-height:510px) and (min-width:570px){
+ .full-page .bar{grid-template-columns:40px 1fr auto;grid-template-areas:'play time reset' 'labels labels page'}
+ .full-page #play{grid-area:play}.full-page .clock{grid-area:time;justify-self:center}.full-page #resetView{grid-area:reset;justify-self:end}.full-page #toggleLabels{grid-area:labels}.full-page #pageMode{grid-area:page}
+}
+.bar #toggleSensors{background:transparent;color:#284e43;border:1px solid #8aa598;min-width:0}
+.bar #toggleSensors[aria-pressed="true"]{background:#205e50;color:white}
+.sensor-panel[hidden]{display:none}.sensor-panel{margin:15px 0;padding:clamp(12px,2.3vw,24px);border:1px solid #b2c7ba;border-radius:10px;background:#f2f6ee;color:#173e38}
+.sensor-heading,.water-ledger{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.sensor-heading{justify-content:space-between}
+.sensor-panel h2,.sensor-panel h3{margin:0;font-family:Georgia,serif;font-weight:normal;line-height:1.15}.sensor-panel h2{font-size:clamp(1.35rem,2.4vw,2rem)}.sensor-panel h3{font-size:1.22rem}
+.sensor-heading label{font-size:.85rem;font-weight:650}.sensor-heading select{font:inherit;color:inherit;background:white;border:1px solid #709282;border-radius:5px;padding:5px}
+.sensor-panel p{margin:.6em 0;font-size:.91rem}.water-ledger{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:6px;margin-top:12px}
+.water-ledger div{background:#e2e9dd;padding:9px 12px;border-radius:5px}.water-ledger div:nth-child(2){background:#cce9e2}.water-ledger span,.water-ledger strong{display:block}.water-ledger span{font-size:.81rem}.water-ledger strong{font-size:clamp(1.1rem,2.6vw,1.65rem);font-variant-numeric:tabular-nums}
+.sensor-columns{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,3vw,34px)}.sensor-panel table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}.sensor-panel th,.sensor-panel td{text-align:right;border-bottom:1px solid #c3cec2;padding:5px 3px}.sensor-panel th:first-child{text-align:left}.sensor-panel a{color:#16594c}
+.station-list{margin:8px 0;display:grid;grid-template-columns:auto 1fr;gap:5px 8px;align-items:baseline;font-size:.87rem}.station-list dt{background:#155451;color:white;border-radius:100%;width:1.55em;line-height:1.55;text-align:center;font-weight:bold}.station-list dd{margin:0}
+.full-page.measuring{grid-template-areas:'scene' 'caption' 'controls' 'timeline' 'sensor';grid-template-rows:minmax(135px,1fr) auto auto auto auto}.full-page .sensor-panel{grid-area:sensor;min-height:0;max-height:32dvh;overflow:auto;overscroll-behavior:contain;margin:5px 0 0}
+@media(max-width:740px){.sensor-columns{grid-template-columns:1fr}.bar{flex-wrap:wrap}}
+@media(max-width:620px){.bar{grid-template-columns:36px 1fr 36px auto auto auto}.bar #toggleSensors{padding-inline:6px}}
+@media(max-width:415px){.bar{grid-template-columns:36px 1fr 36px;grid-template-areas:'play time reset' 'measure labels page'}.bar #play{grid-area:play}.bar .clock{grid-area:time}.bar #resetView{grid-area:reset}.bar #toggleSensors{grid-area:measure}.bar #toggleLabels{grid-area:labels}.bar #pageMode{grid-area:page}.bar{grid-template-columns:1fr 1fr 1fr}.bar #resetView{justify-self:end}.water-ledger div{padding:7px 5px}.water-ledger span{font-size:.75rem}}
+@media(orientation:landscape) and (max-height:510px) and (min-width:570px){
+ .full-page .bar{grid-template-areas:'play time reset' 'measure labels page';grid-template-columns:1fr 1fr auto}.full-page #toggleSensors{grid-area:measure}.full-page.measuring{grid-template-areas:'scene caption' 'scene sensor' 'scene controls' 'timeline timeline';grid-template-rows:auto minmax(0,1fr) auto auto}.full-page .sensor-panel{max-height:none;margin:0;padding:8px}.full-page .sensor-columns,.full-page .water-ledger{grid-template-columns:1fr}.full-page .water-ledger div{display:flex;justify-content:space-between;align-items:center}
+}@media(orientation:landscape) and (max-height:510px) and (min-width:570px){.full-page.measuring .caption p{display:none}.full-page.measuring .caption{padding:5px 8px}.full-page.measuring .caption h2{font-size:1rem}}
+.machine-choice{position:absolute;right:8px;top:8px;z-index:3;display:flex;align-items:center;gap:6px;padding:4px 6px;background:#f7f6ed;color:#244b40;border:1px solid #95aa96;border-radius:6px;font-size:.83rem;font-weight:650}.machine-choice select{max-width:100%;font:inherit;background:#fff;color:inherit;border:1px solid #93a89a;border-radius:4px;padding:4px 2px}
+@media(max-width:510px),(orientation:landscape) and (max-height:510px){.machine-choice{padding:2px;max-width:46%}.machine-choice span{display:none}}
+#weatherLabel{position:absolute;bottom:8px;left:8px;max-width:calc(100% - 16px);padding:4px 8px;border-radius:4px;background:#20453e;color:white;font:600 .78rem/1.35 system-ui;pointer-events:none}
+</style></head><body><main id="player"><header><h1>Proč pouštět bagr do lesa?</h1><a class="source" href="../voda/metody.html#valo">Voda v krajině Pozořic · původní schéma</a></header>
+<div class="stage" id="stage"><label class="machine-choice"><span>Stroj</span><select id="machineSelect" aria-label="Bagr pro výkop jam"><option value="mini" selected>Minibagr 1,2 t</option><option value="mini-upper">Minibagr · horní přístup</option><option value="heavy">Velký bagr 22 t</option></select></label><canvas id="workMeter" width="380" height="192" role="img" aria-label="Odhad práce bagru" hidden></canvas><span class="label" id="tag" hidden></span><span id="weatherLabel" hidden></span></div>
+<section class="caption" aria-live="polite"><h2 id="title">Voda v celistvém svahu</h2><p id="caption">Úzký tyrkysový pás v řezu vyznačuje hladinu podzemní vody.</p></section>
+<div class="bar">
+<button id="play" type="button" class="icon-btn" aria-keyshortcuts="Space" aria-label="Přehrát" title="Přehrát (mezerník)" data-state="play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="icon-play" fill="currentColor" d="M7 4.6a.8.8 0 0 1 1.2-.7l12 7.4a.8.8 0 0 1 0 1.4l-12 7.4a.8.8 0 0 1-1.2-.7z"/><path class="icon-pause" fill="currentColor" d="M6 4h4v16H6zm8 0h4v16h-4z"/><g class="icon-replay" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 .6 6M4 4v6h6"/></g></svg></button>
+<span class="clock" id="clock"></span>
+<button id="resetView" type="button" class="icon-btn" aria-label="Vrátit výchozí pohled" title="Vrátit výchozí pohled"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 4-6 6 6 6M4 10h10a6 6 0 0 1 0 12" transform="translate(0 -1)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button id="toggleSensors" type="button" aria-pressed="false" aria-controls="sensorPanel" title="Měřicí místa, naměřené hodnoty a model odtoku">Měření</button>
+<button id="toggleLabels" type="button" aria-pressed="false" aria-label="Popisky ve scéně" aria-controls="tag weatherLabel" title="Zobrazit popisky ve scéně">Popisky</button>
+<button id="pageMode" type="button" aria-pressed="false" aria-controls="player">Celá stránka</button></div>
+<div class="timeline"><input id="scrub" type="range" min="0" step=".05" aria-label="Čas animace"><nav id="steps" aria-label="Fáze na časové ose"></nav></div>
+<section class="sensor-panel" id="sensorPanel" aria-labelledby="sensorTitle" hidden>
+  <div class="sensor-heading"><h2 id="sensorTitle">Kam se poděje voda z cesty?</h2><label>Modelový déšť <select id="sensorRain"><option value="10">10 mm</option><option value="30" selected>30 mm</option><option value="50">50 mm</option></select></label></div>
+  <p class="sensor-lead">Příklad jednoho deště na ploše 300 m². Výpočet předpokládá, že pětina srážek doteče k cestě a šest prázdných jam má každá 200 l volného prostoru.</p>
+  <div class="water-ledger" aria-live="polite" aria-atomic="true">
+    <div><span>Bez jam odteče z lesa</span><strong id="sensorBefore">1 800 l</strong></div>
+    <div><span>V jamách se zdrží</span><strong id="sensorHeld">1 200 l</strong></div>
+    <div><span>Po naplnění odteče dál</span><strong id="sensorAfter">600 l</strong></div>
+  </div>
+  <p class="sensor-method">Jeden milimetr deště na 1 m² odpovídá litru vody. V příkladu přitéká voda do všech jam rovnoměrně. Zachycený objem může postupně vsáknout. Vsak během plnění výpočet zanedbává.</p>
+  <div class="sensor-columns"><section><h3>Co ukázala čidla v Dovalovci</h3>
+    <p>Ve smrkovém lese na Slovensku měřili sondou ThetaProbe ML2x objemovou vlhkost šest centimetrů silné vrstvy lesní hrabanky. Tabulka ukazuje průměr z deseti měření na pokusné ploše 2 m².</p>
+    <table><thead><tr><th scope="col">Umělý déšť</th><th scope="col">Před deštěm</th><th scope="col">Po dešti</th></tr></thead><tbody><tr><th scope="row">33 mm za 3 h</th><td>14,5 %</td><td>36,5 %</td></tr><tr><th scope="row">8,3 mm za 30 min</th><td>29 %</td><td>44 %</td></tr></tbody></table>
+    <p>Druhá zálivka následovala po 15 hodinách. Při první zálivce přibylo v hrabance přibližně 26 l vody na celé pokusné ploše. <a href="https://www.mdpi.com/1999-4907/12/4/472" target="_blank" rel="noopener">Studie z Dovalovce, tabulka 3</a></p>
+  </section><section><h3>Kde bychom měřili v Pozořicích</h3>
+    <dl class="station-list"><dt>A</dt><dd><b>U jámy</b> · vlhkost půdy v hloubkách 10, 30 a 60 cm.</dd><dt>B</dt><dd><b>Srovnávací místo</b> · stejné hloubky na podobném svahu mimo dosah jam.</dd><dt>Q</dt><dd><b>Odtok z cesty</b> · průtok převedený na litry za celý déšť.</dd></dl>
+    <p>V obou místech bychom měřili už před výkopem. Po každém dešti bychom porovnali vlhkost i po 24 a 48 hodinách. Srážkoměr a hladinoměr v jámě by umožnily porovnat výpočet se skutečností.</p>
+    <p>Ve Křtinách a v Kostelci použili čidla SMT-100 ve třech uvedených hloubkách. Ve Křtinách zaznamenali za 701 dní celkem 7 118 l přítoku z propustku, rozloženého do 16 dní. <a href="https://crojfe.com/site/assets/files/5288/deutscher_131-144_druga.pdf" target="_blank" rel="noopener">Česká terénní studie</a></p>
+  </section></div>
+</section>
+
+<p class="guide" id="guide">Tažením otáčejte svah. Mezerník spouští a pozastavuje přehrávání. ← → posouvají čas o sekundu, ↑ ↓ přecházejí mezi fázemi. Shift se šipkami otáčí scénou.</p>
+<p class="note">Řez svahem podél okraje modelu odkrývá půdu i jámy. Dvě řady jam lemují zachovanou cestu. Šířka tyrkysového pásu názorně vyjadřuje, jak vody ve svahu ubývá a u jam opět přibývá. Vysychání a obnova porostu zachycují několik let v časové zkratce. <a class="source" href="https://web2.mendelu.cz/inobio/html/nove/Rhizologie_lesnich_drevin/Rhizologie_lesnich_drevin.pdf">Kořeny smrku a buku · MENDELU</a></p>
+<p class="note"><a href="../voda/hlavni-faze.html">Hlavní fáze v Pozořicích · mapa S3–S5, rozpočet a kapacita jam</a></p>
+<details class="note" id="rozmery-jam"><summary>Jak velká má být jedna jáma?</summary>
+<p>Pro Pozořice rozpočet počítá s výkopem <strong>0,30 m³ na jámu</strong> a s prostorem pro <strong>200 litrů vody pod přelivem</strong>. Pro představu by výkopu odpovídala oválná mísa dlouhá 2 m, široká 1 m a uprostřed hluboká asi 38 cm, pokud by měla tvar eliptického paraboloidu. Skutečnou kapacitu určí výška nejnižšího přelivu. Rozměry prvních jam upřesní správce podle sklonu, půdy, kořenů a přístupu stroje. <a href="hlavni-faze.html">Výpočet pro Pozořice</a>.</p>
+<p>V Beskydech měla část realizovaných vsakovacích jam průměrně 3 × 2 m a hloubku 0,8 m. Na Velkém Javorníku vznikla také soustava 28 mělkých tůní o rozměrech 3 × 4 m s hloubkou 0,1–0,6 m. <a href="https://aopk.gov.cz/documents/20121/1095571/ROCENKA-AOPK_2020_web.pdf/b61c713c-6ef6-510e-9ebc-fd99c41927a3">Ročenka AOPK 2020, box 19</a> · <a href="https://www.salamandr.info/assets/publications/Zpravodaj/zpravodaj-1-2020-web%281%29.pdf">Zpravodaj CHKO Beskydy 1/2020</a>.</p>
+<p>V přehrávači lze zvolit <strong>Minibagr · horní přístup</strong>. Z cesty minibagr vyjede po dvou deskách. Nad horními jámami má pod každým pásem jednu podélnou fošnu. Po třetí horní jámě zacouvá po fošnách zpět a po stejných deskách sjede na cestu. Odtud vykope spodní řadu. Řez je schematický. Průjezdnost, únosnost podkladu a pracovní dosah konkrétního stroje vyžadují posouzení na místě. Příprava horního přístupu se ocení zvlášť.</p></details>
+<details class="note work-estimate"><summary>Jak se počítá čas a cena bagru?</summary><p><strong>Na šest mělkých jam s hrázkami je odhad 4–8 hodin práce. Celková cena s dopravou vychází na 5 872–9 744 Kč včetně DPH.</strong> Pro každou jámu o objemu výkopu 0,30 m³ se počítá se 40–80 minutami. Základ je 15 minut na kopání a 10 minut na ustavení, krátký přejezd a tvarování hrázky. Přidává se 15–55 minut na jámu podle kořenů, kamenité půdy, přístupu a potřebného dočištění. Čas prvního výkopu umožní odhad pro zbývající jámy zpřesnit.</p>
+<p>Při sazbě 968 Kč/h včetně DPH vychází práce na 3 872–7 744 Kč. Cena zahrnuje strojníka a naftu. <a href="https://www.bagrysvoboda.cz/cenik/">Ceník prací s 1,2t minibagrem</a>.</p>
+<p><strong>Dovoz a odvoz minibagru na přívěsu · 2 000 Kč včetně DPH.</strong> Počítá se se základnou 25 km od místa složení. Při dovozu jede souprava 25 km se strojem a 25 km zpět. Při vyzvednutí absolvuje stejnou trasu znovu. Půjčovna v Lulči uvádí pro stroje 1–2 t sazbu 20 Kč/km včetně DPH a minimálně 1 000 Kč za dovoz. Pro vyzvednutí se předpokládá stejná sazba. Každý ze dvou převozů tak v modelu stojí 1 000 Kč. <a href="https://minibagrvyskov.cz/">Ceník přepravy minibagrů v Lulči</a>.</p>
+<p>U lžíce o jmenovitém objemu 22 l je odhad 15 l zeminy v původním uložení na záběr. Základní čas kopání odpovídá 20 záběrům po 45 sekundách. Počítadlo přičítá čas práce postupně a celou dopravu zahrnuje jednou už při příjezdu. <a href="https://www.gorila-machinery.com/user/related_files/u__ivatelsk___manu__l.pdf">Technické údaje minibagru a lžíce</a>.</p>
+<p><strong>Velký bagr 22 t.</strong> Na Velkém Javorníku vzniklo 28 mělkých tůní za 90 minut. Pro šest zobrazených jam při stejném tempu vychází asi 19 minut práce. Sazba 22tunového bagru se strojníkem je 2 178 Kč/h včetně DPH. Počítadlo ukazuje poměrnou cenu práce na místě. Hloubka jam, kořeny a kamení mění čas výkopu. Celkovou cenu zakázky ovlivní také doprava a sjednaná minimální účtovaná doba.</p><p><a href="https://ostrava.rozhlas.cz/v-beskydech-jsou-tune-proti-suchu-unikatni-experiment-ma-pomoci-udrzet-vodu-v-8221857">Reportáž z Velkého Javorníku</a> · <a href="https://www.pedop.cz/stroje">Ceník PEDOP</a> · <a href="../voda/dotace-lesni-linka.html">Rozpočet prvních 50 metrů včetně dopravy</a></p></details>
+<noscript>Animace potřebuje JavaScript. Odkaz na původní schéma je u názvu stránky.</noscript></main>
+<script src="../3D/three.min.js"></script><script src="assets/lesni-dest.js?v=e374d4f02"></script></body></html>

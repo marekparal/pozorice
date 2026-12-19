@@ -1,0 +1,43 @@
+/* Stránka Voda v obci: čísla, pruhové grafy, kalkulačka deště, mapa střech a cest. */
+.vo-cisla { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.vo-cisla div { background: #fff; border: 1px solid var(--line); border-radius: .6rem; padding: .9rem 1rem; }
+.vo-cisla b { display: block; font-family: var(--serif); font-size: 1.9rem; color: var(--voda-dark); line-height: 1.1; }
+.vo-cisla small { display: block; margin-top: .25rem; }
+
+.vo-graf { margin: 1.2rem 0 1.6rem; padding: 0; }
+.vo-graf figcaption { font-size: .88rem; color: var(--ink-soft); margin-top: .5rem; }
+.vo-graf h3 { font-family: var(--sans); font-size: 1rem; margin: 0 0 .6rem; letter-spacing: 0; }
+.vo-pruhy { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.vo-pruhy li { display: grid; grid-template-columns: minmax(8rem, 15rem) 1fr; gap: .2rem .8rem; align-items: center; margin: 0; }
+.vo-pruhy .n { font-size: .92rem; }
+.vo-pruhy .n small { display: block; }
+.vo-pruhy .p { display: flex; align-items: center; gap: .5rem; min-width: 0; }
+.vo-pruhy .p i { display: block; height: 1.05rem; min-width: 2px; border-radius: 0 4px 4px 0; background: var(--voda); }
+.vo-pruhy .p i.tvrdy { background: var(--hlina); }
+.vo-pruhy .p i.sedy { background: #8a979c; }
+.vo-pruhy .p span { font-size: .9rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.vo-pruhy li:hover .p i { filter: brightness(.88); }
+@media (max-width: 34rem) { .vo-pruhy li { grid-template-columns: 1fr; } }
+
+.vo-dest { background: #fff; border: 1px solid var(--line); border-radius: .6rem; padding: 1.1rem 1.2rem; margin: 1.2rem 0; }
+.vo-dest label { display: block; font-weight: 600; }
+.vo-dest input[type="range"] { width: 100%; margin: .6rem 0 .2rem; accent-color: var(--voda); }
+.vo-dest .stupnice { display: flex; justify-content: space-between; font-size: .8rem; color: var(--ink-soft); }
+.vo-dest output { font-family: var(--serif); font-size: 1.5rem; color: var(--voda-dark); }
+.vo-dest .vysledky { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .8rem; margin-top: .9rem; }
+.vo-dest .vysledky div { border-top: 3px solid var(--voda); padding-top: .4rem; }
+.vo-dest .vysledky div.s { border-color: var(--hlina); }
+.vo-dest .vysledky b { display: block; font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+.vo-dest .vysledky small { display: block; }
+.vo-dest p.veta { margin: .9rem 0 0; }
+
+#vo-mapa.mapa-box { height: clamp(22rem, 65vh, 34rem); }
+#vo-mapa .leaflet-tile-pane { filter: grayscale(.75) brightness(1.06); }
+.legenda i.ctv { border-radius: 2px; }
+.vo-leg i.l { width: 1.5em; height: 4px; border: 0; box-shadow: none; vertical-align: .22em; }
+.vo-leg i.l.car { height: 0; background: none !important; border-top: 2px dashed #4b5a60; }
+@media (max-width: 52rem) { main.clanek.vo { padding-left: 1.2rem; padding-right: 1.2rem; padding-top: 1.5rem; } }
+
+.vo-tok { counter-reset: tok; list-style: none; padding: 0; margin: 1rem 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.vo-tok li { background: #eaf2f7; border-radius: .4rem; padding: .3rem .7rem; font-size: .92rem; margin: 0; }
+.vo-tok li + li::before { content: "→ "; color: var(--ink-soft); }

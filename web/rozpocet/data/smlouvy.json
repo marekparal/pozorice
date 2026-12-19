@@ -1,0 +1,117 @@
+{
+  "overeno": "2026-12-02",
+  "pozn": "Ručně sepsáno z výpisů usnesení zastupitelstva, závěrečných účtů, rozpočtových opatření a registru smluv. Částky v Kč. Údaje o soukromých osobách vynechány.",
+  "dokumenty": {
+    "zm12_2024": {"nazev": "Usnesení 12. ZM, 24. 4. 2024", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/66e0423822494_Vypis-usneseni-12.ZM-24.4.2024.pdf"},
+    "zm13_2024": {"nazev": "Usnesení 13. ZM, 19. 6. 2024", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/668fbc3775787_Vypis-usneseni-13.ZM-19.6.2024.pdf"},
+    "zm14_2024": {"nazev": "Usnesení 14. ZM, 17. 9. 2024", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/67473d993730d_Vypis-usneseni-14.ZM-17.9.2024.pdf"},
+    "zm15_2024": {"nazev": "Usnesení 15. ZM, 14. 11. 2024", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/674740991285e_Vypis-usneseni-15.ZM-14.11.2024.pdf"},
+    "zm16_2024": {"nazev": "Usnesení 16. ZM, 10. 12. 2024", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/67694bc5a6443_Vypis-usneseni-16.ZM-10.12.2024.pdf"},
+    "zm17_2025": {"nazev": "Usnesení 17. ZM, 20. 2. 2025", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/67cae63e290af_Vypis-usneseni-17.ZM-20.2.2025.pdf"},
+    "zm18_2025": {"nazev": "Usnesení 18. ZM, 2. 4. 2025", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/6836f90c4055e_Vypis-usneseni-18.ZM-2.4.2025.pdf"},
+    "zm19_2025": {"nazev": "Usnesení 19. ZM, 12. 5. 2025", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/6839a35127cb8_Vypis-usneseni-19.ZM-12.5.2025.pdf"},
+    "zm20_2025": {"nazev": "Usnesení 20. ZM, 26. 6. 2025", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/686fb05a9fe49_Vypis-usneseni-20.ZM-26.6.2025.pdf"},
+    "zm23_2025": {"nazev": "Usnesení 23. ZM, 4. 11. 2025", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/691722bddee7f_Vypis-usneseni-23.ZM-4.11.2025.pdf"},
+    "zm24_2025": {"nazev": "Usnesení 24. ZM, 9. 12. 2025", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/694937af5764f_Vypis-usneseni-24.ZM-09.12.2025.pdf"},
+    "zm25_2026": {"nazev": "Usnesení 25. ZM, 26. 2. 2026", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/69c266254c528_Vypis-usneseni-25.ZM-26.02.2026.pdf"},
+    "zm26_2026": {"nazev": "Usnesení 26. ZM, 12. 5. 2026", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/6a47b1af2d7b8_Vypis-usneseni-26.zasedani-ZM-ze-dne-12.05.2026.pdf"},
+    "zm27_2026": {"nazev": "Usnesení 27. ZM, 24. 6. 2026", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/6a47b1cf14221_Vypis-usneseni-27.ZM-24.06.2026.pdf"},
+    "zm28_2026": {"nazev": "Usnesení 28. ZM, 29. 9. 2026", "url": "https://www.pozorice.cz/files/pozorice/gallery/8293/6ac8a7283edd7_Vypis-usneseni-28.ZM-29.9.2026.pdf"},
+    "zu2025": {"nazev": "Závěrečný účet 2025", "url": "https://www.pozorice.cz/files/pozorice/gallery/14309/6a3cf67e7da95_Zaverecny-ucet-2025.pdf"},
+    "zu2024": {"nazev": "Závěrečný účet 2024", "url": "https://www.pozorice.cz/files/pozorice/gallery/10410/6834366394199_Zaverecny-ucet-2024.pdf"},
+    "ro4_2024": {"nazev": "Rozpočtové opatření 4/2024", "url": "https://www.pozorice.cz/files/pozorice/gallery/10410/66699d6e5d36b_RO-4-new.pdf"},
+    "ro6_2026": {"nazev": "Rozpočtové opatření 6/2026", "url": "https://www.pozorice.cz/files/pozorice/gallery/17938/6ab3979a10510_RO-6-2026.pdf"},
+    "mf_billboard": {"nazev": "Billboard Modernizačního fondu (web městyse)", "url": "https://www.pozorice.cz/files/pozorice/gallery/16920/697c606acc23a_Billboard-ModF-ENERG-ZS-v-Pozoricich-2-projekty-5100x2400-page-001.jpeg"},
+    "irop_publicita": {"nazev": "Publicita projektu IROP (web městyse)", "url": "https://www.pozorice.cz/files/pozorice/gallery/16920/697c606c541e9_2b-Publicita-WEB-page-001.jpeg"},
+    "rs_sfzp": {"nazev": "Registr smluv: SFŽP č. 5211000154", "url": "https://www.hlidacstatu.cz/Detail/33844713"},
+    "rs_vut": {"nazev": "Registr smluv: VUT, technický dozor", "url": "https://www.hlidacstatu.cz/Detail/33491436"},
+    "rs_tatra": {"nazev": "Registr smluv: CAS 30 Tatra", "url": "https://www.hlidacstatu.cz/Detail/31359236"}
+  },
+  "skola": {
+    "nazev": "Rozšíření a modernizace základní školy v Pozořicích",
+    "etapy": [
+      {"kod": "A", "nazev": "Přístavba školy", "lhuta": "15 měsíců od předání staveniště, nejpozději 31. 8. 2026 (dodatkem č. 3 posunuto)"},
+      {"kod": "B", "nazev": "Rekonstrukce stávající budovy", "lhuta": "9 měsíců od předání staveniště (dodatkem č. 3 rozděleno v čase)"},
+      {"kod": "C", "nazev": "Sportovní hala", "lhuta": "24 měsíců od předání staveniště"},
+      {"kod": "D", "nazev": "Venkovní úpravy", "lhuta": "6 měsíců od předání staveniště"}
+    ],
+    "zhotovitel": "IMOS + STAVOS – Modernizace ZŠ Pozořice (IMOS Brno, a.s., a STAVOS Brno, a.s.)",
+    "cena": [
+      {"datum": "2025-05-12", "co": "Smlouva o dílo č. 23/2025/SoD/Taj", "bez_dph": 292122636.95, "usneseni": "172/ZM/3-2025", "dok": "zm19_2025", "pozn": "podepsána 19. 5. 2025"},
+      {"datum": "2025-11-04", "co": "Dodatek č. 1", "bez_dph": 292599618.00, "usneseni": "198/ZM/7-2025", "dok": "zm23_2025", "pozn": "změnové listy 1, 2, 8, 12, 14, 15"},
+      {"datum": "2025-12-09", "co": "Dodatek č. 2", "bez_dph": 294559354.71, "usneseni": "203/ZM/8-2025", "dok": "zm24_2025", "pozn": "změnové listy 3–7, 9–11, 18"},
+      {"datum": "2026-06-24", "co": "Dodatek č. 3", "bez_dph": 297789913.07, "usneseni": "220/ZM/2-2026 ve znění z 24. 6. 2026", "dok": "zm27_2026", "pozn": "vícepráce a méněpráce, rozdělení etapy B, posun termínu etapy A; 12. 5. 2026 schválen v nižší částce 295 923 605,69 Kč, 24. 6. 2026 nahrazen"},
+      {"datum": "2026-09-29", "co": "Dodatek č. 4", "bez_dph": 300616863.46, "usneseni": "238/ZM/4-2026", "dok": "zm28_2026", "pozn": "změnové listy 49–62"}
+    ],
+    "dalsi_smlouvy": [
+      {"co": "Projektová dokumentace", "kdo": "Sdružení ATELIER RAW a Pelčák a partneři architekti", "bez_dph": 14366310, "pozn": "smlouva ze 7. 4. 2022; dodatek č. 2 (26. 2. 2026) 14 266 310 Kč, dodatek č. 3 (29. 9. 2026) 14 366 310 Kč bez DPH", "dok": "zm28_2026"},
+      {"co": "Technický dozor stavebníka", "kdo": "VUT v Brně, Fakulta stavební", "bez_dph": 2610000, "s_dph": 3158100, "pozn": "příkazní smlouva č. 24/2025/PS/Taj, podepsána 22. 5. 2025", "dok": "rs_vut"},
+      {"co": "Vybavení – AV technika (část 1)", "kdo": "AV MEDIA SYSTEMS, a.s.", "bez_dph": 14387180, "pozn": "výběr schválen 29. 9. 2026", "dok": "zm28_2026"},
+      {"co": "Vybavení – nábytek (část 3)", "kdo": "SANTAL spol. s r.o.", "bez_dph": 8475140.03, "pozn": "výběr schválen 29. 9. 2026; část 2 zakázky v usnesení není", "dok": "zm28_2026"}
+    ],
+    "dotace": [
+      {"zdroj": "Modernizační fond (SFŽP) – škola", "zpusobile": 151183147.81, "dotace": 75591573.91, "zadatel": 119549185.19, "termin": "05/2025 – 10/2026", "dok": "mf_billboard"},
+      {"zdroj": "Modernizační fond (SFŽP) – sportovní hala", "zpusobile": 110013458.76, "dotace": 55006729.38, "zadatel": 67979423.68, "termin": "05/2025 – 07/2027", "dok": "mf_billboard"}
+    ],
+    "irop": {"nazev": "ZŠ Pozořice – Zlepšení kvality a dostupnosti vzdělávání", "cislo": "CZ.06.04.01/00/22_037/0003244", "vyzva": "37. výzva IROP – Základní školy – SC 4.1 (ITI)", "predmet": "3. a 4. nadzemní podlaží nové přístavby", "dok": "irop_publicita"},
+    "podily_obci": {
+      "smlouva": "Smlouva č. 26/2025/SoPP/Taj o podmínkách poskytnutí příspěvku, schválena 12. 5. 2025 (170/ZM/3-2025)",
+      "dok": "zm19_2025",
+      "podily": [
+        {"obec": "Pozořice", "procent": 45.42},
+        {"obec": "Viničné Šumice", "procent": 16.62},
+        {"obec": "Tvarožná", "procent": 15.01},
+        {"obec": "Sivice", "procent": 14.45},
+        {"obec": "Kovalovice", "procent": 8.5}
+      ],
+      "prijato": [
+        {"rok": 2025, "castka": 19200000, "pozn": "investiční příspěvek Sivic, Kovalovic, Viničných Šumic a Tvarožné (závěrečný účet 2025)"},
+        {"rok": 2026, "castka": 7000000, "pozn": "do 31. 10. 2026 (Monitor MF, položka 4221)"}
+      ]
+    },
+    "uvery": [
+      {"cislo": "99050912601", "banka": "Komerční banka, a.s.", "jistina": 80000000, "urok": "pevná 3,92 % ročně", "splatnost": "do 31. 8. 2041", "dok": "zm19_2025"},
+      {"cislo": "99050913237", "banka": "Komerční banka, a.s.", "jistina": 40000000, "urok": "1M PRIBOR + 0,15 % ročně", "splatnost": "do 31. 12. 2027", "dok": "zm19_2025"}
+    ],
+    "uvery_pozn": "Zastupitelstvo schválilo obě smlouvy 12. 5. 2025 (171/ZM/3-2025), uzavřeny 14. 5. 2025, dodatky z 26. 6. 2025 opravují zřejmé chyby. Závěrečný účet 2025 uvádí úvěry „ve výši 80 mil. Kč a 20 mil. Kč“, usnesení uvádí 80 a 40 mil. Kč. Schválený rozpočet 2026 počítá s čerpáním 120 mil. Kč."
+  },
+  "smlouvy": [
+    {"datum": "2024-04-24", "skupina": "obec", "co": "Rekonstrukce kanalizace a obnova komunikace Ulička", "kdo": "BS-IMEX, s.r.o.", "bez_dph": 4980000, "pozn": "dodatky č. 1 (17. 9. 2024) a č. 2 (14. 11. 2024: zámková dlažba místo živice, sanace podloží, delší termín)", "dok": "zm12_2024", "paragrafy": ["2212", "2321"], "polozka": "6121", "prubeh": [{"datum": "2024-09-17", "co": "Dodatek č. 1", "dok": "zm14_2024"}, {"datum": "2024-11-14", "co": "Dodatek č. 2: zámková dlažba místo živice, sanace podloží, delší termín", "dok": "zm15_2024"}]},
+    {"datum": "2024-06-19", "skupina": "obec", "co": "Komunální traktor malý", "kdo": "Traktorservis-ML, s.r.o.", "bez_dph": 719700, "dok": "zm13_2024", "paragrafy": ["3639"], "polozka": "6123"},
+    {"datum": "2024-06-19", "skupina": "obec", "co": "Komunální traktor velký", "kdo": "Traktorservis-ML, s.r.o.", "bez_dph": 1268500, "dok": "zm13_2024", "paragrafy": ["3639"], "polozka": "6123"},
+    {"datum": "2024-06-19", "skupina": "skola", "co": "Smlouva o příspěvku na školu a smlouva o budoucím společném školském obvodu s Sivicemi, Tvarožnou, Viničnými Šumicemi a Kovalovicemi", "kdo": "4 okolní obce", "bez_dph": null, "pozn": "nahrazena smlouvou 26/2025/SoPP/Taj z 12. 5. 2025", "dok": "zm13_2024", "prijmy": "obce", "sekce": "skola", "prubeh": [{"datum": "2025-05-12", "co": "Nahrazena smlouvou 26/2025/SoPP/Taj", "dok": "zm19_2025"}]},
+    {"datum": "2024-06-19", "skupina": "obec", "co": "Rekonstrukce MŠ v Dělnickém domě (navýšení kapacity)", "kdo": "HALATS s.r.o.", "bez_dph": null, "pozn": "cena v usnesení neuvedena; hlavní prostor MŠ zařazen do majetku v hodnotě 12,93 mil. Kč (závěrečný účet 2025)", "dok": "zm13_2024", "paragrafy": ["3392"], "polozka": "6121"},
+    {"datum": "2024-11-14", "skupina": "obec", "co": "Cisternová stříkačka CAS 30 Tatra T815 6×6", "kdo": "THT Polička, s.r.o.", "bez_dph": 8991328, "s_dph": 10879507, "pozn": "dotace MV–GŘ HZS 4,0 mil. Kč a Jihomoravský kraj 1,9 mil. Kč (RO 6/2026)", "dok": "zm15_2024", "paragrafy": ["5512"], "polozka": "6123"},
+    {"datum": "2024-11-14", "skupina": "obec", "co": "Peněžitý dar obci Zátor na škody po povodních", "kdo": "Obec Zátor", "bez_dph": null, "s_dph": 300000, "dok": "zm15_2024", "paragrafy": ["5299"], "polozka": "5321"},
+    {"datum": "2025-02-20", "skupina": "obec", "co": "Chodník u silnice II/383, II. etapa", "kdo": "PORR a.s.", "bez_dph": null, "pozn": "smlouva o dílo č. 5/2025/SoD/Taj, cena v usnesení neuvedena", "dok": "zm17_2025", "paragrafy": ["2219"], "polozka": "6121"},
+    {"datum": "2025-05-12", "skupina": "skola", "co": "Smlouva o dílo na stavbu školy (etapy A–D)", "kdo": "IMOS + STAVOS – Modernizace ZŠ Pozořice", "bez_dph": 292122636.95, "pozn": "po dodatku č. 4 (29. 9. 2026) 300 616 863,46 Kč bez DPH", "dok": "zm19_2025", "paragrafy": ["3119"], "polozka": "6121", "sekce": "skola", "prubeh_skola": true},
+    {"datum": "2025-05-12", "skupina": "uver", "co": "Úvěr na školu, pevná sazba 3,92 %, splatnost 2041", "kdo": "Komerční banka, a.s.", "bez_dph": null, "s_dph": 80000000, "dok": "zm19_2025", "sekce": "dluh"},
+    {"datum": "2025-05-12", "skupina": "uver", "co": "Úvěr na školu, 1M PRIBOR + 0,15 %, splatnost 2027", "kdo": "Komerční banka, a.s.", "bez_dph": null, "s_dph": 40000000, "dok": "zm19_2025", "sekce": "dluh"},
+    {"datum": "2025-05-22", "skupina": "skola", "co": "Technický dozor stavebníka", "kdo": "VUT v Brně, Fakulta stavební", "bez_dph": 2610000, "s_dph": 3158100, "dok": "rs_vut", "paragrafy": ["3119"], "sekce": "skola"},
+    {"datum": "2025-06-25", "skupina": "dotace", "co": "Dotace SFŽP na retenční nádrž Panská zahrada (100 % způsobilých výdajů)", "kdo": "Státní fond životního prostředí ČR", "bez_dph": null, "s_dph": 11378528.66, "pozn": "Národní program Životní prostředí z Národního plánu obnovy; přijato 11 315 728,66 Kč v roce 2025", "dok": "rs_sfzp", "paragrafy": ["2341"], "polozka": "6121", "prijmy": "dotace"},
+    {"datum": "2025-06-26", "skupina": "obec", "co": "Stavební úpravy hygienického zázemí Dělnického domu", "kdo": "STAL-PE stavební s.r.o.", "bez_dph": 2158383.78, "pozn": "po dodatku č. 1 (4. 11. 2025) 2 266 266,58 Kč bez DPH", "dok": "zm20_2025", "paragrafy": ["3392"], "prubeh": [{"datum": "2025-11-04", "co": "Dodatek č. 1", "bez_dph": 2266266.58, "dok": "zm23_2025"}]},
+    {"datum": "2025-12-09", "skupina": "obec", "co": "Dar SK Pozořice na akumulační nádrž pro zálivku hřiště", "kdo": "SK Pozořice, z. s.", "bez_dph": 841543.14, "s_dph": 1018268, "dok": "zm24_2025", "paragrafy": ["3419"]},
+    {"datum": "2026-02-26", "skupina": "skola", "co": "Projekt školy – dodatek č. 2 (vícepráce)", "kdo": "ATELIER RAW a Pelčák a partneři architekti", "bez_dph": 14266310, "pozn": "dodatek č. 3 (29. 9. 2026) 14 366 310 Kč bez DPH", "dok": "zm25_2026", "paragrafy": ["3119"], "sekce": "skola", "prubeh": [{"datum": "2026-09-29", "co": "Dodatek č. 3", "bez_dph": 14366310, "dok": "zm28_2026"}]},
+    {"datum": "2026-05-12", "skupina": "obec", "co": "Záměr koupě areálu: pozemky p. č. 22/3, 23/1, 23/2, 23/9 a stavba č. ev. 57", "kdo": "soukromý prodávající", "bez_dph": null, "s_dph": 30500000, "pozn": "nejvýše 30,5 mil. Kč, hrazeno úvěrem; kupní i úvěrová smlouva podléhají dalšímu schválení zastupitelstvem", "dok": "zm26_2026"},
+    {"datum": "2026-05-12", "skupina": "obec", "co": "Cyklostezka Šlapanicko, úsek S18a – podíl Pozořic", "kdo": "Sivice, Tvarožná, Kovalovice", "bez_dph": null, "s_dph": 559079.1, "dok": "zm26_2026", "paragrafy": ["2219"]},
+    {"datum": "2026-09-29", "skupina": "skola", "co": "Vybavení školy – AV technika", "kdo": "AV MEDIA SYSTEMS, a.s.", "bez_dph": 14387180, "dok": "zm28_2026", "paragrafy": ["3119"], "sekce": "skola"},
+    {"datum": "2026-09-29", "skupina": "skola", "co": "Vybavení školy – nábytek", "kdo": "SANTAL spol. s r.o.", "bez_dph": 8475140.03, "dok": "zm28_2026", "paragrafy": ["3119"], "sekce": "skola"}
+  ],
+  "dotace_spolkum_2025": [
+    ["Orel jednota Pozořice", 400000], ["Římskokatolická farnost Pozořice", 250000], ["TJ Sokol Pozořice", 200000], ["SK Pozořice", 200000],
+    ["Junák – český skaut, středisko Pozořice", 80000], ["SDH Pozořice", 60000], ["Generace Care", 45000], ["ZUŠ Pozořice, p. o.", 42000],
+    ["Spolek Na Dělňáku", 40000], ["Kavyl z. s.", 30000], ["Myslivecký spolek Viničné Šumice", 25000], ["Dotyk II, o. p. s.", 24199],
+    ["ZO ČSOP Pozořice", 20000], ["ZO ČSŽ Pozořice – klub žen", 20000], ["Občanský projekt (fyzická osoba)", 15000], ["SK Grušáci Sivice", 12000],
+    ["Mateřské centrum Človíček", 10000], ["Sejděme se", 7000], ["Jezdecký klub Roketnice", 5000]
+  ],
+  "pripravovane": {
+    "usneseni": "154/ZM/6-2024 (10. 12. 2024): zastupitelstvo schválilo projektovou přípravu, odhadované ceny díla",
+    "dok": "zm16_2024",
+    "akce": [
+      ["Přestavba č. p. 250", 50000000], ["Ulice Jezerská", 22000000], ["Větřák", 11000000], ["Pod Poustkou", 9000000],
+      ["Hřbitov a odvodnění", 6000000], ["Parkoviště před hřbitovem", 6000000], ["DPS – zateplení fasády", 5000000],
+      ["Hasičská zbrojnice – rekonstrukce a zateplení", 3000000], ["Zázemí technické skupiny", 3000000], ["Sál v Dělnickém domě", 3000000],
+      ["Výtah na radnici", 2000000], ["FVE na radnici", 400000]
+    ]
+  }
+}

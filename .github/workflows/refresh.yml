@@ -1,0 +1,32 @@
+# Jednou týdně obnoví kalendář svozu odpadu a sezónní družicové snímky ve web/data/
+# a změny uloží do repozitáře. Lze spustit i ručně (Actions → Obnova dat → Run workflow).
+# Kdo tuhle automatiku nechce, může soubor smazat a pouštět `php tools/refresh.php` sám.
+name: Obnova dat
+
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: curl, gd, mbstring
+      - run: php tools/refresh.php
+      - name: Uložit změny
+        run: |
+          git add web/data
+          if git diff --cached --quiet; then
+            echo "Beze změny."
+          else
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "data: obnova svozu odpadu a sezónních snímků"
+            git push
+          fi

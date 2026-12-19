@@ -1,0 +1,15 @@
+#mapa-navrhu { margin: 1rem 0 2rem; scroll-margin-top: 5rem }
+#mapa-navrhu .mapa-box { height: clamp(22rem, 54vh, 31rem) }
+#mapa-navrhu [hidden] { display: none }
+.navrhy-volby { display: flex; flex-wrap: wrap; gap: .4rem; margin: .7rem 0 }
+#mapa-navrhu button { padding: .27rem .62rem; border: 1px solid #839a92; border-radius: .4rem; background: white; color: #234d48; cursor: pointer; font: inherit; font-size: .8125rem; line-height: 1.35 }
+.navrhy-seznam { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem }
+.navrhy-seznam h4 { margin: .7rem 0 .3rem }
+.navrhy-seznam details { border-bottom: 1px solid #cfdbd6; padding: .45rem 0 }
+.navrhy-seznam summary { cursor: pointer }
+.navrhy-seznam summary b, .navrhy-bod b { background: #245b40; color: white; border-radius: .4rem; padding: .1rem .35rem }
+[data-oblast="Jezera"] summary b, .navrhy-bod.jezera b { background: #175774 }
+[data-oblast="Pole"] summary b, .navrhy-bod.pole b { background: #814c1f }
+.navrhy-bod b { display: grid; place-items: center; box-sizing: border-box; width: 100%; height: 100%; border: 2px solid white; box-shadow: 0 1px 4px #3459; font: bold 13px system-ui }
+#mapa-navrhu .leaflet-popup-content p { margin: .55rem 0 }
+@media (max-width: 700px) { .navrhy-seznam { grid-template-columns: 1fr; gap: 0 } }

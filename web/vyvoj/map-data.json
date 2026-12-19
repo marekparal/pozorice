@@ -1,0 +1,228 @@
+{
+  "bbox": [
+    -586842.312524671,
+    -1162120.9314414328,
+    -582442.312524671,
+    -1158720.9314414328
+  ],
+  "crs": "EPSG:5514",
+  "years": [
+    2000,
+    2003,
+    2006,
+    2009,
+    2012,
+    2014,
+    2016,
+    2018,
+    2020,
+    2022
+  ],
+  "verification": [
+    {
+      "label": "1998",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "1999",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2000",
+      "coverage": 1.0,
+      "variance": 71.1
+    },
+    {
+      "label": "2001",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2002",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2003",
+      "coverage": 1.0,
+      "variance": 109.7
+    },
+    {
+      "label": "2004",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2005",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2006",
+      "coverage": 1.0,
+      "variance": 86.7
+    },
+    {
+      "label": "2007",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2008",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2009",
+      "coverage": 1.0,
+      "variance": 90.4
+    },
+    {
+      "label": "2010",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2011",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2012",
+      "coverage": 1.0,
+      "variance": 96.6
+    },
+    {
+      "label": "2013",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2014",
+      "coverage": 1.0,
+      "variance": 109.1
+    },
+    {
+      "label": "2015",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2016",
+      "coverage": 1.0,
+      "variance": 106.3
+    },
+    {
+      "label": "2017",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2018",
+      "coverage": 1.0,
+      "variance": 115.3
+    },
+    {
+      "label": "2019",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2020",
+      "coverage": 1.0,
+      "variance": 92.0
+    },
+    {
+      "label": "2021",
+      "coverage": 0.0,
+      "variance": 0.0
+    },
+    {
+      "label": "2022",
+      "coverage": 1.0,
+      "variance": 93.3
+    },
+    {
+      "label": "2023",
+      "coverage": 0.0,
+      "variance": 0.0
+    }
+  ],
+  "downloads": [
+    {
+      "label": "historical",
+      "coverage": 1.0,
+      "variance": 115.1,
+      "width": 1760,
+      "height": 1360
+    },
+    {
+      "label": "2000",
+      "coverage": 1.0,
+      "variance": 82.8
+    },
+    {
+      "label": "2003",
+      "coverage": 1.0,
+      "variance": 121.4
+    },
+    {
+      "label": "2006",
+      "coverage": 1.0,
+      "variance": 99.5
+    },
+    {
+      "label": "2009",
+      "coverage": 1.0,
+      "variance": 100.0
+    },
+    {
+      "label": "2012",
+      "coverage": 1.0,
+      "variance": 105.3
+    },
+    {
+      "label": "2014",
+      "coverage": 1.0,
+      "variance": 118.8
+    },
+    {
+      "label": "2016",
+      "coverage": 1.0,
+      "variance": 113.9
+    },
+    {
+      "label": "2018",
+      "coverage": 1.0,
+      "variance": 121.8
+    },
+    {
+      "label": "2020",
+      "coverage": 1.0,
+      "variance": 102.8
+    },
+    {
+      "label": "2022",
+      "coverage": 1.0,
+      "variance": 102.3
+    }
+  ],
+  "retrieved": "2026-11-01",
+  "current_source": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer",
+  "cadastre": {
+    "service": "https://services.cuzk.gov.cz/wms/wms.asp",
+    "layers": "hranice_parcel_i,dalsi_p_mapy_i",
+    "tile_grid": [
+      4,
+      4
+    ],
+    "tile_size": [
+      1100,
+      850
+    ],
+    "version": "1.1.1",
+    "crs": "EPSG:5514"
+  }
+}

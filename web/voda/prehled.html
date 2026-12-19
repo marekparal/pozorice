@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Přehled opatření | Voda v krajině Pozořic</title>
+<script src="assets/nav.js?v=725930e6"></script>
+<meta name="description" content="Co je v Pozořicích s vodou, co už obec schválila v územním plánu 2009, co se dá udělat v lese, na Jezerách a na polích a kdo to zaplatí. Nezávislý místní web s mapou a zdroji.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="assets/style.css?v=9eee04de3">
+<!-- meta:share -->
+<link rel="canonical" href="https://arcs.cz/pozorice/voda/prehled.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Voda v krajině Pozořic">
+<meta property="og:title" content="Přehled opatření | Voda v krajině Pozořic">
+<meta property="og:description" content="Co je v Pozořicích s vodou, co už obec schválila v územním plánu 2009, co se dá udělat v lese, na Jezerách a na polích a kdo to zaplatí. Nezávislý místní web s mapou a zdroji.">
+<meta property="og:url" content="https://arcs.cz/pozorice/voda/prehled.html">
+<meta property="og:image" content="https://arcs.cz/pozorice/voda/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jezera u Pozořic na leteckém snímku z roku 1953">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d4f72">
+<!-- /meta:share -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z' fill='%232b6f9e'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Voda v krajině Pozořic","inLanguage":"cs","about":{"@type":"Place","name":"Pozořice","geo":{"@type":"GeoCoordinates","latitude":49.2097,"longitude":16.7908}},"description":"Nezávislý místní web o zadržování vody v krajině Pozořic a osady Jezera."}
+</script>
+<style>
+#mapka-opatreni { margin: 1.5rem 0; scroll-margin-top: 5rem }
+#mapka-opatreni .mapa-box { height: clamp(19rem,55vh,28rem) }
+#mapka-opatreni button { margin: .38rem .45rem .38rem 0; cursor: pointer }
+#mapka-opatreni [hidden] { display: none }
+.vpo-bod span { display: inline-block; transform: translate(-50%,-50%); padding: 2px 5px; border: 2px solid white; border-radius: 12px; background: #18546a; color: white; font: bold 12px/16px system-ui; box-shadow: 0 1px 4px #3458 }
+.vpo tr:target { outline: 2px solid #277287; outline-offset: -2px; background: #e5f3f3 }
+.vpo tr { scroll-margin-top: 5rem }
+</style>
+<link rel="stylesheet" href="assets/navrhy-mapa.css?v=55b686594">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z" fill="#2b6f9e"/></svg>Voda v krajině Pozořic</a>
+  <nav class="menu" aria-label="Hlavní navigace">
+    <a class="sek" href="#pribeh">Příběh</a><a href="#mapa">Mapa</a><a class="sek" href="#schvaleno">Schváleno</a><a class="sek" href="#realita">Proč to nejde</a><a href="#co-udelat">Co udělat</a><a href="#lide-a-voda">Lidé a voda</a><a class="sek" href="#mereni">Měření</a><a class="sek" href="#jinde">Jinde</a><a class="sek" href="#penize">Peníze</a><a href="#zapojit-se">Zapojit se</a>
+    <a class="strong" href="pro-zastupitele.html">Pro zastupitele</a><a href="jezera.html">Jezera</a><a href="v-obci.html">V obci</a><a href="metody.html">Metody</a><a href="kontakty.html">Kontakty</a><a href="plan.html">Plán</a>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <p class="kicker">Pozořice · Jezera · povodí Roketnice</p>
+  <h1>Jezera bez jezer. Osm vodních opatření v územním plánu, postavené jedno. Tady je proč – a co se dá udělat jinak.</h1>
+  <p class="lead">Pozořice mají dvě třetiny katastru v lese, potok, který dal jméno celému mikroregionu, a od roku 2009 schválený územní plán s osmi vodními opatřeními. Tento web shrnuje, co už obec schválila, co se dá ještě udělat a kolik by to stálo. U čísel jsou uvedené zdroje. Co není jisté, je označeno <span class="overujeme">ověřujeme</span>.</p>
+  <div class="cisla">
+    <div><b>69 %</b><small>katastru je lesní půda (cca 1 070 ha z 1 549 ha) – ÚP 2009, Program rozvoje městyse</small></div>
+    <div><b>8 → 1</b><small>vodních opatření v ÚP 2009 jako veřejně prospěšná; realizována zatím retenční nádrž Panská zahrada (2023–24)</small></div>
+    <div><b>17 let</b><small>má obec v ruce nástroj VPO: předkupní právo a možnost vyvlastnění pro vodní opatření</small></div>
+    <div><b>12,4 km</b><small>měří Roketnice od pramene pod Velkou Babou po ústí do Říčky</small></div>
+  </div>
+  <div class="akce"><a class="btn" href="pro-zastupitele.pdf?v=3a66c5cb" download>Stáhnout podklad k tisku (PDF, 8 stran)</a><a class="btn sek" href="zkusebni-linka.html#snimek-1">Otevřít prezentaci</a><a class="btn sek" href="#video-lesni-linka">Video: Jak bagr zadrží vodu</a><a class="btn" href="pro-zastupitele.html">Podklad pro zastupitele</a><a class="btn sek" href="mapa.html">Mapa na celou obrazovku</a></div>
+</div></section>
+
+<section class="blok" id="pribeh"><div class="wrap">
+  <h2>Příběh: od šesti rybníčků k zástavbě</h2>
+  <p class="lead">Osada Jezera dostala jméno podle jezírek, která tu byla. Dnes po nich zbyly názvy ulic Na rybníčku a Na rybníku a vzpomínky pamětníků.</p>
+  <ol class="osa">
+    <li><b>1710</b>Osada Jezera založena knížetem Janem Adamem z Lichtenštejna na mýtině panského lesa; jméno podle četných místních jezírek. V roce 1711 tu stálo 17 chalup.</li>
+    <li><b>1836–1852</b>II. vojenské mapování zachycuje krajinu před melioracemi; u osady je zakreslena vodní plocha. <a href="mapa.html#jezera-1840">Mapa 1840 v mapě.</a></li>
+    <li><b>1942</b>Jezera administrativně sloučena s Pozořicemi (podle některých pramenů 1947); katastr začleněn 1973.</li>
+    <li class="suchy"><b>70. léta</b>Systematické odvodnění drenáží. Územní plán 2009 ho vede jako stávající a žádá postupně nahradit sporadickou drenáží.</li>
+    <li><b>2009</b>Nový územní plán: osm vodních opatření (poldry, mokřady, revitalizace potoků, nádrž Haltýře) jako veřejně prospěšná opatření.</li>
+    <li class="suchy"><b>2016</b>Změna č. 1 ÚP přidává bydlení v trati Haltýře (dílčí změna 1.6) – tam, kde má ÚP navrženou nádrž a bývalé obecní prameniště. <span class="overujeme">kolizi ověřujeme</span></li>
+    <li><b>2023–2024</b>Retenční nádrž Panská zahrada: 10,49 mil. Kč, zhotovitel Aquasys, s dotací. První realizované opatření.</li>
+    <li class="suchy"><b>2026</b>Zbývajících sedm opatření čeká. Sucho pokračuje; stav VPO po Změně č. 2 (2022) <span class="overujeme">ověřujeme</span>.</li>
+  </ol>
+  <div class="pozn klid">Starostka Tereza Jiráčková v Pozořickém zpravodaji 3/2023 píše, že pamětníci vzpomínají na Jezerách na šest různě velkých rybníčků a že by stálo za to najít místo pro vodní plochu, která by Jezerům vrátila význam názvu. Politická vůle tedy existuje; chybí místo, projekt a žádost. (<a href="https://pozorice.cz/files/pozorice/gallery/9516/64fed8dec72f2_PozorickyZpravodaj-2023-3.pdf" rel="noopener">zpravodaj 3/2023, PDF</a>)</div>
+  <figure class="porovnani-box">
+    <div class="porovnani" style="--x:50%">
+      <img src="assets/img/jezera-1953.jpg" alt="Jezera u Pozořic na leteckém snímku z roku 1953: úzké pásy polí, meze, úvozy, zástavba jen podél silnice" width="1400" height="800" loading="lazy">
+      <img class="po" src="assets/img/jezera-dnes.jpg" alt="Jezera u Pozořic na současném ortofotu: scelená pole, zahrádky v lese a nová zástavba" width="1400" height="800" loading="lazy">
+      <div class="delic"></div>
+      <span class="stitek l">1953</span><span class="stitek r">dnes</span>
+      <input type="range" min="0" max="100" value="50" aria-label="Porovnání snímků 1953 a dnes">
+    </div>
+    <figcaption>Jezera 1953 a dnes, stejný výřez 1,4 × 0,8 km. Přetáhněte posuvník. Historická ortofotomapa © CENIA 2010 a © GEODIS BRNO, spol. s r.o. (CC BY 4.0); Ortofoto ČR © ČÚZK.</figcaption>
+  </figure>
+  <h3 id="pozorice-v-case">Jak rostou Pozořice</h3>
+  <p>V atlasu <a href="../vyvoj/"><strong>Pozořice v čase</strong></a> je zachyceno, jak se Pozořice rozrůstaly. Najděte na mapě svou ulici a porovnejte katastr z roku 1826 s leteckými snímky z let 1953 a 2024. Tam, kde přibyly domy, potřebují lidé pitnou vodu a obec musí řešit, kam při lijáku odteče voda ze střech a ulic a kde se může vsáknout.</p>
+  <p><a href="jezera.html">Celý příběh Jezer: historie, trať Haltýře, zástavba a odtok →</a></p>
+</div></section>
+
+<section class="blok" id="mapa"><div class="wrap">
+  <h2>Mapa</h2>
+  <p><strong>Nad Jezerami se navrhuje na prvních 50 metrech lesní linky S3 vyhloubit šest mělkých jam a mezi nimi ponechat zemní hrázky.</strong> Červeně je vyznačen první úsek, fialově přerušovaně trasy S3–S5 navržené pro větší etapu. Kliknutím na trasu nebo její značku otevřete podrobnosti.</p>
+  <p>Toky a vodní plochy jsou z OpenStreetMap. Body vodních opatření z ÚP 2009 jsou <b>umístěné orientačně</b> podle názvů tratí, ne z výkresů územního plánu; přesné polohy doplníme z výkresu 1c (VPS/VPO). Kliknutím na bod se otevře karta opatření.</p>
+  <div class="legenda"><span><i style="background:#2f8f4e"></i>realizováno</span><span><i style="background:#c8671f"></i>nerealizováno</span><span><i style="background:#5b6b73"></i>stávající ÚSES</span><span><i style="background:#9a9a9a"></i>poloha neznámá</span><span><i class="l" style="background:#2b6f9e"></i>vodní tok</span><span><i class="l" style="background:#1f2a2e"></i>hranice obce</span></div>
+  <p><a href="lesni-trasy/">Sedm lesních tras · mapy, výškové profily a GPS</a> · <a href="mapa.html?pohled=lesni-trasy">Zobrazit trasy a změny porostu na mapě</a></p>
+  <div class="akce"><button type="button" class="btn sek" id="lesni-plan" disabled>Přiblížit lesní návrhy</button><button type="button" class="btn sek" id="cela-obec" disabled>Zobrazit celou obec</button></div>
+  <div id="mapa-mala" class="mapa-box" role="region" aria-label="Mapa vodních opatření v Pozořicích"></div>
+  <div class="akce"><a class="btn sek" href="mapa.html">Celá obrazovka, ortofoto a lesy</a><a class="btn sek" href="mapa.html#jezera-1840">Jezera na mapě z roku 1840</a><a class="btn sek" href="mapa.html?pohled=jezera-1953">Jezera na ortofotu 1953</a><a class="btn sek" href="mapa.html?pohled=aopk">Toky a překážky v Pozořicích (AOPK)</a></div>
+  <h3>Překryvné mapy: co je v celé obrazovce navíc</h3>
+  <div class="karty">
+    <article class="karta"><h3>Staré mapy</h3><p>I., II. a III. vojenské mapování (1764–1880) jako průhledná vrstva nad dnešní mapou, z Virtuální mapové sbírky VÚGTK. Na mapě z let 1836–52 jsou vidět rybníky, které dnes chybí. Císařské otisky stabilního katastru (1826–43) má ČÚZK jen v <a href="https://ags.cuzk.cz/archiv/" rel="noopener">aplikaci Archiv</a>, bez veřejné služby.</p></article>
+    <article class="karta"><h3>Ortofoto 1953</h3><p>Letecké snímky z prvního celostátního snímkování (CENIA, 1952–54): krajina před scelením polí, s mezemi, úvozy a prvními domy na Jezerách. Služba běží jen v S-JTSK, mapa proto převádí jednotlivé dlaždice při zobrazení.</p></article>
+    <article class="karta"><h3>Reliéf z LiDARu a katastr</h3><p>Stínovaný reliéf ČÚZK (DMR 5G) ukáže hráze zaniklých rybníčků, meze a úvozy i pod lesem. Katastrální mapa s čísly parcel se zapne od přiblížení 15 a hodí se při jednání s vlastníky.</p></article>
+  </div>
+  <div class="pozn"><b>Historické meliorace.</b> Hnědou přerušovanou čarou mapa vyznačuje odvodněné plochy jižně od městyse (1911) a na východě (1978). Jejich obrys neurčuje trasy jednotlivých trubek. Ověřené výusti a šachty mají vlastní bodovou vrstvu. <a href="https://mze.gov.cz/public/portal/mze/farmar/LPIS/data-melioraci">Zdroj: Zemědělská vodohospodářská správa/Ministerstvo zemědělství</a>.</div>
+</div></section>
+
+<section class="blok" id="schvaleno"><div class="wrap">
+  <h2>Co už obec schválila</h2>
+  <p>Územní plán Pozořice z roku 2009 vymezuje jako <b>veřejně prospěšná opatření</b> osm vodních opatření: nádrž v Panské zahradě, která se postavila, a sedm nerealizovaných – tři revitalizace potoků, čtyři poldry s mokřady a mokřad Vrchní lány. K nim patří tři záchytné příkopy, které bez poldrů nedávají smysl, a krajinná opatření ÚSES; v tabulce jsou, do osmi se nepočítají. Pro veřejně prospěšná opatření může obec pozemky vyvlastnit a má na ně předkupní právo – nástroj, který obec má, ale sama rozhoduje, zda a kdy ho použije. Má ho 17 let; <a href="#realita">proč ho zatím nepoužila</a>, je níže.</p>
+  <p>Stav v tabulce vychází z ÚP 2009. Platnost po Změně č. 2 (2022) ověřujeme v úplném znění ÚP u odboru výstavby MěÚ Šlapanice.</p>
+  <div id="mapka-opatreni">
+    <h3>Mapa schválených opatření</h3>
+    <p>Čísla na mapě odpovídají označení v tabulce. Kliknutím na bod zobrazíte podrobnosti, kliknutím na číslo v tabulce přiblížíte místo.</p>
+    <div class="mapa-box" role="region" tabindex="0" aria-label="Orientační polohy opatření z územního plánu"></div>
+    <button type="button" class="btn sek" hidden>Ukázat všechna místa</button>
+    <small>Body označují přibližné polohy. Body Čtvrtě (101) a Vrchní lány (122) označují přibližné středy podle <a href="https://www.slapanice.cz/progres/lib/files.php?id=14640">výkresu 1c územního plánu</a>.</small>
+    <span role="status"></span>
+  </div>
+  <div class="tab-wrap">
+  <!-- build:vpo -->
+<table class="tab vpo"><thead><tr><th>VPO č.</th><th>Opatření</th><th>Trať / místo</th><th>Stav podle ÚP 2009 / ověřeno 2026</th><th>Poznámka a zdroj</th></tr></thead><tbody><tr id="vpo-97"><td class="num">97</td><td>Poldr, mokřad Panská zahrada<br><small>poldr / mokřad</small></td><td>Panská zahrada, JV od centra</td><td><span class="stav stav-ok">Realizováno</span></td><td><small>Retenční nádrž, Aquasys, 10 490 000 Kč, 2023–24, s dotací<br>VPO 89 (odtrubnění Pozořického potoka) na ni navazuje<br>Zdroj: Pozořický zpravodaj 3/2023</small></td></tr><tr id="vpo-89"><td class="num">89</td><td>Revitalizace Pozořického potoka včetně odtrubnění<br><small>revitalizace toku</small></td><td>Panská zahrada → lokalita B2 Lepky</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>ÚP: „otevřít zatrubněnou část vodoteče (Pozořický potok)“<br>Zdroj: ÚP 2009 kap. 4.4.4, 5.2.6, 7.2.1</small></td></tr><tr id="vpo-90"><td class="num">90</td><td>Revitalizace přítoku Kovalovického potoka + vodní nádrž Haltýře<br><small>revitalizace + nádrž</small></td><td>trať Haltýře (bývalé obecní prameniště), V od Jezer</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>Změna č. 1 (2016) dílčí změna 1.6 přidala v trati Haltýře bydlení na ploše zahrad – ověřit kolizi<br>Zdroj: ÚP 2009 kap. 4.4.4–4.4.5, 7.2.1</small></td></tr><tr id="vpo-124"><td class="num">124</td><td>Revitalizace Tvaroženského potoka<br><small>revitalizace toku</small></td><td>JZ část katastru, k LBC Čtvrtě</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>Souběh s navrženou cyklotrasou (VPS 109)<br>Zdroj: ÚP 2009 kap. 7.2.1</small></td></tr><tr id="vpo-91"><td class="num">91</td><td>Záchytný příkop Vinohrádky a Katov → poldr V pekle<br><small>záchytný příkop</small></td><td>Vinohrádky, Katov</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>—<br>Zdroj: ÚP 2009 kap. 4.4.6, 7.2.2</small></td></tr><tr id="vpo-92"><td class="num">92</td><td>Záchytný příkop Kopaniny → poldr<br><small>záchytný příkop</small></td><td>Kopaniny, Z okraj sídla</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>—<br>Zdroj: ÚP 2009 kap. 7.2.2</small></td></tr><tr id="vpo-93"><td class="num">93</td><td>Záchytný příkop Kopaniny mezi poldry<br><small>záchytný příkop</small></td><td>Kopaniny</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>—<br>Zdroj: ÚP 2009 kap. 7.2.2</small></td></tr><tr id="vpo-94"><td class="num">94</td><td>Poldr, mokřad Kopaniny<br><small>poldr / mokřad</small></td><td>Kopaniny</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>—<br>Zdroj: ÚP 2009 kap. 4.4.5, 7.2.3</small></td></tr><tr id="vpo-95"><td class="num">95</td><td>Poldr, mokřad Kopaniny u Ostrůvku<br><small>poldr / mokřad</small></td><td>Kopaniny, u Ostrůvku (ul. Úvoz)</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>—<br>Zdroj: ÚP 2009 kap. 7.2.3</small></td></tr><tr id="vpo-96"><td class="num">96</td><td>Poldr, mokřad Vinohrádky – V pekle (Katov)<br><small>poldr / mokřad</small></td><td>Vinohrádky, V pekle, JZ od centra</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>—<br>Zdroj: ÚP 2009 kap. 4.4.5, 7.2.3</small></td></tr><tr id="vpo-98"><td class="num">98</td><td>Poldr, mokřad Kněží hora<br><small>poldr / mokřad</small></td><td>pod Kněží horou, S nad ul. Šumickou</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>—<br>Zdroj: ÚP 2009 kap. 4.4.5, 7.2.3</small></td></tr><tr id="vpo-122"><td class="num">122</td><td><a href="vpo-122-vrchni-lany.html">Interakční prvek s mokřadem Vrchní lány, 2,2 ha</a><br><small>interakční prvek s mokřadem</small></td><td>Vrchní lány, parc. 457 PK</td><td><span class="stav stav-ne">Dokončení nedoloženo</span></td><td><small>Cílové společenstvo mokřadní, dřevinné<br>Zdroj: ÚP 2009 kap. 5.2.4, 7.2.4</small></td></tr><tr id="vpo-101"><td class="num">101</td><td><a href="vpo-101-ctvrte.html">LBC Čtvrtě + 2 větve biokoridorů</a><br><small>ÚSES</small></td><td>jižní část katastru, u železniční vlečky</td><td><span class="stav stav-ne">Dokončení nedoloženo</span></td><td><small>Jediné biocentrum k založení na orné půdě<br>0,5 → 3 ha<br>LBK 1 vodní/dřevinná 300 m<br>Zdroj: ÚP 2009 kap. 5.2.3, 7.2.4</small></td></tr><tr id="vpo-121"><td class="num">121</td><td>Ochranné zalesnění Vinohrádky, cca 1,1 ha<br><small>ochranné zalesnění</small></td><td>Vinohrádky</td><td><span class="stav stav-ne">Nerealizováno</span></td><td><small>Funkce půdoochranná<br>Zdroj: ÚP 2009 kap. 5.2.4, 7.2.4</small></td></tr></tbody></table>
+<!-- /build:vpo -->
+  </div>
+  <div class="pozn silna"><b>Některá opatření mohla být vypuštěna.</b> Zpráva o uplatňování ÚP z roku 2013 uvádí, že Změna č. 1 „prověří potřebu zachování nezrealizovaných VPS a VPO“. Úplné znění po Změně č. 2 je na webu ORP Šlapanice (<a href="https://www.slapanice.cz/platna-upd-pozorice" rel="noopener">přehled platné ÚPD</a>).</div>
+  <p>ÚP dále ukládá otevřít zatrubněný Pozořický potok v Panské zahradě, postupně nahradit systematickou drenáž sporadickou a pro nové zastavované plochy stanoví maximální odtok 10 l/s/ha a součinitel odtoku pozemku rodinného domu nejvýše 0,4.</p>
+</div></section>
+
+<section class="blok" id="realita"><div class="wrap">
+  <h2>Proč to nejde samo</h2>
+  <p>Osm opatření v územním plánu vypadá jako hotový plán. Není. Je férové říct, proč sedm z nich sedmnáct let leží, a co z toho plyne. Nic neselhalo – jen nikdo nebyl ten, kdo za to odpovídá. A Panská zahrada ukazuje, že když se obec rozhodne, jde to.</p>
+  <div class="karty">
+    <article class="karta"><h3>Územní plán nic nestaví</h3><p>Veřejně prospěšné opatření v územním plánu je právo, ne rozhodnutí. Obec <i>smí</i> pozemky vyvlastnit a má předkupní právo. Nikomu to neukládá termín, nevyčleňuje korunu, nikdo za to neodpovídá. Prvním krokem je zadání projektové dokumentace a ten u sedmi opatření zatím nikdo neudělal. Zpráva o uplatňování ÚP z roku 2013, podklad Změny č. 1 (2016), navíc slibovala „prověřit potřebu zachování nerealizovaných VPO“, což je úřední jazyk pro „možná je vypustíme“. Zda k tomu došlo, zjistíme až z úplného znění po Změně č. 2 (2022) – <span class="overujeme">ověřujeme</span>.</p></article>
+    <article class="karta"><h3>Jedno opatření, deset let</h3><p>Nádrž v Panské zahradě měla hotovou dokumentaci a stavební povolení už v roce 2013. Stavět se začalo v červnu 2023, za 10,5 milionu, s evropskými penězi. Deset let na nejjednodušší opatření: obecní pozemky uprostřed obce. Zbytek čeká ve frontě za něčím, co teprve doběhlo. Zároveň je to důkaz, že obec takovou stavbu dotáhne, když se pro ni rozhodne.</p></article>
+    <article class="karta"><h3>Poldry leží na cizích polích</h3><p>Kopaniny, Vinohrádky, Kněží hora, Vrchní lány: orná půda soukromých vlastníků, pravděpodobně v pachtu zemědělské firmy. Bez komplexních pozemkových úprav musí obec každý metr vykoupit nebo vyvlastnit. Žádné zastupitelstvo to nedělá rádo a sousedům se nevysvětluje snadno, proč má na jejich poli stát mokřad. SPÚ vede <a href="pro-zastupitele.html#pozemkove-upravy">komplexní pozemkovou úpravu v Pozořicích</a> jako plánovanou. Datum zahájení zatím neuvádí. Bez nich je část „pole“ na tomto webu spíš desetiletý program než projekt.</p></article>
+    <article class="karta"><h3>Voda v krajině prohrála s vodou v trubkách</h3><p>Obec s rozpočtem kolem 45 milionů ročně dělala kanalizaci, vodojem, cyklostezky a přístavbu školy za 59 milionů. To jsou věci, které lidé chtějí a vidí. Poldr na poli nikdo nepostrádá, dokud nepřijde přívalový déšť nebo nevyschne studna.</p></article>
+    <article class="karta"><h3>Haltýře: kde se priority obrátily</h3><p>V trati Haltýře má územní plán z roku 2009 nádrž na bývalém obecním prameništi. Změna č. 1 tam o sedm let později přidala bydlení. Není to spiknutí, je to obyčejná převaha zájmu: o pozemky pro domy někdo požádal, o nádrž nikdo. Totéž platí pro Jezera, kde zastavitelné plochy počítají s více než osmdesáti domy. Každý nový dům je zároveň hlas pro vodovod a proti louži.</p></article>
+  </div>
+  <h3>Co z toho plyne pro tento web</h3>
+  <div class="karty">
+    <article class="karta kroky pole"><h3>Pole</h3><p>Poldry, příkopy, Vrchní lány: nejdražší, nejpomalejší, nejvíc konfliktní. Jde to jen přes pozemkové úpravy a s podporou vlastníků. Nečekáme výsledek dřív než za pět až deset let.</p></article>
+    <article class="karta kroky jezera"><h3>Jezera</h3><p>Jedna vodní plocha je realistická, pokud se najde obecní nebo ochotný pozemek a pokud se dohodne dřív, než se zastaví trať Haltýře. Starostka to sama navrhla v roce 2023; čas hraje proti.</p></article>
+    <article class="karta kroky"><h3>Les</h3><p>Jediná část bez protistrany. Les nad Jezery je podle dostupných podkladů státní (<span class="overujeme">ověřujeme</span>), Lesy ČR mají vlastní precedens z Beskyd a Jizerek, opatření se dělá jen na linkách, které sami odepsali, a nikomu se nesahá na pozemek. Není to nejdůležitější opatření – je nejméně blokované. Proto s ním začínáme.</p></article>
+  </div>
+  <div class="pozn klid">Tento web tedy neslibuje, že se osm opatření postaví. Slibuje, že se o nich bude vědět, že se ověří, která z nich ještě platí, a jak lze začít zadržovat vodu v lese nad Jezerami.</div>
+</div></section>
+
+<section class="blok" id="co-udelat"><div class="wrap">
+  <h2>Co udělat: les · Jezera · pole</h2>
+<div id="mapa-navrhu">
+    <h3>Místa na mapě Pozořic</h3>
+    <p>Vyberte místo na mapě nebo v seznamu. Lesní body ukazují zastávky na trasách vytipovaných podle reliéfu a leteckých snímků. Na Jezerech a v polích jsou polohy orientační. U každé značky je popis místa.</p>
+    <div class="mapa-box" role="region" tabindex="0" aria-label="Mapa lesních cest a vodních opatření"></div>
+    <fieldset id="kurovec-cesty" hidden style="border:1px solid #b6c9bd;border-radius:.45rem;margin:.6rem 0;padding:.5rem .8rem">
+<legend>Lesní úseky a kůrovcová mapa</legend>
+<label><input type="checkbox" checked> Kůrovec · září 2021</label> <button type="button">Přiblížit L1–L3</button> <button type="button" data-walk>Detail lesní cesty L1</button>
+<small style="display:block"><b style="color:#303ab6">■ Modrá</b> · těžba v jehličnatých porostech 9/2020–9/2021. <b style="color:#9b4900">■ Oranžová</b> · nově zjištěné jehličnaté souše k 9/2021. Hnědé linie jsou zkoumané lesní cesty. Fialová přerušovaná spojnice při přiblížení ukazuje nejkratší vzdálenost k holině. <a href="https://nli.gov.cz/aktualizace-kurovcove-mapy-zari-2021/">Zdroj a metodika ÚHÚL / NLI</a>.</small></fieldset>
+    <div class="navrhy-volby" hidden aria-label="Přiblížit část mapy">
+<button type="button" data-oblast="Všechna místa">Všechna místa</button>
+<button type="button" data-oblast="Les">Les</button>
+<button type="button" data-oblast="Jezera">Jezera</button>
+<button type="button" data-oblast="Pole">Pole</button>
+<button type="button" data-oblast="Panská zahrada">Panská zahrada</button>
+</div><div class="navrhy-seznam">
+<div><h4>Les</h4>
+<p><a href="lesni-trasy/les-nad-jezery.html">Celý rozbor tří úseků nad Jezerami</a> · <a href="lesni-trasy/jezera-les.gpx" download>Stáhnout GPX</a></p>
+<details id="tip-L1" data-oblast="Les" data-lat="49.2207984" data-lon="16.7929199" data-line='[[49.2203939,16.7932192],[49.2204354,16.7931927],[49.220476,16.7931634],[49.2205163,16.793133],[49.2205566,16.7931025],[49.2205969,16.7930721],[49.2206372,16.7930416],[49.2206775,16.7930112],[49.2207178,16.7929807],[49.2207581,16.7929503],[49.2207984,16.7929199],[49.2208387,16.7928894],[49.2208718,16.792844],[49.2209028,16.7927943],[49.2209339,16.7927447],[49.2209649,16.792695],[49.2209959,16.7926453],[49.221027,16.7925957],[49.221058,16.792546],[49.221089,16.7924963],[49.2211201,16.7924466]]'>
+<summary><b>L1</b> Lesní okraj severozápadně od Jezer</summary><p>Pokles 10,5 m na 100 m cesty podle DMR 5G ČÚZK.</p><p>Nejbližší mapovaná holina je asi 16 m od úseku, nejbližší nově zachycené souše asi 1,57 km (9/2021). Okraj holiny je v nejbližším místě mírně pod cestou. </p><p>V horní části Jezer uvádí plán z roku 2009 stoku DN 500 s výustí do vodoteče směrem k Roketnici. Spojení s L1 zbývá ověřit.  <a href="v-obci.html#vyusti">Popis výustí a výkres</a></p><svg role="img" aria-label="Výškový profil úseku od 382 do 372 metrů" viewBox="0 0 258 99" width="258" style="max-width:100%;height:auto;display:block"><path d="M18 19V78H238" fill="none" stroke="#65796c"/><polyline points="18,24.0 29,26.5 40,28.5 51,31.4 62,33.4 73,36.4 84,39.8 95,42.3 106,45.3 117,48.3 128,50.7 139,53.2 150,56.7 161,60.6 172,62.1 183,64.6 194,68.1 205,69.6 216,72.5 227,75.0 238,76.0" fill="none" stroke="#994a2a" stroke-width="3"/><g font-size="12" fill="currentColor"><text x="18" y="14">382 m n. m.</text><text x="197" y="66">372 m</text><text x="18" y="94">0 m</text><text x="207" y="94">100 m</text></g></svg><p><a href="lesni-trasy/les-nad-jezery.html#bod-1">Detail úseku a model odtoku</a></p></details>
+<details id="tip-L2" data-oblast="Les" data-lat="49.2261148" data-lon="16.7985728" data-line='[[49.2265483,16.79873],[49.2265034,16.7987322],[49.2264586,16.7987317],[49.2264149,16.7987153],[49.2263713,16.7986989],[49.2263283,16.7986788],[49.2262853,16.7986589],[49.226242,16.7986405],[49.2261987,16.798622],[49.2261565,16.7985986],[49.2261148,16.7985728],[49.2260736,16.7985454],[49.2260324,16.7985177],[49.2259913,16.7984901],[49.2259505,16.7984613],[49.2259127,16.7984242],[49.2258757,16.7983853],[49.2258405,16.7983425],[49.2258054,16.7982997],[49.2257702,16.7982569],[49.225737,16.7982114]]'>
+<summary><b>L2</b> Svah severně od zástavby Jezer</summary><p>Pokles 19,5 m na 100 m cesty podle DMR 5G ČÚZK.</p><p>Nejbližší mapovaná holina je asi 224 m od úseku, nejbližší nově zachycené souše asi 1,28 km (9/2021).</p><svg role="img" aria-label="Výškový profil úseku od 404 do 384 metrů" viewBox="0 0 258 99" width="258" style="max-width:100%;height:auto;display:block"><path d="M18 19V78H238" fill="none" stroke="#65796c"/><polyline points="18,24.0 29,25.1 40,25.1 51,28.5 62,32.5 73,34.9 84,37.9 95,40.5 106,43.7 117,46.9 128,50.4 139,53.3 150,56.8 161,59.7 172,62.1 183,65.3 194,67.7 205,70.1 216,72.0 227,74.1 238,76.0" fill="none" stroke="#994a2a" stroke-width="3"/><g font-size="12" fill="currentColor"><text x="18" y="14">404 m n. m.</text><text x="197" y="66">384 m</text><text x="18" y="94">0 m</text><text x="207" y="94">100 m</text></g></svg><p><a href="lesni-trasy/les-nad-jezery.html#bod-2">Detail úseku a model odtoku</a></p></details>
+<details id="tip-L3" data-oblast="Les" data-lat="49.2252920" data-lon="16.7889280" data-line='[[49.2257383,16.7889958],[49.2256943,16.7889813],[49.2256504,16.7889668],[49.2256063,16.7889541],[49.2255614,16.7889504],[49.2255165,16.7889466],[49.2254716,16.7889429],[49.2254267,16.7889392],[49.2253818,16.7889355],[49.2253369,16.7889317],[49.225292,16.788928],[49.2252471,16.7889243],[49.2252022,16.7889206],[49.2251576,16.7889147],[49.2251161,16.7888885],[49.2250745,16.7888623],[49.225033,16.7888361],[49.2249914,16.7888099],[49.2249498,16.7887837],[49.2249111,16.7887506],[49.2248771,16.7887056]]'>
+<summary><b>L3</b> Les západně od druhého úseku</summary><p>Pokles 21,3 m na 100 m cesty podle DMR 5G ČÚZK.</p><p>Nejbližší mapovaná holina je asi 355 m od úseku, nejbližší nově zachycené souše asi 1,39 km (9/2021).</p><svg role="img" aria-label="Výškový profil úseku od 368 do 347 metrů" viewBox="0 0 258 99" width="258" style="max-width:100%;height:auto;display:block"><path d="M18 19V78H238" fill="none" stroke="#65796c"/><polyline points="18,24.0 29,26.9 40,29.6 51,32.3 62,35.2 73,37.9 84,40.8 95,43.8 106,46.9 117,49.9 128,53.1 139,56.5 150,59.2 161,62.3 172,64.5 183,66.7 194,69.2 205,70.9 216,72.8 227,74.3 238,76.0" fill="none" stroke="#994a2a" stroke-width="3"/><g font-size="12" fill="currentColor"><text x="18" y="14">368 m n. m.</text><text x="197" y="66">347 m</text><text x="18" y="94">0 m</text><text x="207" y="94">100 m</text></g></svg><p><a href="lesni-trasy/les-nad-jezery.html#bod-3">Detail úseku a model odtoku</a></p></details>
+<details data-oblast="Les" data-lat="49.23147" data-lon="16.79945" id="tip-S3">
+        <summary><b>S3</b> Západní les · vějíř úvozů</summary>
+        <p>Vějíř hlubokých souběžných stop a dobře čitelná historická cesta. V dolní části lze při jedné zastávce porovnat, kudy voda skutečně pokračuje.</p>
+        <p><a href="lesni-trasy/#S3">Profil trasy, reliéf a letecké snímky</a></p></details>
+<details data-oblast="Les" data-lat="49.23162" data-lon="16.82376" id="tip-S4">
+        <summary><b>S4</b> Střed lesa · přímý koridor</summary>
+        <p>Dlouhá cesta ve spádu 12 % a zřetelné boční napojení. U bodu lze rozlišit přítok z boku od vody tekoucí po samotné lince.</p>
+        <p><a href="lesni-trasy/#S4">Profil trasy, reliéf a letecké snímky</a></p></details>
+<details data-oblast="Les" data-lat="49.23000" data-lon="16.83995" id="tip-S5">
+        <summary><b>S5</b> Východní les · podélné rýhy</summary>
+        <p>Historická cesta klesá přibližně 35 m. Na jižním konci je vedle její osy několik rýh. </p>
+        <p><a href="lesni-trasy/#S5">Profil trasy, reliéf a letecké snímky</a></p></details>
+</div>
+<div><h4>Jezera</h4>
+<details data-oblast="Jezera" data-lat="49.21700" data-lon="16.79750" id="tip-J1">
+        <summary><b>J1</b> Okolí ulice Na rybníčku</summary>
+        <p>Pamětníci zmiňují na Jezerech šest rybníčků. Název ulice je vodítkem pro hledání. Bod ukazuje okolí ulice podle značky VPS 38 ve výkresu.</p>
+        <p><a href="https://pozorice.cz/files/pozorice/gallery/9516/64fed8dec72f2_PozorickyZpravodaj-2023-3.pdf">Vzpomínka na rybníčky ve zpravodaji 3/2023</a></p></details>
+<details data-oblast="Jezera" data-lat="49.21560" data-lon="16.80470" id="tip-J2">
+        <summary><b>J2</b> Haltýře · bývalé prameniště</summary>
+        <p>Územní plán spojuje trať Haltýře s návrhem nádrže a obnovy přítoku Kovalovického potoka. Bod označuje okolí značky VPO 90.</p>
+        <p><a href="https://www.slapanice.cz/progres/lib/files.php?id=14640">Výkres 1c · VPO 90</a></p></details>
+</div>
+<div><h4>Pole</h4>
+<details data-oblast="Pole" data-lat="49.21590" data-lon="16.79120" id="tip-P1">
+        <summary><b>P1</b> Kopaniny · záchytný příkop</summary>
+        <p>VPO 92 vyznačuje příkop, kterým by voda z polí směřovala k navrženému poldru.</p>
+        <p><a href="https://www.slapanice.cz/progres/lib/files.php?id=14640">Výkres 1c · VPO 92</a></p></details>
+<details data-oblast="Pole" data-lat="49.20930" data-lon="16.78780" id="tip-P2">
+        <summary><b>P2</b> Vinohrádky – V pekle</summary>
+        <p>Územní plán zde vyznačuje poldr s mokřadem (VPO 96). Má na něj navazovat záchytný příkop od Vinohrádků a Katova.</p>
+        <p><a href="https://www.slapanice.cz/progres/lib/files.php?id=14640">Výkres 1c · VPO 96</a></p></details>
+<details data-oblast="Pole" data-lat="49.21250" data-lon="16.80090" id="tip-P3">
+        <summary><b>P3</b> Pod Kněží horou</summary>
+        <p>Pod Kněží horou vyznačuje územní plán další poldr s mokřadem (VPO 98).</p>
+        <p><a href="https://www.slapanice.cz/progres/lib/files.php?id=14640">Výkres 1c · VPO 98</a></p></details>
+<details data-oblast="Pole" data-lat="49.1969315" data-lon="16.8065808" id="tip-P4">
+        <summary><b>P4</b> Vrchní lány · mokřad</summary>
+        <p>U východní hranice katastru je ve výkresu plocha VPO 122. Bod leží přibližně v jejím středu. Program rozvoje městyse uvádí, že společnost Větřák založená Alešem Tinkou se věnovala remízu Vrchní lány. Ortofoto ukazuje souvislý porost ve východní části návrhu. Vodní režim zbývá ověřit v terénu. <a href="vpo-122-vrchni-lany.html">Porovnat remíz s výkresem</a>.</p>
+        <p><a href="https://www.slapanice.cz/progres/lib/files.php?id=14640">Výkres 1c · VPO 122</a> · <a href="https://pozorice.cz/files/pozorice/gallery/7285/65f82c873b632_Program-rozvoje-mestyse-Pozorice-2022-2027-aktualizace1.1.pdf">Zmínka o remízu</a></p></details>
+</div><div><h4>Panská zahrada</h4>
+<details data-oblast="Panská zahrada" data-lat="49.20753" data-lon="16.79353" id="tip-T1">
+  <summary><b>T1</b> Tůně u prameniště Pozořického potoka</summary>
+  <p>U prameniště vznikly tůně a byly vysazeny stromy a keře. Popisuje je už odůvodnění územního plánu z roku 2009. Značka ukazuje přibližný střed biocentra Panská zahrada. Přesné polohy jednotlivých tůní a jejich dnešní stav potřebujeme ověřit v terénu.</p>
+  
+  <p><a href="https://pozorice.cz/files/pozorice/gallery/7473/63b4219d128c2_03-pozo-odu.pdf">Odůvodnění ÚP</a> · <a href="https://pozorice.cz/files/pozorice/gallery/7285/65f82c873b632_Program-rozvoje-mestyse-Pozorice-2022-2027-aktualizace1.1.pdf">Program rozvoje městyse</a> · <a href="https://www.openstreetmap.org/way/33562490">Obrys biocentra</a></p></details>
+</div></div></div>
+  <div class="karty">
+    <article class="karta kroky">
+      <h3>1. Les: jáma–hráz–jáma</h3>
+      <figure id="video-lesni-linka"><video controls playsinline preload="none" poster="jak-bagr-prerusi-odtok.jpg" width="1280" height="720" style="display:block;width:100%;height:auto" aria-label="Jak bagr přeruší odtok nad cestou"><source src="jak-bagr-prerusi-odtok.mp4" type="video/mp4"></video><figcaption>Jak bagr přeruší odtok nad cestou · 1 min 52 s · <a href="jak-bagr-prerusi-odtok.mp4" download>Stáhnout video (MP4)</a></figcaption></figure>
+      <p id="les-nad-jezerami"><a href="../vyvoj/les.html"><strong>Les nad Jezerami na leteckých snímcích →</strong></a> Posuňte dělicí čáru a porovnejte stejný svah u Vildenberku v letech 2018 a 2020. Kde dřív stály souvislé koruny, je na novějším snímku otevřená plocha.</p>
+      <figure><img src="assets/img/rez-linka.svg" alt="Řez lesní linkou: jámy 3 × 2 × 1,5 m oddělené hrázkami 0,7 až 1,5 m, voda se vsakuje místo odtoku po svahu" width="640" height="220"></figure>
+      <p>Po kůrovcové těžbě zůstávají v lese zhutněné přibližovací linky, které fungují jako drenáž. Bagr je rozdělí na jámy, mezi nimiž zůstává kus původní linky jako hrázka. Metoda <a href="metody.html#valo">Štefana Vaľa</a> (Slovensko 2011), v ČR od 2020 v Beskydech pod vedením <a href="metody.html#kubin">Miroslava Kubína</a>.</p>
+      <ul><li><a href="mapa.html?pohled=jamy">První etapa na mapě</a>: 50 m na S3 pro šest mělkých jam. Pro navazující fázi plán vytipoval S3, S4 a S5.</li><li>Umístění jam a příjezd stroje projedná osoba pověřená zastupitelstvem s Lesní správou Bučovice.</li><li><a href="dotace-lesni-linka.html">Rozpočet prvních 50 metrů</a> a <a href="hlavni-faze.html#rozpocet">odhad hlavní fáze</a>.</li></ul>
+      <p><small>Jde o návrh k jednání, ne o plán. Bez dohody se správcem lesa se nic nekreslí ani nekope.</small></p>
+    </article>
+    <article class="karta kroky jezera">
+      <h3>2. Jezera: najít šest rybníčků, jeden vrátit</h3>
+      <p>Nejdřív zjistit, kde jezírka byla, pak najít místo, kde lze jedno vrátit, a teprve potom projekt.</p>
+      <ol><li>Staré mapy: <a href="mapa.html#jezera-1840">II. vojenské mapování</a> a <a href="mapa.html?pohled=jezera-1953">ortofoto 1953</a> přímo v mapě, císařské otisky stabilního katastru v <a href="https://ags.cuzk.cz/archiv/" rel="noopener">archivu ČÚZK</a>.</li><li>Pamětníci: kdo si rybníčky pamatuje, kde stály, kdy zmizely. <a href="#pametnici">Formulář níže</a>.</li><li>AOPK, Program péče o krajinu: tůně a malé vodní plochy s podporou až 100 % podle ceníku.</li></ol>
+      <p>Trať Haltýře (bývalé obecní prameniště, navržená nádrž VPO 90) je jediné místo, kde se voda a nová zástavba potkávají. Řešení: vrátit jednu vodní plochu <b>před</b> další etapou výstavby.</p>
+    </article>
+    <article class="karta kroky pole">
+      <h3>3. Pole: poldry a příkopy z ÚP</h3>
+      <p>Poldry Kopaniny, Vinohrádky – V pekle a Kněží hora, záchytné příkopy a mokřad Vrchní lány jsou v ÚP od roku 2009. Cesta k nim vede přes komplexní pozemkové úpravy a krajský program.</p>
+      <ul><li><b>Komplexní pozemkové úpravy</b> (SPÚ Brno): stát zaplatí řízení i stavbu společných zařízení, obec může požádat sama. Trvá 3–5 let.</li><li><b>Jihomoravský kraj, titul 2 „Zadržení vody v krajině“</b>: hradí i projektovou dokumentaci; termín ročníku 2027 zatím kraj nezveřejnil.</li><li>Geoportál SPÚ eviduje pro Pozořice plánovanou komplexní pozemkovou úpravu pod číslem 10066. <a href="pro-zastupitele.html#pozemkove-upravy">Stav v Pozořicích, Kovalovicích a Tvarožné</a>.</li></ul>
+    </article>
+  </div>
+  <figure class="karta"><img src="assets/img/maly-cyklus.svg" alt="Schéma malého vodního cyklu: les na severu zadržuje déšť, Roketnice teče přes Jezera a Pozořice do polí; zadržená voda se vypařuje a vrací jako místní déšť, voda odvedená drenáží odchází bez užitku" width="640" height="260"><figcaption><small>Malý vodní cyklus v povodí Roketnice: co se zadrží v lese, tůních a mokřadech, se vrací jako místní déšť. Co steče drenáží a zatrubněním, z území odejde.</small></figcaption></figure>
+</div></section>
+
+<section class="blok" id="lide-a-voda"><div class="wrap">
+  <h2>Kdo se věnuje vodě v Pozořicích a okolí</h2>
+  <div class="karty">
+    <article class="karta"><h3>ČSOP Pozořice</h3>
+      <p>Pozořičtí ochránci přírody pečují o mokřadní louku u Jelenice a obnovovali studánky. S místními skauty pracovali na ochraně pramenů a vydali mapu okolí Hostěnického potoka.</p>
+      <p>Ochránců přírody se můžete zeptat na starší mapy, pamětníky a péči o mokřad po jeho založení. <a href="mailto:info@csop-pozorice.cz">info@csop-pozorice.cz</a>.</p>
+      <p><a href="https://csop-pozorice.cz/kontakt/">Kontakt ČSOP</a> · <a href="https://pozorice.cz/files/pozorice/gallery/8373/63fdc386e93bf_PozorickyZpravodaj-4-18.pdf">Louka u Jelenice</a> · <a href="https://lesycr.cz/wp-content/uploads/2016/12/01-02.pdf">Společná práce se skauty</a></p></article>
+    <article class="karta"><h3>Lesní tůně v okolí Pozořic</h3>
+      <p>Na budování tůní v okolních lesích se podílí odborný lesní hospodář. Může přiblížit, jak se vybírá místo a co při následné péči potřebuje správce lesa.</p>
+      <p>Prosbu o terénní konzultaci lze poslat přes úřad městyse na <a href="mailto:pozorice@pozorice.cz">pozorice@pozorice.cz</a>.</p>
+      <p><a href="https://www.slapanice.cz/mesta-a-obce-orp-slapanice/orp-slapanice/869">Kontakt městyse</a></p></article>
+    <article class="karta"><h3>Rybníčky na Jezerech · vzpomínky pamětníků</h3>
+      <p>V Pozořickém zpravodaji 3/2023 vyšly vzpomínky pamětníků na šest rybníčků i otázka, kde by se dala obnovit vodní plocha. Při hledání pomůže stará fotografie, náčrtek hráze nebo jméno člověka, který si místo pamatuje.</p>
+      <p>Vzpomínku můžete poslat <a href="#pametnici">formulářem níže</a> nebo přes úřad městyse na <a href="mailto:pozorice@pozorice.cz">pozorice@pozorice.cz</a>.</p>
+      <p><a href="https://pozorice.cz/files/pozorice/gallery/9516/64fed8dec72f2_PozorickyZpravodaj-2023-3.pdf">Pozořický zpravodaj 3/2023</a></p></article>
+    <article class="karta"><h3>Správa CHKO Moravský kras · Hostěnice a Ochoz</h3>
+      <p>Správa popisuje vybudování nádrže před Hostěnickým propadáním a obnovu či vytváření tůní v lesích rodiny Belcredi u Ochozi. Na správu se lze obrátit s prosbou o kontakt na lidi, kteří vybírali místo a sledovali, jak nádrž drží vodu.</p>
+      <p><a href="https://moravskykras.aopk.gov.cz/kontakty">Kontakty správy CHKO</a> · <a href="https://moravskykras.aopk.gov.cz/-/nove-rybnicky-v-moravskem-krasu">Nové rybníčky v Moravském krasu</a></p></article>
+    <article class="karta"><h3>Rousínov · mokřady v lokalitě Hrubé kusy</h3>
+      <p>Rousínov vybudoval mokřadní prvky v lokalitě Hrubé kusy u Rakovce. Pro další etapu město zadalo projektovou dokumentaci. Odboru výstavby a životního prostředí se lze zeptat na zadání průzkumů, jednání o pozemcích i náklady na péči o hotové tůně.</p>
+      <p><a href="https://www.rousinov.cz/informace/aktuality/mesto-rousinov-v-soutezi-ceny-za-krajinu-2420cs.html">Dokončené mokřadní prvky</a> · <a href="https://www.rousinov.cz/mesto/investicni-akce-1/pripravujeme/mokradni-prvky-v-lokalite-hrube-kusy-etapa-c-2-4524cs.html">Příprava další etapy</a> · <a href="https://www.rousinov.cz/">Web města Rousínova</a></p></article>
+  </div>
+</div></section>
+
+<section class="blok" id="mereni"><div class="wrap">
+  <h2>Co se dá změřit</h2><p><a href="mereni.html">Co ukazují měření na lesních cestách</a> · výsledky výzkumu odtoku a vsakování.</p>
+  <p>„Les vysychá“ je pocit, dokud nemá číslo. Většina čísel už existuje a je zdarma; zbytek se dá změřit za pár tisíc korun. Místní údaje mohou ukázat, jak se vodní režim v čase mění.</p>
+  <div class="karty">
+    <article class="karta"><h3>Intersucho: sucho až na katastr</h3><p>Monitor sucha <a href="https://www.intersucho.cz/" rel="noopener">Intersucho</a> (CzechGlobe, Ústav výzkumu globální změny AV ČR, tým Miroslava Trnky) od roku 2024 ukazuje míru sucha až na úroveň katastrálního území ve srovnání s průměrem let 1961–2015: relativní nasycení půdy, deficit vláhy a obsah vody ve vrstvách 0–40 a 40–100 cm, nad tím „kumulovaný stres“ (počet dní, kdy rostliny nemohly růst) a od dubna 2024 dopady sucha na lesy z asi 220 automatických stanic (sdílených s DendroNet.cz a FireRisk.cz). Mapy jdou stáhnout. Pro katastr Pozořice tak existuje modelovaná řada půdní vlhkosti, zpětně nejspíš 18 měsíců, delší historie na úrovni okresu (<span class="overujeme">ověřujeme</span>). Je to nejbližší věc k měření místního lesa, která je dostupná bez senzorů.</p></article>
+    <article class="karta"><h3>Trend: neprší míň, prší jinak</h3><p>Stanice Žabčice (MENDELU), 1961–2020: průměrná roční teplota stoupla z 9,3 na 10,3 °C (0,34 °C za dekádu), srpen o 2 °C, tropických dnů přibývá 4,4 za dekádu. Roční srážky se prakticky nezměnily (+11 mm), ale jaro je o 23 mm sušší a léto o 37 mm vlhčí. Vysychání tedy není o tom, že prší míň: prší jinak a mnohem víc se vypaří. Pro argumentaci je to klíčové. Zadržování vody dává smysl, protože voda přichází, jen rychle odtéká.</p><p><small>Zdroj: <a href="https://repozitar.mendelu.cz/items/2a3b8113-244a-4490-ad27-d0e203a33313" rel="noopener">Orság a kol.: Trends in Air Temperature and Precipitation in Southeastern Czech Republic, 1961–2020 (Acta Univ. Agric. Silvic. Mendel. Brun. 70/2022)</a>.</small></p></article>
+    <article class="karta"><h3>Zadarmo z existujících dat</h3><ul><li><b>Ortofoto a kůrovcová mapa.</b> <a href="https://www.kurovcovamapa.cz/" rel="noopener">Kůrovcová mapa</a> ukazuje ze satelitů plochu souší a holin po letech; ČÚZK má archivní letecké snímky od 50. let a celoplošné ortofoto zhruba od roku 2003 každé 2–3 roky. Porovnání let 2015 a 2023 nad severním lesem ukáže holiny po smrku, a tím i to, kde jsou zhutněné linky.</li><li><b>Hladiny podzemní vody a průtoky.</b> ČHMÚ provozuje síť vrtů, pramenů a vodoměrných stanic (<a href="https://hydro.chmi.cz/" rel="noopener">hydro.chmi.cz</a>); nejbližší objekty jsou pravděpodobně na Říčce u Šlapanic a vysychání potoků je vidět v řadě stanice Říčka–Ponětovice nebo níž po toku (<span class="overujeme">ověřujeme</span>).</li></ul></article>
+    <article class="karta kroky"><h3>Vlastní měření za pár tisíc</h3><p>Několik půdních vlhkoměrů <a href="https://tomst.com/web/en/systems/tms/tms-4/" rel="noopener">TMS-4</a> (česká firma TOMST, používá je i CzechGlobe) zakopaných na lince před zásahem a po něm, plus kontrolní místo mimo zásah. Přesně to dělaly Beskydy s Ostravskou univerzitou. Pro LDF MENDELU je to téma na bakalářskou práci; které může doplnit <a href="#co-udelat">práci v lese</a>.</p></article>
+  </div>
+</div></section>
+
+<section class="blok" id="jinde"><div class="wrap">
+  <h2>Jak to dělají jinde</h2>
+  <p>Kdo za metodami stojí a jak fungují, je na stránce <a href="metody.html">Metody a lidé</a>: Štefan Vaľo a Miroslav Kubín (les), Jiří Malík a Model Živá krajina (povodí), Michal Kravčík (program obcí).</p>
+  <p>Všechno jsou realizované věci s čísly, ne studie. Nejbližší srovnatelný příklad je městys Běhařovice na Znojemsku.</p>
+  <!-- build:priklady -->
+<div class="karty"><article class="karta"><h3>Velký Javorník, Beskydy <small>(CZ, 2020)</small></h3><p class="kdo">Ondřej Brož, AOPK, CHKO Beskydy, Biskupství ostravsko-opavské, LČR, Městské lesy Rožnov</p><p>jáma–hráz–jáma na přibližovacích linkách</p><ul class="cisla"><li>první realizace v ČR</li><li>~30 tůní na jedné lince = 150 000 l</li></ul><p><a href="https://www.seznamzpravy.cz/clanek/jedinecny-experiment-z-beskyd-ukazal-jak-v-lese-efektivne-zadrzet-vodu-108464" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Městské lesy Rožnov p. R., Beskydy <small>(CZ, 2020–2024)</small></h3><p class="kdo">Miroslav Kubín (Aquainova)</p><p>jáma–hráz–jáma</p><ul class="cisla"><li>615 jam na 1 500 m</li><li>vsak potvrzen při povodních 9/2024</li></ul><p><a href="https://ct24.ceskatelevize.cz/clanek/regiony/diry-v-lesnich-cestach-maji-zmirnit-rozsah-povodni-i-sucho-355361" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Mosty u Jablunkova, Rožnovsko, Velký Javorník <small>(CZ, 2021+)</small></h3><p class="kdo">Kubín, LČR, Ostravská univerzita</p><p>jáma–hráz–jáma, další etapa</p><ul class="cisla"><li>3,5 km linek, 500 tůní, 3 600 m³</li></ul><p><a href="https://www.osu.cz/dokumenty/monitoringmedii/5049.pdf" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Mordova rokle, Jizerské hory <small>(CZ, 2021)</small></h3><p class="kdo">spolek MilujemeJizerky, CHKO Jizerské hory, LČR</p><p>jáma–hráz–jáma</p><ul class="cisla"><li>1 km linky, ~330 jam</li></ul><p><a href="https://ct24.ceskatelevize.cz/clanek/regiony/misto-nepouzivanych-cest-budou-v-jizerskych-horach-jamy-a-hraze-maji-zadrzet-vodu-v-krajine-27179" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Gelnica, Dobšiná (Košický kraj) <small>(SK, 2023)</small></h3><p class="kdo">Košický samosprávný kraj, Martina Zeleňáková, Miroslav Kubín</p><p>narušení zhutněné půdy rypadlem v lesích</p><ul class="cisla"><li>2 500 ha, 4,5 mil. EUR</li><li>odtok 60 % → téměř 0 %, ověřil VÚMOP Praha</li></ul><p><a href="https://www.teraz.sk/regiony/opatrenia-v-lesoch-pri-gelnici-a-dobsin/821149-clanok.html" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Zdoňov, Broumovsko <small>(CZ, 2007–2020)</small></h3><p class="kdo">Živá voda, Jiří Malík</p><p>model Živá krajina – tůně, návrat niv a toků</p><ul class="cisla"><li>~1 000 m³ v jedné lokalitě</li><li>soustava tůní zádrž 300 → 1 500 m³</li><li>top 10 Stockholm Water Prize</li><li>5,5 mil. Kč NPŽP na přípravu</li></ul><p><a href="https://www.seznamzpravy.cz/clanek/vratme-potoky-do-puvodnich-koryt-a-ceska-puda-zadrzi-vody-jako-deset-orliku-vyzyva-ziva-voda-72035" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Křinice, Broumovsko <small>(CZ, 2018–2021)</small></h3><p class="kdo">Živá voda, Maiwaldova akademie</p><p>studie proveditelnosti zádrže vody v celém povodí</p><ul class="cisla"><li>19,1 km²</li><li>předána obci zdarma</li></ul><p><a href="https://ma.klasterbroumov.cz/galerie/ma/88/f947d2dd.pdf" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Běhařovice, Znojemsko <small>(CZ, 2024)</small></h3><p class="kdo">městys Běhařovice</p><p>revitalizace lokálního biocentra</p><ul class="cisla"><li>8 mokřadů, MVN, revitalizovaný potok Křepička</li><li>Cena za krajinu JMK 2024, 100 tis. Kč</li></ul><p><a href="https://www.businessinfo.cz/clanky/cena-za-krajinu-a-adapterra-awards-jihomoravskeho-kraje-znaji-letosni-viteze/" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Židlochovice <small>(CZ, 2024)</small></h3><p class="kdo">město Židlochovice</p><p>Povodňový park Svratka</p><ul class="cisla"><li>Cena za krajinu JMK 2024 jednotlivá opatření, 50 tis. Kč</li><li>20 obcí chystá společný projekt</li></ul><p><a href="https://www.businessinfo.cz/clanky/cena-za-krajinu-a-adapterra-awards-jihomoravskeho-kraje-znaji-letosni-viteze/" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Sedmihorské mokřady, Český ráj <small>(CZ, 2015+)</small></h3><p class="kdo">ČSOP</p><p>obnova mokřadů v nivě Libuňky, výkupy pozemků</p><ul class="cisla"><li>80+ druhů ptáků</li><li>sbírka Místo pro přírodu</li></ul><p><a href="https://www.novinky.cz/clanek/veda-skoly-sedmihorske-mokrady-v-ceskem-raji-jsou-o-kus-vetsi-zabydlely-se-v-nich-tisice-vzacnych-ptaku-40557870" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Velkobítešsko <small>(CZ, 2005–2025)</small></h3><p class="kdo">místní nadšenci</p><p>20 let ozdravování lesa a krajiny po kůrovci</p><ul class="cisla"><li>Adapterra Awards 2025, vítěz kategorie Krajina</li></ul><p><a href="https://www.businessinfo.cz/clanky/les-reka-i-mesto-ktere-umi-s-vodou-soutez-adapterra-awards-zna-sve-viteze/" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Kysuce (SK) <small>(SK, 2011–2012)</small></h3><p class="kdo">Ľudia a voda, Michal Kravčík, 33 obcí</p><p>Program revitalizácie krajiny – vodozádržná opatření</p><ul class="cisla"><li>celé SK: 488 obcí, 10 mil. m³, 7 700 pracovních míst</li></ul><p><a href="https://www.teraz.sk/regiony/protipovodnove-opatrenia-su-podla-ky/2460-clanok.html" rel="noopener">Zdroj</a></p></article><article class="karta"><h3>Liberecký kraj <small>(CZ, 2019–2024)</small></h3><p class="kdo">kraj, obce, fyzické osoby</p><p>krajský dotační program 8.6</p><ul class="cisla"><li>100+ tůní za 3 roky</li><li>10 mil. Kč/rok</li></ul><p><a href="https://www.kurzy.cz/tema/7141921.html" rel="noopener">Zdroj</a></p></article><article class="karta"><h3><a href="rajecka-dolina.html">Rajecká dolina (Fačkov), Strážovské vrchy</a> <small>(SK, 2022–2026)</small></h3><p class="kdo">Kvapka Rajeckej doliny (Ján Husák), urbár Fačkov, Kofola</p><p>jáma–hráz–jáma, zdvih, šachovnice, vpich v lesích</p><ul class="cisla"><li>přes 75 mil. l za celou Rajeckou dolinu od roku 2022 (odhad k listopadu 2025)</li><li>úpravy v Piskové dolině dokončeny na jaře 2026</li></ul><p><a href="https://www.noviny.sk/slovensko/1137386-lesne-vodozadrzne-opatrenia-dokazu-absorbovat-miliony-litrov-vody-a-znizuju-riziko-zaplav" rel="noopener">Zdroj</a></p></article><article class="karta"><h3><a href="zasova-zubri.html">Zašová, Zubří, Beskydy</a> <small>(CZ, 2020–2025)</small></h3><p class="kdo">Miroslav Kubín (AOPK ČR), Lesy ČR</p><p>jáma–hráz–jáma na linkách a holinách po kůrovci</p><ul class="cisla"><li>Zubří kolem roku 2023, Zašová v září 2025</li><li>placeno z Národního plánu obnovy</li></ul><p><a href="https://ct24.ceskatelevize.cz/clanek/regiony/ochranci-prirody-v-beskydech-hloubi-jamy-v-lese-maji-zmirnovat-povodne-365146" rel="noopener">Zdroj</a></p></article></div>
+<!-- /build:priklady -->
+</div></section>
+
+<section class="blok" id="penize"><div class="wrap">
+  <h2>Kdo to zaplatí</h2>
+  <p>Pro akumulaci vody v ulici Pod Poustkou a případný připravený poldr v Haltýřích mají výzvy 105 a 109 uzávěrku 17. 12. 2026 ve 20.00. Pro prvních 50 metrů lesní linky projedná pověřená osoba realizaci se správcem lesa. <a href="pro-zastupitele.html#dotace-prosinec">Možnosti financování k 29. 11. 2026</a>.</p>
+  <div class="tab-wrap">
+  <!-- build:programy -->
+<table class="tab"><thead><tr><th>Program</th><th>K čemu v Pozořicích</th><th>Co kryje</th><th>Podmínky a termíny</th></tr></thead><tbody><tr><td><a href="https://dotace.nature.cz" rel="noopener">AOPK ČR, RP Jižní Morava – PPK, POPFK</a></td><td>tůně, mokřady, drobná opatření pro obec i fyzické osoby</td><td>až 100 % dle ceníku AOPK</td><td>právní vztah k pozemku<br>průběžně</td></tr><tr><td><a href="https://opzp.cz" rel="noopener">AOPK ČR – Projektové schéma OPŽP (SC 1.3, 1.6)</a></td><td>dílčí projekty do 200 tis. EUR</td><td>vodní a vegetační prvky</td><td>zjednodušené vykazování</td></tr><tr><td><a href="https://opzp.cz/dotace/104-vyzva/" rel="noopener">OPŽP 2021–27 – 104. výzva, opatření 1.3.1</a></td><td>větší projekty nad 200 tis. EUR</td><td>přírodě blízké vodní prvky, vegetace, protierozní opatření</td><td>příjem ukončen 25. 9. 2026</td></tr><tr><td><a href="https://opzp.cz/dotace/105-vyzva/" rel="noopener">OPŽP – 105. výzva</a></td><td>ulice Pod Poustkou, pokud projekt splní podmínky</td><td>vsakování, retence a využití srážkové vody</td><td>do 17. 12. 2026 ve 20.00</td></tr><tr><td><a href="https://opzp.cz/dotace/109-vyzva/" rel="noopener">OPŽP – 109. výzva</a></td><td>Haltýře, pokud je připravený způsobilý projekt</td><td>protipovodňová opatření včetně poldrů</td><td>do 17. 12. 2026 ve 20.00</td></tr><tr><td><a href="https://dotace.kr-jihomoravsky.cz/folders/751-1-zivotni%2Bprostredi.aspx" rel="noopener">Jihomoravský kraj – Podpora adaptačních opatření, titul 2</a></td><td>projektová dokumentace, příkopy, hrázky, meze, výsadby</td><td>vsakovací průlehy, terasy, větrolamy, podzemní nádrže, koncepce</td><td>termín pro rok 2027 zatím nezveřejněn (stav 29. 11. 2026)</td></tr><tr><td><a href="https://mze.gov.cz" rel="noopener">MZe – Podpora opatření na MVN a drobných tocích</a></td><td>nádrž Haltýře, Jezera</td><td>výstavba, rekonstrukce, odbahnění MVN</td><td>300 mil. Kč<br>2. výzva 7. 9.–7. 10. 2026</td></tr><tr><td><a href="https://portal.gov.cz/sluzby-vs/zadost-o-pozemkove-upravy-S3710" rel="noopener">Státní pozemkový úřad, pobočka Brno</a></td><td>KPÚ – poldry, příkopy, meze na náklady státu</td><td>řízení i realizace společných zařízení</td><td>obec může požádat<br>3–5 let</td></tr></tbody></table>
+<!-- /build:programy -->
+  </div>
+  <div class="pozn">Co dotace nekryjí: <b>výkup nebo vyvlastnění pozemků.</b> U poldrů a příkopů na soukromých polích je to největší skrytý náklad a nese ho obec. Obejít ho lze jen komplexními pozemkovými úpravami, kde pozemky pro společná zařízení vzniknou směnou a stát zaplatí i stavbu.</div>
+  <h3>Partneři na místě i mimo něj</h3>
+  <div class="tab-wrap">
+  <!-- build:partneri -->
+<table class="tab"><thead><tr><th>Kdo</th><th>Co může přinést</th><th>Poznámka</th></tr></thead><tbody><tr><td><a href="https://lsbucovice.lesycr.cz/" rel="noopener">Lesy ČR, Lesní správa Bučovice</a></td><td>souhlas vlastníka, dohoda o úpravě nepoužívaných lesních linek</td><td>honitba Pozořice – les 577 ha<br>LS Bučovice, Zámek 1, tel. 956 141 111</td></tr><tr><td><a href="https://beskydy.aopk.gov.cz/kontakty" rel="noopener">Miroslav Kubín (AOPK ČR, specialista na zadržování vody)</a></td><td>metodika jáma–hráz–jáma, dohled</td><td>zkušenost Beskydy 2020–2025 s LČR, Jizerky, Gelnica<br>kontakt přes Správu CHKO Beskydy</td></tr><tr><td><a href="https://www.slpkrtiny.cz/nase-cinnost/" rel="noopener">LDF MENDELU / ŠLP Křtiny (Lumír Dobrovolný)</a></td><td>měření vsaku, studentské práce, záštita</td><td>koncepce Pestré lesy pro klimatickou změnu od 2019</td></tr><tr><td><a href="https://zivakrajina.info/spoluprace/" rel="noopener">Living Landscape CZ / Živá voda, z. s. (Jiří Malík)</a></td><td>studie zádrže vody pro povodí Roketnice (Model Živá krajina)</td><td>cena dle dohody, Křinice předána obci zdarma<br>ahoj@zivakrajina.info, tel. 720 552 887</td></tr><tr><td><a href="https://www.rezekvitek.cz" rel="noopener">Rezekvítek, z. s., Brno</a></td><td>projekce a realizace tůní, mokřadů</td><td>administruje Cenu za krajinu JMK</td></tr><tr><td><a href="https://www.econ.muni.cz/en/research/projects/73825" rel="noopener">MAS Slavkovské bojiště</a></td><td>Klimatický plán (MUNI 1/2025–9/2026), společné žádosti</td><td>ověřit členství Pozořic</td></tr><tr><td><a href="http://www.roketnice.cz/" rel="noopener">Mikroregion Roketnice (Sivice 19)</a></td><td>koordinace povodí Roketnice napříč obcemi</td><td>—</td></tr><tr><td><a href="https://www.stromik.cz" rel="noopener">Spolek Kavyl / DLK Stromík</a></td><td>děti, rodiny, hájenka – osvěta, akce u vody</td><td>—</td></tr><tr><td>Skautské středisko Pozořice</td><td>dobrovolníci pro mapování HydroMAP</td><td>14 družin</td></tr><tr><td>Myslivecký spolek Pozořice</td><td>znalost terénu, lesní cesty</td><td>—</td></tr></tbody></table>
+<!-- /build:partneri -->
+  </div>
+  <p><small>Proč teď: krajský program běží každý rok s rozpočtem 20 mil. Kč, OPŽP dobíhá a Klimatický plán pro MAS Slavkovské bojiště (MUNI, 1/2025–9/2026) se právě dokončuje. Co v něm nebude, se bude financovat obtížně. Členství Pozořic v MAS <span class="overujeme">ověřujeme</span>.</small></p>
+</div></section>
+
+<section class="blok" id="zapojit-se"><div class="wrap">
+  <h2>Co můžete udělat vy</h2>
+  <div class="karty">
+    <article class="karta"><h3>Projít svůj kus potoka</h3><p>AOPK sbírá v aplikaci HydroMAP od dobrovolníků zatrubnění, výpusti, překážky a upravená koryta. Roketnice od pramene po hranici katastru má kolem čtyř kilometrů; na odpoledne pro dva lidi.</p><p><a class="btn sek" href="https://tokyamokrady.aopk.gov.cz/sber-dat" rel="noopener">Jak odeslat pozorování přes HydroMAP</a></p></article>
+    <article class="karta"><h3>Podepsat podnět zastupitelstvu</h3><p>Tři usnesení v citovatelném znění jsou na stránce pro zastupitele. Podpis (jméno, ulice) připojíte formulářem tamtéž.</p><p><a class="btn sek" href="pro-zastupitele.html#usneseni">Přečíst usnesení</a></p></article>
+    <article class="karta"><h3>Oslovit úřady a odborníky</h3><p>Veřejné kontakty na Lesy ČR, AOPK Jižní Morava, Živou krajinu, pozemkový úřad a mikroregion jsou na jedné stránce, s přehledem, kdo může s čím pomoci.</p><p><a class="btn sek" href="kontakty.html">Kontakty</a></p></article>
+    <article class="karta"><h3>Ozvěte se</h3><p>Fotky z terénu, vzpomínky, opravy chyb, nabídka pomoci. Web je soukromá iniciativa, ne hlas úřadu.</p><p><a class="btn sek" href="#pametnici">Formulář pro pamětníky</a></p></article>
+  </div>
+
+  <h3 id="pametnici">Pamatujete si rybníčky na Jezerách?</h3>
+  <form class="f" name="pametnici" method="POST" action="odeslat.php">
+    <input type="hidden" name="form-name" value="pametnici">
+    <p style="display:none"><label>Nevyplňujte: <input name="web"></label></p>
+    <label for="p-misto">Kde rybníček stál <small>(ulice, trať, u čího domu, co tam je dnes)</small></label>
+    <textarea id="p-misto" name="misto" required></textarea>
+    <label for="p-kdy">Kdy ho pamatujete, kdy zmizel <small>(přibližně)</small></label>
+    <input id="p-kdy" name="kdy" type="text">
+    <label for="p-jmeno">Jméno <small>(nepovinné)</small></label>
+    <input id="p-jmeno" name="jmeno" type="text" autocomplete="name">
+    <label for="p-kontakt">E-mail nebo telefon <small>(nepovinné, jen pokud chcete, abychom se ozvali)</small></label>
+    <input id="p-kontakt" name="kontakt" type="text">
+    <p class="gdpr">Údaje slouží jen k dohledání zaniklých vodních ploch na Jezerách. Údaje spravuje provozovatel tohoto webu. Nikomu je nepředává a na požádání je smaže.</p>
+    <button class="btn" type="submit">Odeslat vzpomínku</button>
+  </form>
+</div></section>
+
+<section class="blok zdroje" id="zdroje"><div class="wrap">
+  <h2>Zdroje</h2>
+  <p>Výběr hlavních zdrojů. Úplný seznam včetně dokumentů, které se nepodařilo otevřít, je v <a href="podklad/05-zdroje.md">podkladech webu</a>. Ověřeno 27. 10. 2026.</p>
+  <ul>
+    <li><a href="https://pozorice.cz/files/pozorice/gallery/7473/63b41e7b23912_02-pozo-oop.pdf" rel="noopener">Územní plán Pozořice 2009, opatření obecné povahy (PDF)</a></li>
+    <li><a href="https://portal.cenia.cz/eiasea/download/U0VBX0pITTEwNkZfenByYXZhXzU4MzYwNDI4MjE3NzI3NzE5OTMucGRm/JHM106F_zprava.pdf" rel="noopener">Zpráva o uplatňování ÚP 2009–2013, podklad Změny č. 1 (PDF)</a></li>
+    <li><a href="https://pozorice.cz/files/pozorice/gallery/7473/63b41dfdcd657_ZoUUP-pokyny-pro-zmenu-UP-c-2-Pozorice-ke-schvaleni-ZM-2-2-podepsano-1.pdf" rel="noopener">Zpráva o uplatňování ÚP 2016–2020, pokyny pro Změnu č. 2 (PDF)</a></li>
+    <li><a href="https://www.slapanice.cz/platna-upd-pozorice" rel="noopener">ORP Šlapanice: platná územně plánovací dokumentace Pozořice</a></li>
+    <li><a href="https://pozorice.cz/files/pozorice/gallery/9516/64fed8dec72f2_PozorickyZpravodaj-2023-3.pdf" rel="noopener">Pozořický zpravodaj 3/2023: slovo starostky, Panská zahrada (PDF)</a></li>
+    <li><a href="https://pozorice.cz/files/pozorice/gallery/8373/63fdc3c23bc45_PozorickyZpravodaj-2019-5-nahled.pdf" rel="noopener">Pozořický zpravodaj 5/2019: úklid lesa, revírník (PDF)</a></li>
+    <li><a href="https://obcepro.cz/program-rozvoje-obce-1054.modal" rel="noopener">Program rozvoje městyse Pozořice 2016–2021</a></li>
+    <li><a href="https://cs.wikipedia.org/wiki/Jezera_(Pozo%C5%99ice)" rel="noopener">Wikipedie: Jezera (Pozořice)</a></li>
+    <li><a href="https://cs.wikipedia.org/wiki/Roketnice" rel="noopener">Wikipedie: Roketnice</a></li>
+    <li><a href="https://www.roketnice.cz/o-mikroregionu/obce-mikroregionu/pozorice-1/" rel="noopener">Mikroregion Roketnice: Pozořice</a></li>
+    <li><a href="https://lesycr.cz/honitba/pozorice-les/" rel="noopener">Lesy ČR: honitba Pozořice – les (577 ha)</a></li>
+    <li><a href="https://www.slpkrtiny.cz/nase-cinnost/" rel="noopener">ŠLP Křtiny: Pestré lesy pro klimatickou změnu</a></li>
+    <li><a href="https://ct24.ceskatelevize.cz/clanek/regiony/diry-v-lesnich-cestach-maji-zmirnit-rozsah-povodni-i-sucho-355361" rel="noopener">ČT24: Díry v lesních cestách (Beskydy, Kubín)</a></li>
+    <li><a href="https://www.seznamzpravy.cz/clanek/jedinecny-experiment-z-beskyd-ukazal-jak-v-lese-efektivne-zadrzet-vodu-108464" rel="noopener">Seznam Zprávy: experiment z Beskyd</a></li>
+    <li><a href="https://www.teraz.sk/regiony/opatrenia-v-lesoch-pri-gelnici-a-dobsin/821149-clanok.html" rel="noopener">TASR: Gelnica a Dobšiná, Košický kraj</a></li>
+    <li><a href="https://www.seznamzpravy.cz/clanek/vratme-potoky-do-puvodnich-koryt-a-ceska-puda-zadrzi-vody-jako-deset-orliku-vyzyva-ziva-voda-72035" rel="noopener">Seznam Zprávy: Živá voda, Zdoňov</a></li>
+    <li><a href="https://ma.klasterbroumov.cz/galerie/ma/88/f947d2dd.pdf" rel="noopener">Studie Křinický potok, model Živá krajina (PDF)</a></li>
+    <li><a href="https://www.businessinfo.cz/clanky/cena-za-krajinu-a-adapterra-awards-jihomoravskeho-kraje-znaji-letosni-viteze/" rel="noopener">BusinessInfo: Cena za krajinu JMK 2024 (Běhařovice)</a></li>
+    <li><a href="https://www.ceskenoviny.cz/zpravy/2627695" rel="noopener">ČTK: HydroMAP, pasportizace toků AOPK</a></li>
+    <li><a href="https://spu.gov.cz/frontend/webroot/uploads/files/2017/06/prezentace_aopk6434.pdf" rel="noopener">AOPK: Voda v krajině – péče, opatření, financování (PDF)</a></li>
+    <li><a href="https://praha.eu/documents/d/praha/104-vyzva-podpora-prirode-blizkych-opatreni-v-krajine-a-sidlech" rel="noopener">OPŽP: 104. výzva 2026</a></li>
+    <li><a href="https://www.propamatky.cz/financovani/dotace/finance_2473_program.pdf" rel="noopener">JMK: program adaptačních opatření, titul 2 (PDF)</a></li>
+    <li><a href="https://www.estav.cz/cz/14832" rel="noopener">eStav: MZe, malé vodní nádrže pro obce 2026</a></li>
+    <li><a href="https://portal.gov.cz/sluzby-vs/zadost-o-pozemkove-upravy-S3710" rel="noopener">portal.gov.cz: žádost o pozemkové úpravy</a></li>
+    <li><a href="https://www.econ.muni.cz/en/research/projects/73825" rel="noopener">MUNI: Klimatický plán pro MAS Slavkovské bojiště II</a></li>
+    <li><a href="https://ags.cuzk.cz/archiv/" rel="noopener">ČÚZK Archiv (císařské otisky, originální mapy stabilního katastru)</a></li>
+    <li><a href="https://chartae-antiquae.cz/cs/mapsets/" rel="noopener">VÚGTK Chartae Antiquae: I.–III. vojenské mapování (WMS/TMS)</a></li>
+    <li><a href="https://cenia.gov.cz/2022/02/17/historicka-ortofotomapa-z-50-let-se-otevira/" rel="noopener">CENIA: Historická ortofotomapa z 50. let (CC BY 4.0)</a></li>
+    <li><a href="https://ags.cuzk.gov.cz/arcgis2/services/dmr5g/ImageServer/WMSServer?request=GetCapabilities&amp;service=WMS" rel="noopener">ČÚZK: DMR 5G, stínovaný reliéf (WMS)</a> · <a href="https://services.cuzk.gov.cz/wms/wms.asp?service=WMS&amp;request=GetCapabilities" rel="noopener">katastrální mapa (WMS)</a></li>
+    <li><a href="https://meliorace.vumop.cz/" rel="noopener">VÚMOP: Informační systém melioračních staveb</a> · <a href="https://geoportal.spucr.cz/" rel="noopener">Geoportál SPÚ (vodohospodářské stavby, HOZ)</a></li>
+    <li><a href="https://zivakrajina.info/model-ziva-krajina/" rel="noopener">Living Landscape CZ: Model Živá krajina</a> · <a href="https://zivavoda.biz/o-nas/" rel="noopener">Živá voda, z. s.</a></li>
+    <li><a href="https://ct24.ceskatelevize.cz/clanek/regiony/ochranci-prirody-v-beskydech-hloubi-jamy-v-lese-maji-zmirnovat-povodne-365146" rel="noopener">ČT24: Ochránci přírody v Beskydech hloubí jámy v lese (9/2025)</a></li>
+    <li><a href="https://www.noviny.sk/slovensko/1137386-lesne-vodozadrzne-opatrenia-dokazu-absorbovat-miliony-litrov-vody-a-znizuju-riziko-zaplav" rel="noopener">noviny.sk: vodozádržné opatrenia v Rajeckej doline (11/2025)</a></li>
+    <li><a href="https://lsbucovice.lesycr.cz/" rel="noopener">Lesy ČR: Lesní správa Bučovice (kontakty, revírníci)</a></li>
+    <li><a href="https://www.intersucho.cz/" rel="noopener">Intersucho (CzechGlobe, AV ČR): monitor sucha až na úroveň katastru</a></li>
+    <li><a href="https://repozitar.mendelu.cz/items/2a3b8113-244a-4490-ad27-d0e203a33313" rel="noopener">Orság a kol.: Trends in Air Temperature and Precipitation in Southeastern Czech Republic, 1961–2020 (MENDELU, stanice Žabčice)</a></li>
+    <li><a href="https://www.kurovcovamapa.cz/" rel="noopener">Kůrovcová mapa (satelitní mapa souší a holin)</a> · <a href="https://hydro.chmi.cz/" rel="noopener">ČHMÚ: hydrologická data, vrty a vodoměrné stanice</a> · <a href="https://tomst.com/web/en/systems/tms/tms-4/" rel="noopener">TOMST TMS-4 (půdní vlhkoměr)</a></li>
+    <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap (toky, plochy, hranice; ODbL)</a></li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Voda v krajině Pozořic</b> · součást rozcestníku <a href="../">Pozořice a okolí</a><br>Nezávislá soukromá iniciativa, není oficiálním webem městyse Pozořice. Obec je partner.</div>
+  <div>Údaje: ÚP Pozořice 2009 a zprávy o jeho uplatňování, Pozořický zpravodaj, Lesy ČR, AOPK, OPŽP, JMK, MZe; mapa © přispěvatelé OpenStreetMap (ODbL), ortofoto, reliéf a katastr ČÚZK, staré mapy VÚGTK (Chartae Antiquae), historická ortofotomapa © CENIA 2010 a © GEODIS BRNO, spol. s r.o. Co je označeno <span class="overujeme">ověřujeme</span>, je hypotéza, ne fakt.<br>Aktualizace 27. 10. 2026.</div>
+</div></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="assets/map.js?v=dc8bacf87"></script>
+<script src="../config.js"></script><script src="assets/formular.js?v=2"></script><script src="assets/site.js"></script>
+<script>vodaMapa("mapa-mala", { full: false, planNaUvodu: true });</script>
+<script src="assets/opatreni-mapa.js?v=2"></script>
+<script src="assets/navrhy-mapa.js?v=8aa7ad560"></script>
+</body>
+</html>

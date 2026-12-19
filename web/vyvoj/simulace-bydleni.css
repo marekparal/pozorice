@@ -1,0 +1,19 @@
+.housing-scenario {display:none}
+.building-mode.plan-mode .housing-scenario {display:flex;flex-wrap:wrap;align-items:center;gap:5px 12px;margin:0 0 7px;padding:5px 0;border-bottom:1px solid #d4d8ca}
+.housing-choices {display:inline-flex;align-items:stretch;border:1px solid #a8baa9;border-radius:6px;overflow:hidden}
+.housing-choices button,.housing-scenario select {font:600 12px/1.2 system-ui,sans-serif;color:#284637}
+.housing-choices button {min-height:32px;padding:6px 10px;border:0;background:#faf9f2;cursor:pointer}
+.housing-choices button[aria-pressed=true] {background:#365a46;color:white}
+.housing-choices button[data-layout=built][aria-pressed=true] {background:#71417c}
+.housing-choices button:focus-visible {outline:2px solid #bf772b;outline-offset:-3px}
+.housing-scenario select {min-height:32px;max-width:100%;background:#faf9f2;border:1px solid #afbbac;border-radius:5px;padding:3px}
+.housing-scenario a {font:600 12px/1.3 system-ui,sans-serif;color:#345e45}
+.housing-scenario p {flex-basis:100%;font:12px/1.35 system-ui,sans-serif;margin:0;color:#415349}
+.housing-scenario p.with-houses::before {content:"";margin-right:5px;display:inline-block;width:9px;height:9px;background:#9857a3;border:1px solid #522760}
+@media(max-width:740px){.building-mode.plan-mode .housing-scenario {gap:3px 7px;margin:0}.housing-choices button {padding:5px 7px}.housing-scenario select {max-width:43%}}
+#housing3D {background:#f8f7ee;color:#244534;padding:7px 9px;margin-bottom:4px;border:1px solid #bac9b7;border-radius:7px;font:12px/1.4 system-ui,sans-serif}
+#housing3D select {max-width:100%;margin:3px 0;color:#284637}
+#housing3D a {color:#365b47}
+#housing3D small {display:block;font-size:12px}
+.housing-from-today {display:none}
+.building-mode.site-comparison .housing-from-today {display:inline-block;font:600 12px/1.3 system-ui,sans-serif;color:#365b47;text-decoration:underline;padding:4px 0}

@@ -1,0 +1,13 @@
+DirectoryIndex index.html
+<IfModule mod_mime.c>
+    AddType application/geo+json .geojson
+    AddType application/json .json
+    AddType text/markdown .md
+    AddCharset UTF-8 .md .csv .geojson .json
+</IfModule>
+# Skripty pro generování dat nejsou součástí veřejného webu.
+<FilesMatch "\.(?:py|js\.map)$">
+    Require all denied
+</FilesMatch>
+RewriteEngine On
+RewriteRule ^tools/ - [F,L]

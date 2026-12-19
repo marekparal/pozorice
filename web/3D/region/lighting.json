@@ -1,0 +1,2781 @@
+{
+  "schemaVersion": 1,
+  "retrieved": "2026-11-08",
+  "note": "Veřejné pasporty GIS4U / DATA PROCON; datum terénní aktualizace neznámé. Výšky bez údaje nahrazeny 6 m; vzhled ilustrační. Bez živého provozu.",
+  "sources": [
+    {
+      "municipality": "Sivice",
+      "url": "https://sivice.gis4u.cz/mapa/pasport-osvetleni/",
+      "dataUrl": "https://sivice.gis4u.cz/services/mapserver/common/paosv/gservice?service=WFS&request=GetFeature&version=1.1.0&outputformat=json&typeName=osv-sto-v&maxFeatures=1000",
+      "sha256": "b48d2bb75edb82cd82643a8d1385d782061b601707ea0a7be05820429fe29501"
+    },
+    {
+      "municipality": "Viničné Šumice",
+      "url": "https://vinicne-sumice.gis4u.cz/mapa/pasport-osvetleni/",
+      "dataUrl": "https://vinicne-sumice.gis4u.cz/services/mapserver/common/paosv/gservice?service=WFS&request=GetFeature&version=1.1.0&outputformat=json&typeName=osv-sto-v&maxFeatures=1000",
+      "sha256": "2775ceeeb6ffbf9a16128a4fdd5027ccf55ad6455eda409bb4d889d60bc50d2e"
+    }
+  ],
+  "lamps": [
+    {
+      "id": "sivice:osv-sto-v:24",
+      "municipality": "Sivice",
+      "x": -585.888,
+      "z": 930.543,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:26",
+      "municipality": "Sivice",
+      "x": -736.322,
+      "z": 1226.509,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:27",
+      "municipality": "Sivice",
+      "x": -742.698,
+      "z": 1194.38,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:28",
+      "municipality": "Sivice",
+      "x": -743.448,
+      "z": 1178.378,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:29",
+      "municipality": "Sivice",
+      "x": -736.822,
+      "z": 1116.87,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:30",
+      "municipality": "Sivice",
+      "x": -788.627,
+      "z": 1071.384,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:31",
+      "municipality": "Sivice",
+      "x": -724.494,
+      "z": 1049.882,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:32",
+      "municipality": "Sivice",
+      "x": -817.755,
+      "z": 1079.76,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:33",
+      "municipality": "Sivice",
+      "x": -843.633,
+      "z": 1086.636,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:34",
+      "municipality": "Sivice",
+      "x": -712.867,
+      "z": 984.374,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:35",
+      "municipality": "Sivice",
+      "x": -671.737,
+      "z": 989.999,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:36",
+      "municipality": "Sivice",
+      "x": -749.997,
+      "z": 952.12,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:37",
+      "municipality": "Sivice",
+      "x": -759.623,
+      "z": 903.239,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:38",
+      "municipality": "Sivice",
+      "x": -722.119,
+      "z": 909.114,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:39",
+      "municipality": "Sivice",
+      "x": -662.111,
+      "z": 922.366,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:40",
+      "municipality": "Sivice",
+      "x": -716.618,
+      "z": 971.872,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:41",
+      "municipality": "Sivice",
+      "x": -627.357,
+      "z": 913.115,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:42",
+      "municipality": "Sivice",
+      "x": -623.106,
+      "z": 929.742,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:43",
+      "municipality": "Sivice",
+      "x": -577.476,
+      "z": 972.122,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:44",
+      "municipality": "Sivice",
+      "x": -611.23,
+      "z": 984.999,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:45",
+      "municipality": "Sivice",
+      "x": -552.098,
+      "z": 985.249,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:46",
+      "municipality": "Sivice",
+      "x": -520.719,
+      "z": 985.874,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:47",
+      "municipality": "Sivice",
+      "x": -492.465,
+      "z": 985.749,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:48",
+      "municipality": "Sivice",
+      "x": -432.458,
+      "z": 986.499,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:49",
+      "municipality": "Sivice",
+      "x": -371.076,
+      "z": 986.999,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:50",
+      "municipality": "Sivice",
+      "x": -536.096,
+      "z": 824.979,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:51",
+      "municipality": "Sivice",
+      "x": -522.344,
+      "z": 796.351,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:52",
+      "municipality": "Sivice",
+      "x": -487.34,
+      "z": 725.842,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:53",
+      "municipality": "Sivice",
+      "x": -461.712,
+      "z": 687.087,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:54",
+      "municipality": "Sivice",
+      "x": -453.961,
+      "z": 658.584,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:55",
+      "municipality": "Sivice",
+      "x": -640.234,
+      "z": 562.572,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:56",
+      "municipality": "Sivice",
+      "x": -626.482,
+      "z": 582.2,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:57",
+      "municipality": "Sivice",
+      "x": -699.741,
+      "z": 538.319,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:58",
+      "municipality": "Sivice",
+      "x": -583.602,
+      "z": 577.074,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:59",
+      "municipality": "Sivice",
+      "x": -530.22,
+      "z": 555.071,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:60",
+      "municipality": "Sivice",
+      "x": -467.212,
+      "z": 519.442,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:61",
+      "municipality": "Sivice",
+      "x": -407.58,
+      "z": 464.31,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:62",
+      "municipality": "Sivice",
+      "x": -390.578,
+      "z": 474.186,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:63",
+      "municipality": "Sivice",
+      "x": -406.83,
+      "z": 540.319,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:64",
+      "municipality": "Sivice",
+      "x": -412.581,
+      "z": 570.448,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:65",
+      "municipality": "Sivice",
+      "x": -371.951,
+      "z": 370.049,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:23",
+      "municipality": "Sivice",
+      "x": -955.091,
+      "z": 775.838,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:66",
+      "municipality": "Sivice",
+      "x": -395.704,
+      "z": 363.298,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:67",
+      "municipality": "Sivice",
+      "x": -423.582,
+      "z": 365.798,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:68",
+      "municipality": "Sivice",
+      "x": -363.95,
+      "z": 339.92,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:69",
+      "municipality": "Sivice",
+      "x": -356.574,
+      "z": 305.041,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:70",
+      "municipality": "Sivice",
+      "x": -504.217,
+      "z": 374.174,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:71",
+      "municipality": "Sivice",
+      "x": -591.978,
+      "z": 393.551,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:72",
+      "municipality": "Sivice",
+      "x": -654.485,
+      "z": 427.931,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:73",
+      "municipality": "Sivice",
+      "x": -688.614,
+      "z": 447.683,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:74",
+      "municipality": "Sivice",
+      "x": -746.371,
+      "z": 479.187,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:75",
+      "municipality": "Sivice",
+      "x": -808.879,
+      "z": 457.684,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:76",
+      "municipality": "Sivice",
+      "x": -794.252,
+      "z": 496.439,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:77",
+      "municipality": "Sivice",
+      "x": -766.249,
+      "z": 516.942,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:78",
+      "municipality": "Sivice",
+      "x": -738.496,
+      "z": 530.318,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:79",
+      "municipality": "Sivice",
+      "x": -677.412,
+      "z": 601.659,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:80",
+      "municipality": "Sivice",
+      "x": -687.225,
+      "z": 617.848,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:81",
+      "municipality": "Sivice",
+      "x": -728.786,
+      "z": 680.428,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:82",
+      "municipality": "Sivice",
+      "x": -746.788,
+      "z": 696.555,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:83",
+      "municipality": "Sivice",
+      "x": -761.29,
+      "z": 687.554,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:84",
+      "municipality": "Sivice",
+      "x": -755.039,
+      "z": 710.057,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:85",
+      "municipality": "Sivice",
+      "x": -783.167,
+      "z": 689.929,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:86",
+      "municipality": "Sivice",
+      "x": -801.67,
+      "z": 693.055,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:87",
+      "municipality": "Sivice",
+      "x": -820.422,
+      "z": 698.055,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:88",
+      "municipality": "Sivice",
+      "x": -818.297,
+      "z": 707.181,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:89",
+      "municipality": "Sivice",
+      "x": -819.047,
+      "z": 723.058,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:90",
+      "municipality": "Sivice",
+      "x": -799.92,
+      "z": 726.434,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:94",
+      "municipality": "Sivice",
+      "x": -777.292,
+      "z": 736.31,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:95",
+      "municipality": "Sivice",
+      "x": -760.165,
+      "z": 728.934,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:96",
+      "municipality": "Sivice",
+      "x": -765.04,
+      "z": 745.186,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:98",
+      "municipality": "Sivice",
+      "x": -768.041,
+      "z": 797.567,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:99",
+      "municipality": "Sivice",
+      "x": -740.537,
+      "z": 852.324,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:100",
+      "municipality": "Sivice",
+      "x": -735.287,
+      "z": 875.452,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:101",
+      "municipality": "Sivice",
+      "x": -762.29,
+      "z": 873.702,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:102",
+      "municipality": "Sivice",
+      "x": -790.043,
+      "z": 857.2,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:103",
+      "municipality": "Sivice",
+      "x": -811.171,
+      "z": 846.073,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:104",
+      "municipality": "Sivice",
+      "x": -827.923,
+      "z": 865.826,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:105",
+      "municipality": "Sivice",
+      "x": -815.921,
+      "z": 911.831,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:106",
+      "municipality": "Sivice",
+      "x": -831.798,
+      "z": 815.569,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:107",
+      "municipality": "Sivice",
+      "x": -867.053,
+      "z": 822.945,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:108",
+      "municipality": "Sivice",
+      "x": -892.306,
+      "z": 833.822,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:109",
+      "municipality": "Sivice",
+      "x": -887.68,
+      "z": 814.319,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:110",
+      "municipality": "Sivice",
+      "x": -893.556,
+      "z": 787.566,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:111",
+      "municipality": "Sivice",
+      "x": -889.68,
+      "z": 785.316,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:112",
+      "municipality": "Sivice",
+      "x": -890.681,
+      "z": 969.338,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:113",
+      "municipality": "Sivice",
+      "x": -869.928,
+      "z": 931.209,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:114",
+      "municipality": "Sivice",
+      "x": -887.18,
+      "z": 909.581,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:115",
+      "municipality": "Sivice",
+      "x": -936.311,
+      "z": 986.465,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:117",
+      "municipality": "Sivice",
+      "x": -816.046,
+      "z": 956.212,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:118",
+      "municipality": "Sivice",
+      "x": -853.051,
+      "z": 962.712,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:121",
+      "municipality": "Sivice",
+      "x": -855.676,
+      "z": 710.807,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:122",
+      "municipality": "Sivice",
+      "x": -834.674,
+      "z": 704.806,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:123",
+      "municipality": "Sivice",
+      "x": -877.804,
+      "z": 671.052,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:124",
+      "municipality": "Sivice",
+      "x": -888.18,
+      "z": 591.542,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:125",
+      "municipality": "Sivice",
+      "x": -952.688,
+      "z": 612.67,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:126",
+      "municipality": "Sivice",
+      "x": -937.471,
+      "z": 496.819,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:127",
+      "municipality": "Sivice",
+      "x": -950.722,
+      "z": 508.196,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:128",
+      "municipality": "Sivice",
+      "x": -960.099,
+      "z": 478.942,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:129",
+      "municipality": "Sivice",
+      "x": -965.724,
+      "z": 447.688,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:130",
+      "municipality": "Sivice",
+      "x": -877.088,
+      "z": 515.822,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:116",
+      "municipality": "Sivice",
+      "x": -973.066,
+      "z": 986.465,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:131",
+      "municipality": "Sivice",
+      "x": -860.336,
+      "z": 560.952,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:132",
+      "municipality": "Sivice",
+      "x": -1000.228,
+      "z": 627.835,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:133",
+      "municipality": "Sivice",
+      "x": -1032.107,
+      "z": 637.836,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:135",
+      "municipality": "Sivice",
+      "x": -531.241,
+      "z": 861.642,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:136",
+      "municipality": "Sivice",
+      "x": -511.739,
+      "z": 842.89,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:137",
+      "municipality": "Sivice",
+      "x": -491.236,
+      "z": 822.887,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:138",
+      "municipality": "Sivice",
+      "x": -471.734,
+      "z": 803.135,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:139",
+      "municipality": "Sivice",
+      "x": -451.481,
+      "z": 783.133,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:140",
+      "municipality": "Sivice",
+      "x": -430.979,
+      "z": 762.63,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:141",
+      "municipality": "Sivice",
+      "x": -412.477,
+      "z": 744.128,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:142",
+      "municipality": "Sivice",
+      "x": -391.974,
+      "z": 724.875,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:143",
+      "municipality": "Sivice",
+      "x": -351.719,
+      "z": 685.621,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:144",
+      "municipality": "Sivice",
+      "x": -373.222,
+      "z": 706.873,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:3",
+      "municipality": "Sivice",
+      "x": -972.557,
+      "z": 911.459,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:4",
+      "municipality": "Sivice",
+      "x": -957.997,
+      "z": 896.129,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:5",
+      "municipality": "Sivice",
+      "x": -970.587,
+      "z": 865.489,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:6",
+      "municipality": "Sivice",
+      "x": -964.877,
+      "z": 848.089,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:7",
+      "municipality": "Sivice",
+      "x": -977.337,
+      "z": 829.669,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:8",
+      "municipality": "Sivice",
+      "x": -968.327,
+      "z": 809.039,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:9",
+      "municipality": "Sivice",
+      "x": -964.737,
+      "z": 794.889,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:12",
+      "municipality": "Sivice",
+      "x": -955.167,
+      "z": 776.339,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:10",
+      "municipality": "Sivice",
+      "x": -978.317,
+      "z": 793.809,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:11",
+      "municipality": "Sivice",
+      "x": -971.367,
+      "z": 777.979,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:13",
+      "municipality": "Sivice",
+      "x": -973.197,
+      "z": 763.059,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:14",
+      "municipality": "Sivice",
+      "x": -964.067,
+      "z": 750.739,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:15",
+      "municipality": "Sivice",
+      "x": -947.097,
+      "z": 744.379,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:16",
+      "municipality": "Sivice",
+      "x": -943.337,
+      "z": 763.189,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:17",
+      "municipality": "Sivice",
+      "x": -925.867,
+      "z": 752.089,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:18",
+      "municipality": "Sivice",
+      "x": -932.737,
+      "z": 732.969,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:20",
+      "municipality": "Sivice",
+      "x": -914.937,
+      "z": 731.979,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:19",
+      "municipality": "Sivice",
+      "x": -910.597,
+      "z": 745.179,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:21",
+      "municipality": "Sivice",
+      "x": -889.057,
+      "z": 738.319,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:22",
+      "municipality": "Sivice",
+      "x": -892.447,
+      "z": 724.269,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:25",
+      "municipality": "Sivice",
+      "x": -865.877,
+      "z": 731.559,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:1",
+      "municipality": "Sivice",
+      "x": -871.077,
+      "z": 717.099,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:120",
+      "municipality": "Sivice",
+      "x": -844.527,
+      "z": 731.889,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:91",
+      "municipality": "Sivice",
+      "x": -828.077,
+      "z": 733.039,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:92",
+      "municipality": "Sivice",
+      "x": -811.447,
+      "z": 736.319,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:93",
+      "municipality": "Sivice",
+      "x": -794.017,
+      "z": 740.679,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:97",
+      "municipality": "Sivice",
+      "x": -781.627,
+      "z": 758.759,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:119",
+      "municipality": "Sivice",
+      "x": -994.847,
+      "z": 968.199,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:2",
+      "municipality": "Sivice",
+      "x": -983.557,
+      "z": 937.959,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "sivice:osv-sto-v:134",
+      "municipality": "Sivice",
+      "x": -933.357,
+      "z": 866.399,
+      "height": 6,
+      "heightEstimated": true
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:94",
+      "municipality": "Viničné Šumice",
+      "x": 1491.323,
+      "z": 1.669,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:93",
+      "municipality": "Viničné Šumice",
+      "x": 1493.343,
+      "z": 28.939,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:95",
+      "municipality": "Viničné Šumice",
+      "x": 1489.753,
+      "z": -28.171,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:90",
+      "municipality": "Viničné Šumice",
+      "x": 1468.333,
+      "z": 41.369,
+      "height": 3.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:89",
+      "municipality": "Viničné Šumice",
+      "x": 1445.623,
+      "z": 43.029,
+      "height": 3.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:92",
+      "municipality": "Viničné Šumice",
+      "x": 1497.323,
+      "z": 81.979,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:91",
+      "municipality": "Viničné Šumice",
+      "x": 1495.463,
+      "z": 57.269,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:86",
+      "municipality": "Viničné Šumice",
+      "x": 1408.243,
+      "z": 45.879,
+      "height": 3.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:85",
+      "municipality": "Viničné Šumice",
+      "x": 1421.063,
+      "z": 27.499,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:88",
+      "municipality": "Viničné Šumice",
+      "x": 1425.003,
+      "z": 78.259,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:87",
+      "municipality": "Viničné Šumice",
+      "x": 1422.983,
+      "z": 51.849,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:84",
+      "municipality": "Viničné Šumice",
+      "x": 1419.073,
+      "z": 2.379,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:83",
+      "municipality": "Viničné Šumice",
+      "x": 1419.133,
+      "z": -32.641,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:14",
+      "municipality": "Viničné Šumice",
+      "x": 2745.383,
+      "z": -38.411,
+      "height": 7.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:12",
+      "municipality": "Viničné Šumice",
+      "x": 2681.593,
+      "z": -38.011,
+      "height": 9.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:16",
+      "municipality": "Viničné Šumice",
+      "x": 2812.413,
+      "z": -39.521,
+      "height": 7.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:15",
+      "municipality": "Viničné Šumice",
+      "x": 2780.813,
+      "z": -38.891,
+      "height": 7.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:9",
+      "municipality": "Viničné Šumice",
+      "x": 2614.633,
+      "z": -33.191,
+      "height": 8.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:8",
+      "municipality": "Viničné Šumice",
+      "x": 2587.843,
+      "z": -43.971,
+      "height": 6.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:11",
+      "municipality": "Viničné Šumice",
+      "x": 2650.553,
+      "z": -32.121,
+      "height": 7.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:10",
+      "municipality": "Viničné Šumice",
+      "x": 2630.293,
+      "z": -29.071,
+      "height": 8.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:5",
+      "municipality": "Viničné Šumice",
+      "x": 2510.863,
+      "z": -88.271,
+      "height": 7.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:4",
+      "municipality": "Viničné Šumice",
+      "x": 2471.453,
+      "z": -89.491,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:7",
+      "municipality": "Viničné Šumice",
+      "x": 2561.453,
+      "z": -57.121,
+      "height": 6.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:6",
+      "municipality": "Viničné Šumice",
+      "x": 2539.483,
+      "z": -70.781,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:3",
+      "municipality": "Viničné Šumice",
+      "x": 2436.613,
+      "z": -67.931,
+      "height": 6.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:30",
+      "municipality": "Viničné Šumice",
+      "x": 3261.823,
+      "z": -175.521,
+      "height": 6.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:29",
+      "municipality": "Viničné Šumice",
+      "x": 3200.903,
+      "z": -155.411,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:32",
+      "municipality": "Viničné Šumice",
+      "x": 3368.423,
+      "z": -238.171,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:31",
+      "municipality": "Viničné Šumice",
+      "x": 3312.953,
+      "z": -200.671,
+      "height": 7.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:26",
+      "municipality": "Viničné Šumice",
+      "x": 3088.303,
+      "z": -119.701,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:25",
+      "municipality": "Viničné Šumice",
+      "x": 3055.183,
+      "z": -109.871,
+      "height": 7.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:28",
+      "municipality": "Viničné Šumice",
+      "x": 3172.663,
+      "z": -146.211,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:27",
+      "municipality": "Viničné Šumice",
+      "x": 3120.283,
+      "z": -130.181,
+      "height": 7.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:22",
+      "municipality": "Viničné Šumice",
+      "x": 2990.953,
+      "z": -83.581,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:21",
+      "municipality": "Viničné Šumice",
+      "x": 2970.083,
+      "z": -73.301,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:24",
+      "municipality": "Viničné Šumice",
+      "x": 3032.503,
+      "z": -100.591,
+      "height": 6.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:23",
+      "municipality": "Viničné Šumice",
+      "x": 3010.343,
+      "z": -91.501,
+      "height": 6.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:18",
+      "municipality": "Viničné Šumice",
+      "x": 2875.443,
+      "z": -45.261,
+      "height": 8.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:17",
+      "municipality": "Viničné Šumice",
+      "x": 2844.303,
+      "z": -39.981,
+      "height": 7.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:20",
+      "municipality": "Viničné Šumice",
+      "x": 2945.863,
+      "z": -61.751,
+      "height": 7.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:19",
+      "municipality": "Viničné Šumice",
+      "x": 2911.823,
+      "z": -50.791,
+      "height": 6.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:34",
+      "municipality": "Viničné Šumice",
+      "x": 3430.543,
+      "z": -284.141,
+      "height": 6.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:33",
+      "municipality": "Viničné Šumice",
+      "x": 3398.043,
+      "z": -262.201,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:80",
+      "municipality": "Viničné Šumice",
+      "x": 1377.813,
+      "z": -53.541,
+      "height": 8.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:79",
+      "municipality": "Viničné Šumice",
+      "x": 1404.163,
+      "z": -47.261,
+      "height": 8.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:74",
+      "municipality": "Viničné Šumice",
+      "x": 1574.103,
+      "z": -6.411,
+      "height": 7.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:73",
+      "municipality": "Viničné Šumice",
+      "x": 1566.933,
+      "z": -45.721,
+      "height": 7.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:76",
+      "municipality": "Viničné Šumice",
+      "x": 1492.873,
+      "z": -51.631,
+      "height": 6.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:75",
+      "municipality": "Viničné Šumice",
+      "x": 1518.183,
+      "z": -53.341,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:70",
+      "municipality": "Viničné Šumice",
+      "x": 1603.743,
+      "z": -61.641,
+      "height": 6.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:69",
+      "municipality": "Viničné Šumice",
+      "x": 1603.213,
+      "z": -49.831,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:72",
+      "municipality": "Viničné Šumice",
+      "x": 1546.913,
+      "z": -55.961,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:71",
+      "municipality": "Viničné Šumice",
+      "x": 1581.753,
+      "z": -59.281,
+      "height": 6.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:66",
+      "municipality": "Viničné Šumice",
+      "x": 1652.963,
+      "z": -69.861,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:65",
+      "municipality": "Viničné Šumice",
+      "x": 1726.163,
+      "z": -85.881,
+      "height": 5.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:68",
+      "municipality": "Viničné Šumice",
+      "x": 1629.003,
+      "z": -64.821,
+      "height": 6.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:67",
+      "municipality": "Viničné Šumice",
+      "x": 1632.073,
+      "z": -102.431,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:96",
+      "municipality": "Viničné Šumice",
+      "x": 1583.703,
+      "z": 76.459,
+      "height": 7.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:82",
+      "municipality": "Viničné Šumice",
+      "x": 1376.813,
+      "z": -33.681,
+      "height": 8.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:81",
+      "municipality": "Viničné Šumice",
+      "x": 1344.723,
+      "z": -16.361,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:110",
+      "municipality": "Viničné Šumice",
+      "x": 1898.153,
+      "z": -0.921,
+      "height": 4.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:109",
+      "municipality": "Viničné Šumice",
+      "x": 1901.243,
+      "z": 23.509,
+      "height": 4.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:112",
+      "municipality": "Viničné Šumice",
+      "x": 1844.973,
+      "z": -19.741,
+      "height": 7.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:111",
+      "municipality": "Viničné Šumice",
+      "x": 1916.413,
+      "z": -31.261,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:106",
+      "municipality": "Viničné Šumice",
+      "x": 1914.573,
+      "z": 117.029,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:105",
+      "municipality": "Viničné Šumice",
+      "x": 1919.803,
+      "z": 144.719,
+      "height": 5.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:108",
+      "municipality": "Viničné Šumice",
+      "x": 1907.543,
+      "z": 64.729,
+      "height": 5.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:107",
+      "municipality": "Viničné Šumice",
+      "x": 1911.493,
+      "z": 96.609,
+      "height": 5.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:102",
+      "municipality": "Viničné Šumice",
+      "x": 1825.783,
+      "z": 86.689,
+      "height": 5.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:101",
+      "municipality": "Viničné Šumice",
+      "x": 1811.373,
+      "z": 41.089,
+      "height": 8.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:104",
+      "municipality": "Viničné Šumice",
+      "x": 1835.993,
+      "z": 155.349,
+      "height": 4.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:103",
+      "municipality": "Viničné Šumice",
+      "x": 1832.953,
+      "z": 133.059,
+      "height": 5.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:98",
+      "municipality": "Viničné Šumice",
+      "x": 1637.703,
+      "z": 67.249,
+      "height": 7.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:97",
+      "municipality": "Viničné Šumice",
+      "x": 1590.803,
+      "z": 139.359,
+      "height": 7.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:100",
+      "municipality": "Viničné Šumice",
+      "x": 1759.333,
+      "z": 49.879,
+      "height": 7.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:99",
+      "municipality": "Viničné Šumice",
+      "x": 1695.543,
+      "z": 58.689,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:126",
+      "municipality": "Viničné Šumice",
+      "x": 2168.203,
+      "z": 376.019,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:125",
+      "municipality": "Viničné Šumice",
+      "x": 2167.403,
+      "z": 342.129,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:128",
+      "municipality": "Viničné Šumice",
+      "x": 2189.313,
+      "z": 449.269,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:127",
+      "municipality": "Viničné Šumice",
+      "x": 2174.593,
+      "z": 416.349,
+      "height": 6.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:122",
+      "municipality": "Viničné Šumice",
+      "x": 2051.083,
+      "z": 163.629,
+      "height": 7.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:121",
+      "municipality": "Viničné Šumice",
+      "x": 2044.213,
+      "z": 134.769,
+      "height": 7.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:124",
+      "municipality": "Viničné Šumice",
+      "x": 2164.033,
+      "z": 309.099,
+      "height": 6.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:123",
+      "municipality": "Viničné Šumice",
+      "x": 2068.763,
+      "z": 233.579,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:118",
+      "municipality": "Viničné Šumice",
+      "x": 1986.163,
+      "z": -42.721,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:117",
+      "municipality": "Viničné Šumice",
+      "x": 1674.233,
+      "z": -60.451,
+      "height": 6.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:120",
+      "municipality": "Viničné Šumice",
+      "x": 2014.923,
+      "z": 82.349,
+      "height": 7.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:119",
+      "municipality": "Viničné Šumice",
+      "x": 1993.773,
+      "z": 27.099,
+      "height": 7.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:114",
+      "municipality": "Viničné Šumice",
+      "x": 1794.563,
+      "z": -72.701,
+      "height": 8.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:113",
+      "municipality": "Viničné Šumice",
+      "x": 1819.073,
+      "z": -15.301,
+      "height": 6.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:116",
+      "municipality": "Viničné Šumice",
+      "x": 1706.033,
+      "z": -65.191,
+      "height": 7.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:115",
+      "municipality": "Viničné Šumice",
+      "x": 1738.493,
+      "z": -68.281,
+      "height": 7.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:1",
+      "municipality": "Viničné Šumice",
+      "x": 2452.083,
+      "z": 0.209,
+      "height": 7.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:202",
+      "municipality": "Viničné Šumice",
+      "x": 2455.693,
+      "z": 17.779,
+      "height": 7.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:2",
+      "municipality": "Viničné Šumice",
+      "x": 2409.023,
+      "z": -47.671,
+      "height": 10.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:46",
+      "municipality": "Viničné Šumice",
+      "x": 2016.603,
+      "z": -208.641,
+      "height": 6.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:45",
+      "municipality": "Viničné Šumice",
+      "x": 2071.743,
+      "z": -180.561,
+      "height": 7.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:48",
+      "municipality": "Viničné Šumice",
+      "x": 2028.943,
+      "z": -287.121,
+      "height": 8.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:47",
+      "municipality": "Viničné Šumice",
+      "x": 2018.543,
+      "z": -247.791,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:42",
+      "municipality": "Viničné Šumice",
+      "x": 2238.443,
+      "z": -142.041,
+      "height": 9.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:41",
+      "municipality": "Viničné Šumice",
+      "x": 2260.643,
+      "z": -125.181,
+      "height": 7.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:44",
+      "municipality": "Viničné Šumice",
+      "x": 2120.843,
+      "z": -166.651,
+      "height": 6.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:43",
+      "municipality": "Viničné Šumice",
+      "x": 2201.703,
+      "z": -138.091,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:38",
+      "municipality": "Viničné Šumice",
+      "x": 2324.583,
+      "z": -75.071,
+      "height": 5.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:37",
+      "municipality": "Viničné Šumice",
+      "x": 2332.453,
+      "z": -50.101,
+      "height": 7.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:40",
+      "municipality": "Viničné Šumice",
+      "x": 2308.223,
+      "z": -86.911,
+      "height": 6.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:39",
+      "municipality": "Viničné Šumice",
+      "x": 2338.543,
+      "z": -66.721,
+      "height": 5.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:36",
+      "municipality": "Viničné Šumice",
+      "x": 2380.403,
+      "z": -55.551,
+      "height": 8.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:35",
+      "municipality": "Viničné Šumice",
+      "x": 2371.083,
+      "z": -7.031,
+      "height": 8.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:62",
+      "municipality": "Viničné Šumice",
+      "x": 1856.673,
+      "z": -110.071,
+      "height": 5.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:61",
+      "municipality": "Viničné Šumice",
+      "x": 1897.943,
+      "z": -129.051,
+      "height": 7.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:64",
+      "municipality": "Viničné Šumice",
+      "x": 1753.283,
+      "z": -90.531,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:63",
+      "municipality": "Viničné Šumice",
+      "x": 1798.993,
+      "z": -99.181,
+      "height": 5.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:58",
+      "municipality": "Viničné Šumice",
+      "x": 2026.173,
+      "z": -144.891,
+      "height": 7.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:57",
+      "municipality": "Viničné Šumice",
+      "x": 2095.443,
+      "z": -141.571,
+      "height": 7.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:60",
+      "municipality": "Viničné Šumice",
+      "x": 1968.623,
+      "z": -141.611,
+      "height": 6.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:59",
+      "municipality": "Viničné Šumice",
+      "x": 1986.863,
+      "z": -112.461,
+      "height": 8.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:54",
+      "municipality": "Viničné Šumice",
+      "x": 2059.463,
+      "z": -402.161,
+      "height": 8.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:53",
+      "municipality": "Viničné Šumice",
+      "x": 2094.543,
+      "z": -450.821,
+      "height": 8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:56",
+      "municipality": "Viničné Šumice",
+      "x": 2147.393,
+      "z": -140.401,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:55",
+      "municipality": "Viničné Šumice",
+      "x": 2043.373,
+      "z": -373.001,
+      "height": 7.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:50",
+      "municipality": "Viničné Šumice",
+      "x": 2038.853,
+      "z": -330.341,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:49",
+      "municipality": "Viničné Šumice",
+      "x": 2035.843,
+      "z": -308.101,
+      "height": 7.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:52",
+      "municipality": "Viničné Šumice",
+      "x": 2077.533,
+      "z": -427.921,
+      "height": 7.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:51",
+      "municipality": "Viničné Šumice",
+      "x": 2173.253,
+      "z": -523.441,
+      "height": 8.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:201",
+      "municipality": "Viničné Šumice",
+      "x": 1700.543,
+      "z": -80.891,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:198",
+      "municipality": "Viničné Šumice",
+      "x": 2491.883,
+      "z": 343.379,
+      "height": 5.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:197",
+      "municipality": "Viničné Šumice",
+      "x": 2526.243,
+      "z": 344.779,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:200",
+      "municipality": "Viničné Šumice",
+      "x": 2524.123,
+      "z": 254.699,
+      "height": 7.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:199",
+      "municipality": "Viničné Šumice",
+      "x": 2472.223,
+      "z": 324.279,
+      "height": 5.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:194",
+      "municipality": "Viničné Šumice",
+      "x": 2564.543,
+      "z": 345.299,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:193",
+      "municipality": "Viničné Šumice",
+      "x": 2489.763,
+      "z": 108.369,
+      "height": 8.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:196",
+      "municipality": "Viničné Šumice",
+      "x": 2558.413,
+      "z": 372.999,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:195",
+      "municipality": "Viničné Šumice",
+      "x": 2550.943,
+      "z": 358.659,
+      "height": 5.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:142",
+      "municipality": "Viničné Šumice",
+      "x": 2261.433,
+      "z": 48.149,
+      "height": 6.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:141",
+      "municipality": "Viničné Šumice",
+      "x": 2304.803,
+      "z": 99.799,
+      "height": 6.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:144",
+      "municipality": "Viničné Šumice",
+      "x": 2201.583,
+      "z": -53.771,
+      "height": 8.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:143",
+      "municipality": "Viničné Šumice",
+      "x": 2231.493,
+      "z": -10.691,
+      "height": 7.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:138",
+      "municipality": "Viničné Šumice",
+      "x": 2274.213,
+      "z": 136.349,
+      "height": 4.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:137",
+      "municipality": "Viničné Šumice",
+      "x": 2274.833,
+      "z": 124.419,
+      "height": 5.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:140",
+      "municipality": "Viničné Šumice",
+      "x": 2320.223,
+      "z": 118.829,
+      "height": 6.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:139",
+      "municipality": "Viničné Šumice",
+      "x": 2290.313,
+      "z": 120.409,
+      "height": 7.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:134",
+      "municipality": "Viničné Šumice",
+      "x": 2151.293,
+      "z": 35.779,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:133",
+      "municipality": "Viničné Šumice",
+      "x": 2153.253,
+      "z": 72.159,
+      "height": 5.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:136",
+      "municipality": "Viničné Šumice",
+      "x": 2226.353,
+      "z": 123.509,
+      "height": 6.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:135",
+      "municipality": "Viničné Šumice",
+      "x": 2149.893,
+      "z": 13.209,
+      "height": 5.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:130",
+      "municipality": "Viničné Šumice",
+      "x": 2158.253,
+      "z": 173.589,
+      "height": 7.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:129",
+      "municipality": "Viničné Šumice",
+      "x": 2161.433,
+      "z": 240.429,
+      "height": 7.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:132",
+      "municipality": "Viničné Šumice",
+      "x": 2154.723,
+      "z": 107.829,
+      "height": 5.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:131",
+      "municipality": "Viničné Šumice",
+      "x": 2156.783,
+      "z": 126.999,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:158",
+      "municipality": "Viničné Šumice",
+      "x": 2288.443,
+      "z": 149.079,
+      "height": 6.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:157",
+      "municipality": "Viničné Šumice",
+      "x": 2304.383,
+      "z": 148.289,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:160",
+      "municipality": "Viničné Šumice",
+      "x": 2359.553,
+      "z": 185.189,
+      "height": 5.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:159",
+      "municipality": "Viničné Šumice",
+      "x": 2350.573,
+      "z": 168.009,
+      "height": 6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:154",
+      "municipality": "Viničné Šumice",
+      "x": 2362.603,
+      "z": 124.559,
+      "height": 7.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:153",
+      "municipality": "Viničné Šumice",
+      "x": 2412.853,
+      "z": 110.209,
+      "height": 8.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:156",
+      "municipality": "Viničné Šumice",
+      "x": 2320.433,
+      "z": 147.369,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:155",
+      "municipality": "Viničné Šumice",
+      "x": 2341.623,
+      "z": 150.849,
+      "height": 6.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:150",
+      "municipality": "Viničné Šumice",
+      "x": 2401.503,
+      "z": 37.109,
+      "height": 14,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:149",
+      "municipality": "Viničné Šumice",
+      "x": 2199.713,
+      "z": -112.491,
+      "height": 7.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:152",
+      "municipality": "Viničné Šumice",
+      "x": 2448.393,
+      "z": 87.359,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:151",
+      "municipality": "Viničné Šumice",
+      "x": 2462.353,
+      "z": 50.959,
+      "height": 8.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:146",
+      "municipality": "Viničné Šumice",
+      "x": 2121.353,
+      "z": -50.821,
+      "height": 6.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:145",
+      "municipality": "Viničné Šumice",
+      "x": 2159.753,
+      "z": -52.761,
+      "height": 7.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:148",
+      "municipality": "Viničné Šumice",
+      "x": 2200.813,
+      "z": -83.811,
+      "height": 5.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:147",
+      "municipality": "Viničné Šumice",
+      "x": 2051.893,
+      "z": -47.241,
+      "height": 6.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:174",
+      "municipality": "Viničné Šumice",
+      "x": 2304.863,
+      "z": 649.769,
+      "height": 8.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:173",
+      "municipality": "Viničné Šumice",
+      "x": 2318.953,
+      "z": 589.439,
+      "height": 9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:176",
+      "municipality": "Viničné Šumice",
+      "x": 2282.693,
+      "z": 744.069,
+      "height": 8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:175",
+      "municipality": "Viničné Šumice",
+      "x": 2290.953,
+      "z": 708.929,
+      "height": 8.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:170",
+      "municipality": "Viničné Šumice",
+      "x": 2255.623,
+      "z": 481.369,
+      "height": 6.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:169",
+      "municipality": "Viničné Šumice",
+      "x": 2348.673,
+      "z": 461.729,
+      "height": 8.8,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:172",
+      "municipality": "Viničné Šumice",
+      "x": 2333.603,
+      "z": 526.129,
+      "height": 8.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:171",
+      "municipality": "Viničné Šumice",
+      "x": 2219.863,
+      "z": 473.179,
+      "height": 6.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:166",
+      "municipality": "Viničné Šumice",
+      "x": 2456.583,
+      "z": 291.139,
+      "height": 6.3,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:165",
+      "municipality": "Viničné Šumice",
+      "x": 2420.713,
+      "z": 254.749,
+      "height": 5.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:168",
+      "municipality": "Viničné Šumice",
+      "x": 2368.273,
+      "z": 397.369,
+      "height": 9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:167",
+      "municipality": "Viničné Šumice",
+      "x": 2405.243,
+      "z": 337.849,
+      "height": 8.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:162",
+      "municipality": "Viničné Šumice",
+      "x": 2375.513,
+      "z": 177.759,
+      "height": 6.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:161",
+      "municipality": "Viničné Šumice",
+      "x": 2359.003,
+      "z": 143.889,
+      "height": 6.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:164",
+      "municipality": "Viničné Šumice",
+      "x": 2404.673,
+      "z": 231.019,
+      "height": 6.6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:163",
+      "municipality": "Viničné Šumice",
+      "x": 2388.773,
+      "z": 201.579,
+      "height": 7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:190",
+      "municipality": "Viničné Šumice",
+      "x": 2568.803,
+      "z": 276.989,
+      "height": 12.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:189",
+      "municipality": "Viničné Šumice",
+      "x": 2603.333,
+      "z": 363.729,
+      "height": 8.4,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:192",
+      "municipality": "Viničné Šumice",
+      "x": 2513.643,
+      "z": 158.329,
+      "height": 7.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:191",
+      "municipality": "Viničné Šumice",
+      "x": 2542.733,
+      "z": 215.989,
+      "height": 10.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:186",
+      "municipality": "Viničné Šumice",
+      "x": 2674.213,
+      "z": 481.979,
+      "height": 9.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:185",
+      "municipality": "Viničné Šumice",
+      "x": 2710.733,
+      "z": 538.099,
+      "height": 8.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:188",
+      "municipality": "Viničné Šumice",
+      "x": 2622.603,
+      "z": 396.609,
+      "height": 8.5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:187",
+      "municipality": "Viničné Šumice",
+      "x": 2638.113,
+      "z": 422.469,
+      "height": 11,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:182",
+      "municipality": "Viničné Šumice",
+      "x": 2785.973,
+      "z": 604.179,
+      "height": 6.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:181",
+      "municipality": "Viničné Šumice",
+      "x": 2767.463,
+      "z": 606.639,
+      "height": 6.1,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:184",
+      "municipality": "Viničné Šumice",
+      "x": 2784.153,
+      "z": 634.269,
+      "height": 6,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:183",
+      "municipality": "Viničné Šumice",
+      "x": 2796.333,
+      "z": 634.809,
+      "height": 5,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:178",
+      "municipality": "Viničné Šumice",
+      "x": 2283.593,
+      "z": 829.459,
+      "height": 8.7,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:177",
+      "municipality": "Viničné Šumice",
+      "x": 2274.793,
+      "z": 787.349,
+      "height": 7.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:180",
+      "municipality": "Viničné Šumice",
+      "x": 2255.013,
+      "z": 906.469,
+      "height": 8.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:179",
+      "municipality": "Viničné Šumice",
+      "x": 2277.133,
+      "z": 866.109,
+      "height": 8.2,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:78",
+      "municipality": "Viničné Šumice",
+      "x": 1432.753,
+      "z": -46.681,
+      "height": 7.9,
+      "heightEstimated": false
+    },
+    {
+      "id": "vinicne-sumice:osv-sto-v:77",
+      "municipality": "Viničné Šumice",
+      "x": 1460.393,
+      "z": -48.721,
+      "height": 6.3,
+      "heightEstimated": false
+    }
+  ]
+}

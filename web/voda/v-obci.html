@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voda v obci: střechy, cesty a kanalizace | Voda v krajině Pozořic</title>
+<script src="assets/nav.js?v=725930e6"></script>
+<meta name="description" content="Kolik Pozořic tvoří střechy a zpevněné cesty, kolik vody z nich při dešti odteče a kam. Splašková kanalizace vede do Brna, dešťová voda starou stokou do potoka. Výpočet z katastru a OpenStreetMap, mapa a kalkulačka deště.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="assets/style.css?v=9eee04de3">
+<!-- meta:share -->
+<link rel="canonical" href="https://arcs.cz/pozorice/voda/v-obci.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Voda v krajině Pozořic">
+<meta property="og:title" content="Voda v obci: střechy, cesty a kanalizace | Voda v krajině Pozořic">
+<meta property="og:description" content="Kolik Pozořic tvoří střechy a zpevněné cesty, kolik vody z nich při dešti odteče a kam. Splašková kanalizace vede do Brna, dešťová voda starou stokou do potoka. Výpočet z katastru a OpenStreetMap, mapa a kalkulačka deště.">
+<meta property="og:url" content="https://arcs.cz/pozorice/voda/v-obci.html">
+<meta property="og:image" content="https://arcs.cz/pozorice/voda/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jezera u Pozořic na leteckém snímku z roku 1953">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d4f72">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z' fill='%232b6f9e'/%3E%3C/svg%3E">
+<!-- /meta:share -->
+<link rel="stylesheet" href="assets/v-obci.css?v=20261117b">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Voda v obci: střechy, cesty a kanalizace v Pozořicích","inLanguage":"cs","datePublished":"2026-11-17"}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z" fill="#2b6f9e"/></svg>Voda v krajině Pozořic</a>
+  <nav class="menu" aria-label="Hlavní navigace">
+    <a class="sek" href="index.html#pribeh">Příběh</a><a href="index.html#mapa">Mapa</a><a class="sek" href="index.html#schvaleno">Schváleno</a><a class="sek" href="index.html#realita">Proč to nejde</a><a href="index.html#co-udelat">Co udělat</a><a class="sek" href="index.html#mereni">Měření</a><a class="sek" href="index.html#jinde">Jinde</a><a class="sek" href="index.html#penize">Peníze</a><a href="index.html#zapojit-se">Zapojit se</a>
+    <a class="strong" href="pro-zastupitele.html">Pro zastupitele</a><a href="jezera.html">Jezera</a><a href="v-obci.html" aria-current="page">V obci</a><a href="metody.html">Metody</a><a href="kontakty.html">Kontakty</a><a href="plan.html">Plán</a>
+  </nav>
+</div></header>
+
+<main class="wrap clanek vo">
+  <h1>Voda v obci</h1>
+  <p class="meta">Střechy, cesty a kanalizace: kolik deště spadne na tvrdý povrch a kam odteče. Spočteno z katastru nemovitostí a OpenStreetMap 17. 11. 2026.</p>
+
+  <p class="lead">Zbytek tohoto webu se dívá na les a pole nad obcí. Tady je obec sama. Střechy a zpevněné cesty zabírají necelá dvě procenta Pozořic, ale voda z nich odtéká hned a téměř celá. Ze střech steče za rok zhruba tolik vody, kolik obec za stejnou dobu odebere z vodovodu.</p>
+
+  <div class="vo-cisla" id="cisla">
+    <div><b>13,2 ha</b><small>střech: půdorysy 1 097 budov</small></div>
+    <div><b>13,8 ha</b><small>zpevněných cest a ulic, z toho 7,1 ha v zástavbě</small></div>
+    <div><b>65 000 m³</b><small>vody steče ze střech za rok</small></div>
+    <div><b>0 %</b><small>dešťové vody patří do kanalizace: je jen splašková</small></div>
+  </div>
+
+  <h2 id="povrch">Z čeho se obec skládá</h2>
+  <p>Pozořice mají 1 549 hektarů a skoro sedm desetin z toho je les. Tvrdý povrch je malý zlomek: parcely silnic a cest zabírají 2,4 % území, zastavěné plochy s dvory 2,2 %. Ani ty nejsou celé nepropustné. Mezi parcely cest patří i polní a lesní cesty, mezi zastavěné plochy dvory a zahrádky u domů.</p>
+  <figure class="vo-graf">
+    <h3>Podíl na ploše obce</h3>
+    <ul class="vo-pruhy">
+      <li title="Lesní pozemky: 1 074,6 ha"><span class="n">Les</span><span class="p"><i style="width:69.4%"></i><span>69,4 %</span></span></li>
+      <li title="Orná půda: 277,4 ha"><span class="n">Orná půda</span><span class="p"><i style="width:17.9%"></i><span>17,9 %</span></span></li>
+      <li title="Zahrady: 73,7 ha"><span class="n">Zahrady</span><span class="p"><i style="width:4.8%"></i><span>4,8 %</span></span></li>
+      <li title="Louky, sady, vlečka, hřiště, hřbitov a další: 47,7 ha"><span class="n">Louky, sady, vlečka, hřiště a další</span><span class="p"><i style="width:3.1%"></i><span>3,1 %</span></span></li>
+      <li title="Silnice 12,7 ha a ostatní komunikace 25,2 ha"><span class="n">Silnice a cesty<small>z toho zpevněno asi 0,9 %</small></span><span class="p"><i class="tvrdy" style="width:2.4%"></i><span>2,4 %</span></span></li>
+      <li title="Zastavěná plocha a nádvoří: 34,7 ha"><span class="n">Zastavěné plochy a dvory<small>z toho střechy 0,85 %</small></span><span class="p"><i class="tvrdy" style="width:2.2%"></i><span>2,2 %</span></span></li>
+      <li title="Vodní plochy: 2,7 ha, z toho koryta toků 2,5 ha"><span class="n">Vodní plochy</span><span class="p"><i style="width:.3%"></i><span>0,17 %</span></span></li>
+    </ul>
+    <figcaption>Druhy pozemků podle katastru nemovitostí, k. ú. Pozořice, stav 17. 11. 2026. Oranžově tvrdé povrchy. Střechy a zpevnění jsou dopočteny z OpenStreetMap, viz <a href="#metoda">Jak se počítalo</a>.</figcaption>
+  </figure>
+  <p>V samotné zástavbě, která má odhadem 125 až 135 hektarů, je to jiný obraz: střechy tvoří asi desetinu plochy a zpevněné ulice dalších 5 až 6 %. Zbytek jsou hlavně zahrady. Právě zahrady jsou důvod, proč má vesnice na rozdíl od města kam vodu ze střech pustit.</p>
+
+  <h2 id="mapa">Mapa střech a zpevněných cest</h2>
+  <div class="legenda vo-leg"><span><i class="ctv" style="background:#b8782a"></i>střechy (půdorysy budov)</span><span><i class="l" style="background:#2b6f9e"></i>zpevněné cesty v zástavbě</span><span><i class="l" style="background:#2b6f9e;opacity:.45"></i>zpevněné cesty mimo zástavbu</span><span><i class="l car"></i>hranice obce</span></div>
+  <div id="vo-mapa" class="mapa-box" role="region" tabindex="0" aria-label="Mapa střech a zpevněných cest v Pozořicích"></div>
+  <p><small>Klepnutím na střechu zjistíte její plochu a roční odtok. Kolečko myši mapu přibližuje až po klepnutí do ní. Data © přispěvatelé OpenStreetMap; kde budova nebo cesta v OSM chybí, chybí i tady.</small></p>
+
+  <h2 id="kolik">Kolik vody to je</h2>
+  <p>Výpočet předpokládá roční úhrn srážek 550 mm. Jde o modelový rok pro srovnání objemů. Dlouhodobý odhad pro obec za roky 1991–2020 činí přibližně 570 mm. <a href="https://www.kdezit.cz/obec/pozorice">Odhad pro obec z dat ČHMÚ</a>. Ze střechy odteče asi 90 % toho, co na ni spadne, z asfaltu a dlažby asi 80 %.</p>
+  <figure class="vo-graf">
+    <h3>Roční objemy v tisících m³</h3>
+    <ul class="vo-pruhy">
+      <li title="Bilanční údaj krajského plánu: 276 m³ denně"><span class="n">Splašky do kanalizace<small>údaj z roku 2017</small></span><span class="p"><i style="width:100%"></i><span>101</span></span></li>
+      <li title="13,18 ha × 550 mm × 0,9"><span class="n">Déšť ze střech</span><span class="p"><i class="tvrdy" style="width:64.4%"></i><span>65</span></span></li>
+      <li title="Voda fakturovaná z vodovodu, krajský plán"><span class="n">Pitná voda z vodovodu<small>fakturovaná, 2017</small></span><span class="p"><i style="width:62.4%"></i><span>63</span></span></li>
+      <li title="7,08 ha × 550 mm × 0,8"><span class="n">Déšť z ulic v zástavbě</span><span class="p"><i class="tvrdy" style="width:30.7%"></i><span>31</span></span></li>
+      <li title="6,75 ha × 550 mm × 0,8"><span class="n">Déšť ze zpevněných cest mimo zástavbu</span><span class="p"><i class="tvrdy" style="width:29.7%"></i><span>30</span></span></li>
+    </ul>
+    <figcaption>Oranžově odtok deště z tvrdých povrchů (výpočet), modře voda z vodovodu a splašky (krajský plán rozvoje vodovodů a kanalizací). Na celou obec naprší za rok asi 8,5 milionu m³.</figcaption>
+  </figure>
+  <p>Jedna běžná střecha v Pozořicích má 103 m² (medián) a za rok z ní steče asi 50 m³ vody. Domácnost se třemi lidmi odebere z vodovodu podle obecního průměru zhruba 90 m³ ročně.</p>
+
+  <h3 id="dest">Jeden déšť</h3>
+  <div class="vo-dest" id="vo-dest">
+    <label for="vo-mm">Kolik naprší: <output for="vo-mm">30 mm</output></label>
+    <input id="vo-mm" type="range" min="2" max="80" step="1" value="30">
+    <div class="stupnice"><span>přeháňka</span><span>vydatný déšť</span><span>silná bouřka</span><span>přívalový déšť</span></div>
+    <div class="vysledky">
+      <div class="s"><b data-v="strechy">–</b><small>ze všech střech</small></div>
+      <div><b data-v="cesty">–</b><small>z ulic v zástavbě</small></div>
+      <div><b data-v="celkem">–</b><small>dohromady</small></div>
+      <div class="s"><b data-v="dum">–</b><small>z jedné běžné střechy</small></div>
+    </div>
+    <p class="veta" data-v="veta"></p>
+  </div>
+  <p>Při přívalovém dešti záleží na rychlosti. Při návrhovém patnáctiminutovém dešti kolem 130 l/s na hektar odtéká ze střech a ulic v zástavbě dohromady odhadem přes 2 m³ za sekundu. Je to orientační výpočet, ne hydraulický posudek. Pro srovnání: nové zástavbě územní plán povoluje odtok nejvýš 10 l/s z hektaru pozemku.</p>
+
+  <h2 id="kam">Kam ta voda teče</h2>
+  <div class="karty">
+    <div class="karta">
+      <h3>Splašky: do Brna</h3>
+      <p>V letech 2009–2010 obec postavila gravitační splaškovou kanalizaci. Dešťová voda do ní nepatří.</p>
+      <ol class="vo-tok"><li>Pozořice</li><li>Sivice</li><li>Tvarožná</li><li>Jiříkovice</li><li>čerpací stanice Ponětovice</li><li>ČOV Brno-Modřice</li><li>Svratka</li></ol>
+      <ul class="cisla">
+        <li>napojeno 1 994 z 2 257 obyvatel (2017)</li>
+        <li>276 m³ splašků denně</li>
+        <li>3 čerpací stanice na síti v obci</li>
+        <li>přes Pozořice tečou i splašky z Kovalovic a Viničných Šumic</li>
+        <li>provozuje Vodárenská akciová společnost</li>
+      </ul>
+    </div>
+    <div class="karta">
+      <h3 id="vyusti">Kam ústily stoky v roce 2009</h3>
+      <p>Územní plán tehdy popsal přibližně 14 km stok ve vlastnictví městyse. Rozlišil sedm výustí.</p>
+      <ul><li>Do Sivického potoka vedla největší stoka (DN 1000).</li><li>Od radnice ústily dvě stoky do silničních příkopů (obě DN 400).</li><li>Do Kovalovického potoka ústily stoky od silnic do Viničných Šumic (DN 500) a do Kovalovic (DN 400).</li><li>U Haltýřů ústila stoka do vodoteče směrem k Viničným Šumicím (DN 600).</li><li>Z horní části Jezer vedla stoka do vodoteče směrem k Roketnici (DN 500).</li></ul>
+      <p><a href="https://pozorice.cz/files/pozorice/gallery/7473/63b4219d128c2_03-pozo-odu.pdf">Odůvodnění ÚP 2009, oddíl Z.4.4.3.1</a> · <a href="https://www.slapanice.cz/platna-upd-pozorice">Výkres 1bv – vodní hospodářství</a></p>
+      <p>Novější program rozvoje jmenuje Roketnici, Kovalovický a Pozořický potok. Dnešní polohu jednotlivých výustí je potřeba potvrdit v pasportu městyse. <a href="https://pozorice.cz/files/pozorice/gallery/7285/65f82c873b632_Program-rozvoje-mestyse-Pozorice-2022-2027-aktualizace1.1.pdf">Program rozvoje městyse</a></p>
+    </div>
+    <div class="karta">
+      <h3>Kolik vody ze střech odtéká?</h3>
+      <p>Kolik domů má nádrž, kolik vodu zasakuje na zahradě a kolik ji pouští okapem na ulici, se z veřejných údajů zatím nepodařilo určit.</p>
+      <p>Doložené je jen pravidlo pro novostavby z územního plánu: součinitel odtoku pozemku rodinného domu nejvýš 0,4, aspoň polovina pozemku volná a odtok z nových ploch nejvýš 10 l/s z hektaru. Starší domy žádný takový limit nemají.</p>
+    </div>
+  </div>
+  <div class="pozn klid">Návaznost na historicky popsanou výusť směrem k Roketnici zatím čeká na ověření. <a href="index.html#tip-L1">Úsek L1 v mapce návrhů</a></div>
+
+  <h2 id="nevime">Co už víme a co zbývá ověřit</h2>
+  <div class="tab-wrap"><table class="tab">
+    <thead><tr><th>Otázka</th><th>Doložené údaje</th><th>Co ověřit a u koho</th></tr></thead>
+    <tbody>
+      <tr><td>Kudy vedou dešťové stoky?</td><td>V roce 2009 přibližně 14 km a sedm výustí. Pro Líchy se později projektovalo 245 m stoky DN 250 s napojením v Hostěnické. <a href="https://pozorice.cz/files/pozorice/gallery/7473/63b4219d128c2_03-pozo-odu.pdf">Odůvodnění ÚP 2009, oddíl Z.4.4.3.1</a> · <a href="https://pozorice.cz/files/pozorice/gallery/15026/67b5d845add8c_Lichy1.pdf">Dokumentace Líchy</a></td><td>Městys může v aktuálním pasportu ověřit délky, souřadnice výustí a skutečné provedení v Líchách. <a href="https://www.slapanice.cz/platna-upd-pozorice">Výkres 1bv – vodní hospodářství</a></td></tr>
+      <tr><td>Kolik deště přiteče do splaškové kanalizace?</td><td>Na místní síti jsou tři čerpací stanice. Přitéká také voda z Kovalovic a Viničných Šumic. Společná stanice v Ponětovicích měří ještě další obce. <a href="https://www.jmk.cz/archiv/ozp/PRVK_JMK/A_TextovaTabulkovaCast/CZ0643_Brno-venkov/A3_karty_obci/397_01_Pozo%C5%99ice_VK.pdf">Krajský plán, oddíl E.3</a></td><td>Od VAS vyžádat hodinové průtoky nebo čerpané objemy a území obsluhované každou stanicí. Porovnání suchých a deštivých dnů ukáže přebytečný přítok. Podíl vody z okapů vyžaduje kontrolu přípojek. <a href="https://www.vodarenska.cz/pozorice~ws686">Provoz VAS Pozořice</a></td></tr>
+      <tr><td>Kolik domů má nádrž nebo vsak?</td><td>Veřejný export dotací uvádí výzvu a číslo žádosti. U víceúčelové výzvy z toho počet instalací na dešťovou vodu určit nelze. Projekt v Líchách s nádržemi a vsakem počítá. <a href="https://pozorice.cz/files/pozorice/gallery/15026/67b5d845add8c_Lichy1.pdf">Dokumentace Líchy</a></td><td>SFŽP může dodat počet různých domů s dokončeným opatřením podle místa realizace v Pozořicích, včetně starší Dešťovky. U domů bez dotace může část údajů doplnit stavební úřad. <a href="https://otevrenadata.sfzp.gov.cz/">Otevřená data SFŽP</a></td></tr>
+      <tr><td>Kolik vody při dešti pojme Panská zahrada?</td><td>Původní povolení je z 9. 3. 2022, č. j. SLP-OŽP/5090-22/SKR. Zveřejněná změna prodlužuje termín stavby. Dotační projekt má číslo 5211000154. <a href="https://pozorice.cz/files/pozorice/attachments/193615/50987-2023-Pozorice-retencni-nadrz-Panska-zahrada-Zmena-stavby-pred-dokoncenim-sign.pdf">Změna povolení</a> · <a href="https://smlouvy.gov.cz/smlouva/33844713">Dotační smlouva</a></td><td>Městys nebo vodoprávní úřad ve Šlapanicích může z dokumentace skutečného provedení potvrdit objem stálého nadržení a volný retenční objem nad běžnou hladinou. Kapacita pro další déšť v m³ zatím není ověřena.</td></tr>
+      <tr><td>Kolik prší v obci a nad Jezery?</td><td>Odhad pro Pozořice za období 1991–2020 je přibližně 570 mm ročně, tedy 57 m³ na 100 m². Stanice ve Tvarožné ve výšce 260 m n. m. naměřila 11. 5. 2026 denní úhrn 31 mm. <a href="https://www.kdezit.cz/obec/pozorice">Odhad pro obec z dat ČHMÚ</a> · <a href="https://meteo-tvarozna.cz/">Měření Tvarožná</a></td><td>Přímé místní měření by poskytl srážkoměr na Jezerech. <a href="https://cds.chmi.cz/srazky">Radar a srážkoměry ČHMÚ</a> · <a href="https://www.chmi.cz/namerena-data/historicka-data/mapy-srazkovych-uhrnu">Mapy dlouhodobých úhrnů</a></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="co-s-tim">Co z toho plyne</h2>
+  <ul>
+    <li><b>Střechy jsou největší zdroj, o kterém rozhodují lidé sami.</b> Nádrž o objemu 5 m³ pojme z běžné střechy i padesátimilimetrový déšť. Kdyby vodu zadržel každý desátý dům, zůstalo by v obci asi 6 500 m³ ročně.</li>
+    <li><b>Ulice jsou věc obce a kraje.</b> Sedm hektarů asfaltu a dlažby v zástavbě se dá při každé opravě o kus zmenšit nebo svést do zeleného pásu místo do vpusti.</li>
+    <li><b>Bez pasportu dešťové stoky se nedá plánovat.</b> Městys může porovnat sedm výustí z roku 2009 s dnešní sítí a určit, které ulice jsou na každou z nich napojené.</li>
+    <li><b>Zadržená voda nad obcí a v obci se sčítá.</b> Poldry a lesní linky z <a href="index.html#co-udelat">hlavní stránky</a> řeší vodu, která do obce přitéká; střechy a ulice vodu, která v ní vzniká.</li>
+  </ul>
+  <p>Na nádrže a zasakování dešťové vody u rodinných domů existuje státní dotace (dříve program Dešťovka, později součást programu Nová zelená úsporám). Aktuální podmínky je třeba ověřit u Státního fondu životního prostředí.</p>
+
+  <h2 id="metoda">Jak se počítalo</h2>
+  <ul>
+    <li><b>Druhy pozemků:</b> statistické údaje katastrálního území Pozořice (726907), ČÚZK, vypočteno 17. 11. 2026. Český statistický úřad uvádí k 31. 12. 2024 zastavěnou plochu menší (28,0 ha). Rozdíl se zatím nepodařilo vysvětlit. Výpočet vychází z novějšího katastru.</li>
+    <li><b>Střechy:</b> součet půdorysů 1 097 budov z OpenStreetMap uvnitř hranice obce. Katastr eviduje 1 034 budov; OSM má navíc drobné stavby. Přesah střechy přes zdi se nepočítá.</li>
+    <li><b>Zpevněné cesty:</b> délky z OpenStreetMap násobené typickou šířkou: silnice II. třídy 6,5 m, III. třídy 6 m, místní ulice 5 m, příjezdové cesty 3,5 m, zpevněné polní a lesní cesty a cyklostezky 3 m, chodníky 1,8 m. Chodníky podél silnic v OSM většinou chybějí, výsledek je proto spíš dolní odhad.</li>
+    <li><b>V zástavbě:</b> úsek cesty, který má do 60 metrů aspoň tři budovy.</li>
+    <li><b>Odtok:</b> plocha × srážky × součinitel odtoku (střechy 0,9, zpevněné cesty 0,8). Roční srážky 550 mm jsou předpoklad. Kdo dosadí 500 nebo 600 mm, dostane výsledky o desetinu nižší nebo vyšší.</li>
+    <li><b>Kanalizace a vodovod:</b> karta obce v Plánu rozvoje vodovodů a kanalizací Jihomoravského kraje, údaje za rok 2017. Tabulka spotřeby vody má v dokumentu posunuté jednotky; čteme ji jako 63 tisíc m³ fakturované vody ročně, což odpovídá uvedené spotřebě na osobu.</li>
+  </ul>
+  <p>Výpočet lze zopakovat skriptem <code>tools/build_obec.py</code>; souhrn je v souboru <a href="data/voda-v-obci.json">data/voda-v-obci.json</a>.</p>
+
+  <h2 id="zdroje">Zdroje této stránky</h2>
+  <ul>
+    <li><a href="https://www.cuzk.cz/Dokument.aspx?AKCE=META:SESTAVA:MDR002_XSLT:WEBCUZK_ID:726907" rel="noopener">ČÚZK: statistické údaje katastrálního území Pozořice</a></li>
+    <li><a href="https://jmk.cz/archiv/ozp/PRVK_JMK/A_TextovaTabulkovaCast/CZ0643_Brno-venkov/A3_karty_obci/397_01_Pozo%C5%99ice_VK.pdf" rel="noopener">Plán rozvoje vodovodů a kanalizací Jihomoravského kraje: karta obce Pozořice (AQUATIS)</a></li>
+    <li><a href="https://www.jmk.cz/archiv/ozp/PRVK_JMK_neplatny/PRVK%20Brno-venkov/A.3%20Popisy%20vodovodu%20a%20kanalizaci%20v%20obcich%20(karty%20obci)/395.doc" rel="noopener">Plán rozvoje vodovodů a kanalizací 2004: karta obce Pozořice (stará dešťová kanalizace)</a></li>
+    <li><a href="https://old.hostenice.cz/old.hostenice.cz/SDR%20ROKETNICE%202020.pdf" rel="noopener">Strategický dokument rozvoje mikroregionu Roketnice (2020): oddílná kanalizace v obcích</a></li>
+    <li><a href="https://www.kurzy.cz/obec/pozorice/stats-PU-MOSZV-01-stranka/" rel="noopener">ČSÚ, Veřejná databáze: druhy pozemků v obci Pozořice k 31. 12. 2024</a></li>
+    <li>Územní plán Pozořice 2009: regulativy odtoku z nových ploch (viz <a href="jezera.html">Jezera</a>)</li>
+    <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a>: budovy a komunikace, stav 17. 11. 2026, licence ODbL</li>
+  </ul>
+</main>
+
+<footer><div class="wrap">
+  <div><b>Voda v krajině Pozořic</b> · součást rozcestníku <a href="../">Pozořice a okolí</a><br>Nezávislá soukromá iniciativa, není oficiálním webem městyse Pozořice.</div>
+  <div>Objemy odtoku na této stránce jsou výpočet z ploch a předpokládaných srážek, ne měření. Co je označeno <span class="overujeme">ověřujeme</span>, je hypotéza, ne fakt.<br>Aktualizace 17. 11. 2026.</div>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="assets/v-obci.js?v=20261117b"></script>
+</body>
+</html>

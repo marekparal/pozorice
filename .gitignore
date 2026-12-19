@@ -1,0 +1,8 @@
+# místní nastavení volitelných PHP služeb (klíče, adresy)
+web/api/config.php
+# stav a uložené odpovědi volitelných PHP služeb
+web/api/var/
+# pracovní výpis importu
+tools/import-report.txt
+__pycache__/
+*.pyc

@@ -1,0 +1,48 @@
+{
+    "checkedAt": "2026-12-18T08:04:50+00:00",
+    "status": "ready",
+    "slots": {
+        "latest": {
+            "id": "S2A_MSIL2A_20261129T095301_R079_T33UXQ_20261129T145816",
+            "date": "2026-11-29T09:53:01.024000Z",
+            "file": "3a6e16761e44e523a631eac79f0fe708.png",
+            "cloudPercent": 0,
+            "missingPercent": 0,
+            "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261129T095301_R079_T33UXQ_20261129T145816"
+        },
+        "spring": {
+            "id": "S2A_MSIL2A_20260526T100041_R122_T33UXQ_20260526T164315",
+            "date": "2026-05-26T10:00:41.024000Z",
+            "file": "bcad6e7a7896b306fd4b15b19be4a720.png",
+            "cloudPercent": 0,
+            "missingPercent": 0.022,
+            "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260526T100041_R122_T33UXQ_20260526T164315"
+        },
+        "autumn": {
+            "id": "S2A_MSIL2A_20261129T095301_R079_T33UXQ_20261129T145816",
+            "date": "2026-11-29T09:53:01.024000Z",
+            "file": "3a6e16761e44e523a631eac79f0fe708.png",
+            "cloudPercent": 0,
+            "missingPercent": 0,
+            "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261129T095301_R079_T33UXQ_20261129T145816"
+        },
+        "winter": {
+            "id": "S2B_MSIL2A_20260228T100029_R122_T33UXQ_20260228T142227",
+            "date": "2026-02-28T10:00:29.024000Z",
+            "file": "0e3fc54041d884214be352a531c66f9b.png",
+            "cloudPercent": 0,
+            "missingPercent": 0,
+            "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260228T100029_R122_T33UXQ_20260228T142227"
+        },
+        "summer": {
+            "id": "S2A_MSIL2A_20260814T100041_R122_T33UXQ_20260814T151116",
+            "date": "2026-08-14T10:00:41.024000Z",
+            "file": "8e1034291820833c6c566b37636da2f9.png",
+            "cloudPercent": 0,
+            "missingPercent": 0.022,
+            "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260814T100041_R122_T33UXQ_20260814T151116"
+        }
+    },
+    "resolution": 10,
+    "projection": "EPSG:5514"
+}

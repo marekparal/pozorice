@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa – Voda v krajině Pozořic</title>
+<script src="assets/nav.js?v=725930e6"></script>
+<meta name="description" content="Interaktivní mapa Pozořic: vodní opatření z územního plánu 2009, toky, vodní plochy, lesy, ortofoto ČÚZK, staré mapy (vojenská mapování), ortofoto z 50. let, reliéf z LiDARu a katastr.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="assets/style.css?v=9eee04de3">
+<!-- meta:share -->
+<link rel="canonical" href="https://arcs.cz/pozorice/voda/mapa.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Voda v krajině Pozořic">
+<meta property="og:title" content="Mapa | Voda v krajině Pozořic">
+<meta property="og:description" content="Interaktivní mapa Pozořic: vodní opatření z územního plánu 2009, toky, vodní plochy, lesy, ortofoto ČÚZK, staré mapy (vojenská mapování), ortofoto z 50. let, reliéf z LiDARu a katastr.">
+<meta property="og:url" content="https://arcs.cz/pozorice/voda/mapa.html">
+<meta property="og:image" content="https://arcs.cz/pozorice/voda/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jezera u Pozořic na leteckém snímku z roku 1953">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d4f72">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z' fill='%232b6f9e'/%3E%3C/svg%3E">
+<!-- /meta:share -->
+<link rel="stylesheet" href="assets/map-panels.css?v=5cf2d3daf">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z" fill="#2b6f9e"/></svg>Voda v krajině Pozořic</a>
+  <nav class="menu" aria-label="Hlavní navigace">
+    <a class="sek" href="index.html#pribeh">Příběh</a><a class="sek" href="index.html#schvaleno">Schváleno</a><a class="sek" href="index.html#realita">Proč to nejde</a><a href="index.html#co-udelat">Co udělat</a><a class="sek" href="index.html#mereni">Měření</a><a class="sek" href="index.html#jinde">Jinde</a><a class="sek" href="index.html#penize">Peníze</a><a href="index.html#zapojit-se">Zapojit se</a><a class="strong" href="pro-zastupitele.html">Pro zastupitele</a>
+    <a href="jezera.html">Jezera</a><a href="v-obci.html">V obci</a><a href="metody.html">Metody</a><a href="kontakty.html">Kontakty</a><a href="plan.html">Plán</a><a href="mapa.html" aria-current="page">Mapa</a>
+  </nav>
+</div></header>
+<main class="map-stage">
+<div id="mapa-cela" class="mapa-box cela" role="region" aria-label="Mapa Pozořic s vodními opatřeními"></div>
+<details class="map-panel map-guide">
+<summary><span class="map-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m3 5 6-2 6 2 6-2v15l-6 2-6-2-6 2zM9 3v15m6-13v15"/></svg></span>Průvodce mapou</summary>
+<div class="map-content">
+<h2>Pohledy na krajinu</h2>
+<div class="map-shortcuts"><a href="?pohled=jamy">Jáma–hráz–jáma · náš plán</a><a href="?pohled=vpo-101">Čtvrtě</a><a href="?pohled=vpo-122">Vrchní lány</a><a href="?pohled=lesni-trasy">Lesní trasy</a><a href="?pohled=aopk">Vodní toky</a><a href="?pohled=aopk-opatreni">Návrhy AOPK</a><a href="mapa.html#jezera-1840">Jezera 1840</a><a href="mapa.html#jezera-1826">Rybníček 1826</a><a href="?pohled=jezera-1953">Jezera 1953</a><a href="mapa.html#relief">Reliéf</a></div>
+<h2>Opatření v mapě</h2><p><a href="vpo-101-ctvrte.html">Čtvrtě · biocentrum a dvě větve</a><br><a href="vpo-122-vrchni-lany.html">Vrchní lány · remíz a návrh mokřadu</a></p>
+<div class="legenda"><span><i style="background:#2f8f4e"></i>realizováno</span><span><i style="background:#c8671f"></i>nerealizováno</span><span><i style="background:#5b6b73"></i>ÚSES</span><span><i style="background:#9a9a9a"></i>poloha neznámá</span></div>
+<details class="map-topic "><summary>Lesní trasy a přesnost poloh</summary>
+<p>Body opatření jsou <b>orientační</b>. Plochy Čtvrtí a Vrchních lánů jsou překreslené z výkresu 1c. U ostatních bodů je původ polohy uveden po rozkliknutí. Šedý bod s přerušovaným okrajem znamená, že přesná poloha zatím není ověřená. Hranice lesa je z OSM; správce lesa (pravděpodobně Lesy ČR, LS Bučovice) ověřujeme. Červeně je vyznačeno prvních 50 m linky S3 pro šest mělkých jam. Fialově jsou zakresleny tři trasy navazující etapy v celkové délce 1 024 m.</p>
+<p><a href="lesni-trasy/">Sedm lesních tras · mapy, výškové profily a GPS</a> · <a href="?pohled=lesni-trasy">Přiblížit lesní trasy</a></p>
+</details>
+<details class="map-topic map-topic-aopk"><summary>Vodní toky a pasport AOPK</summary>
+<p><b>Návrhy AOPK.</b> <a href="?pohled=aopk-opatreni">Zobrazit všechna místa</a>. Plná zelená čára označuje úsek s konkrétním návrhem, červený bod překážku s návrhem. U přerušovaných šedých úseků je uvedena pouze skupina opatření.</p>
+<p><a href="?pohled=aopk-opatreni&amp;objekt=2002316">Obnova rozlivu na Vítovickém potoce</a> · <a href="?pohled=aopk-opatreni&amp;objekt=3007230">Migrační zprůchodnění pod mostem na přítoku Hoštěnického potoka</a></p>
+<p><a href="data/geo/aopk-opatreni.geojson" download>Stáhnout návrhy pro Pozořice (GeoJSON)</a>. © AOPK ČR, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://data.nature.cz/ds/139">Opatření na úsecích</a> · <a href="https://data.nature.cz/ds/140">opatření na překážkách</a>.</p>
+<p><b>Vodní toky podle AOPK ČR.</b> <span id="aopk-souhrn"></span> Fialové čáry označují úseky toku, oranžové body propustky a tmavé body ostatní příčné překážky. Klepnutím zjistíte typ objektu a datum mapování.</p>
+<p><a href="?pohled=aopk">Zobrazit pasport Pozořic</a> · <a href="data/geo/aopk-pasport.geojson" download>Stáhnout místní GeoJSON</a></p>
+<p><small>Výřez podle hranice obce z OpenStreetMap. © AOPK ČR, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Zdroje: <a href="https://data.nature.cz/ds/130">úseky</a>, <a href="https://data.nature.cz/ds/135">překážky</a> a <a href="https://data.nature.cz/ds/137">výpusti</a>. Mapování pokrývá vybrané toky. Další nálezy můžete ohlásit podle <a href="https://tokyamokrady.aopk.gov.cz/sber-dat">návodu AOPK pro HydroMAP</a>.</small></p>
+</details>
+<details class="map-topic "><summary>Historické mapy a meliorace</summary>
+<p><b>Překryvné vrstvy</b> (zapínají se v panelu Vrstvy mapy, horní posuvník posouvá přechod mezi podkladem vlevo a překryvem vpravo): I.–III. vojenské mapování (VÚGTK, Chartae Antiquae), ortofoto z 50. let (CENIA, snímky 1952–54), reliéf z LiDARu DMR 5G a katastrální mapa (ČÚZK). Na reliéfu jsou vidět staré hráze a úvozy i pod lesem; ortofoto 1953 ukazuje krajinu před scelením polí a před zástavbou Jezer.</p>
+<p><b>Historické meliorace.</b> Hnědou přerušovanou čarou mapa vyznačuje odvodněné plochy jižně od městyse (1911) a na východě (1978). Jejich obrys neurčuje trasy jednotlivých trubek. Ověřené výusti a šachty mají vlastní bodovou vrstvu. <a href="https://mze.gov.cz/public/portal/mze/farmar/LPIS/data-melioraci">Zdroj: Zemědělská vodohospodářská správa/Ministerstvo zemědělství</a>. <a href="data/pozorice-mergin.zip" download>Stáhnout projekt pro terénní mapování v Mergin Maps (ZIP)</a>.</p>
+</details>
+<details class="map-topic "><summary>Zdroje a licence</summary>
+<p><small>Toky a plochy © přispěvatelé OpenStreetMap; ortofoto, topografická mapa, reliéf a katastr © ČÚZK; staré mapy © VÚGTK (Chartae Antiquae); historická ortofotomapa © CENIA 2010 a © GEODIS BRNO, spol. s r.o. (CC BY 4.0). Staré mapy jsou georeferencované s odchylkou až desítek metrů.</small></p>
+</details>
+</div></details>
+<details class="map-panel map-layers">
+<summary><span class="map-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span>Vrstvy mapy</summary>
+<div class="map-content" id="map-layers-content"></div></details>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://cdn.jsdelivr.net/npm/proj4@2.15.0/dist/proj4.js" integrity="sha256-XHPycZsMM8jY5wn8PXEFazliPV+RgvsGp7jlFzz9hlE=" crossorigin="anonymous"></script>
+<script src="assets/map.js?v=dc8bacf87"></script>
+<script>
+  const guide = document.querySelector(".map-guide");
+  const layers = document.querySelector(".map-layers");
+  const narrow = window.matchMedia("(max-width: 680px)");
+  guide.open = !narrow.matches;
+  for (const panel of [guide, layers]) {
+    panel.addEventListener("toggle", () => {
+      if (narrow.matches && panel.open) (panel === guide ? layers : guide).open = false;
+    });
+  }
+  vodaMapa("mapa-cela", { full: true, layersPanel: document.getElementById("map-layers-content") });
+</script>
+</body>
+</html>

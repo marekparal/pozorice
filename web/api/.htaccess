@@ -1,0 +1,5 @@
+# Platí jen na Apache. Na IIS/nginx nastavte var_dir v config.php mimo složku webu.
+<FilesMatch "^config(\.example)?\.php$">
+    Require all denied
+</FilesMatch>
+RedirectMatch 404 ^.*/api/(var|lib)(/|$)

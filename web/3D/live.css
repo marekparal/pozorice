@@ -1,0 +1,3 @@
+#livePanel{border-bottom:1px solid #cad5c8;padding-bottom:8px;margin-bottom:8px}#livePanel>summary{font-weight:700;font-size:1.06rem;color:#193c30}#livePanel>label{display:block;margin-top:8px;font-size:13px}#livePanel p{font-size:12px;margin:4px 0}#livePanel input{accent-color:#285542}#liveClock{font-weight:650}#livePanel .hint{color:#596358;line-height:1.45}
+
+#liveMoon{display:inline-block;width:32px;height:32px;vertical-align:middle;margin-right:7px;background:#182239;border-radius:50%}

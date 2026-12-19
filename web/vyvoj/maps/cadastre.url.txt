@@ -1,0 +1,2 @@
+https://services.cuzk.gov.cz/wms/wms.asp
+Tiled request specification in ../map-data.json.

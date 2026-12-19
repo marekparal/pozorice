@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rozpočet Pozořic 2024–2026: kam jdou peníze</title>
+<meta name="description" content="Rozpočty městyse Pozořice na roky 2024, 2025 a 2026: plán a skutečnost, výdaje podle oblastí, příjmy, stavba školy, úvěry, dotace a smlouvy. Grafy z veřejných dat Ministerstva financí a z usnesení zastupitelstva.">
+<link rel="canonical" href="https://arcs.cz/pozorice/rozpocet/">
+<link rel="stylesheet" href="assets/rozpocet.css?v=2">
+<script src="assets/rozpocet.js?v=2" defer></script>
+<script src="assets/zaci.js?v=1" defer></script>
+<header><a href="../">Pozořice</a>　/　Rozpočet</header>
+<main>
+<div class="intro">
+  <div>
+    <small class="kicker">Městys Pozořice　/　Rozpočet 2024–2026</small>
+    <h1>Kam jdou peníze Pozořic</h1>
+    <p class="lead">Od jara 2025 se v Pozořicích staví nová část základní školy se sportovní halou. V roce 2026 tvoří stavba čtyři pětiny všech výdajů městyse. Tady jsou rozpočty, skutečné příjmy a výdaje, úvěry, dotace a smlouvy, které za tím stojí.</p>
+    <p class="byline">Přehled z veřejných dokumentů ·stav k 2. prosinci 2026</p>
+  </div>
+  <div class="kpis" aria-label="Hlavní čísla">
+    <div class="kpi"><span class="label">Výdaje 2026 do 31. 10.</span><span class="value">245,5 <span>mil. Kč</span></span><span class="sub">plán na celý rok 299,4 mil. Kč</span></div>
+    <div class="kpi"><span class="label">Z toho základní škola</span><span class="value">196,6 <span>mil. Kč</span></span><span class="sub">80 % výdajů do října</span></div>
+    <div class="kpi"><span class="label">Dluh k 30. 9. 2026</span><span class="value">80,2 <span>mil. Kč</span></span><span class="sub">na konci roku 2025 to bylo 2,3 mil. Kč</span></div>
+    <div class="kpi"><span class="label">Cena stavby školy</span><span class="value">300,6 <span>mil. Kč</span></span><span class="sub">bez DPH, po 4 dodatcích +2,9 %</span></div>
+  </div>
+</div>
+
+<nav class="toc" aria-label="Obsah">
+  <a href="#vyvoj">Sedm let</a><a href="#plan">Plán a skutečnost</a><a href="#vydaje">Výdaje</a><a href="#prijmy">Příjmy</a><a href="#skola">Škola</a><a href="#zaci">Žáci</a><a href="#dluh">Dluh a úspory</a><a href="#smlouvy">Smlouvy</a><a href="#spolky">Spolky</a><a href="#chysta">Chystá se</a><a href="#cteni">Jak číst čísla</a><a href="#zdroje">Zdroje</a>
+</nav>
+
+<section id="vyvoj">
+  <small class="kicker">01　/　Vývoj</small>
+  <h2>Sedm let v číslech</h2>
+  <p>V letech 2020–2024 utratil městys za rok 44 až 66 milionů korun a většinou vybral víc, než vydal. Úspory na účtech rostly. V roce 2025 začala stavba školy a v roce 2026 přišly největší platby: do konce října šlo z rozpočtu 245 milionů, víc než čtyřikrát tolik jako v průměrném roce 2020–2024 (55 mil. Kč).</p>
+  <p>Klepnutím na rok v grafu se otevře jeho detail: za co se platilo, odkud přišly peníze, na které oblasti šly a které smlouvy se ten rok schválily.</p>
+  <div class="card">
+    <ul class="legend" aria-hidden="true"><li><span class="key" style="background:var(--s1)"></span>Příjmy</li><li><span class="key" style="background:var(--s2)"></span>Výdaje</li></ul>
+    <div class="chart" id="ch-vyvoj" role="group" aria-label="Sloupcový graf příjmů a výdajů městyse Pozořice v letech 2020 až 2026, v milionech korun; klepnutím na rok se otevře detail"></div>
+    <p class="note">Skutečné příjmy a výdaje po konsolidaci (bez převodů mezi vlastními účty obce), v mil. Kč. Rok 2026 jen do 31. 10. Zdroj: Monitor státní pokladny.</p>
+    <div class="year-pick"><span class="label">Detail roku</span><div class="seg" id="f-detail-rok" role="group" aria-label="Detail roku"></div></div>
+    <div class="yd" id="rok-detail" hidden></div>
+    <details><summary>Tabulka</summary><div class="tablewrap" id="tb-vyvoj"></div></details>
+  </div>
+</section>
+
+<section id="plan">
+  <small class="kicker">02　/　Plán a skutečnost</small>
+  <h2>Co se plánovalo a co se stalo</h2>
+  <p>Každý rozpočet má tři podoby. <b>Schválený</b> přijímá zastupitelstvo v prosinci předchozího roku. Během roku ho mění <b>rozpočtová opatření</b> (v roce 2024 jich bylo 12, v roce 2025 13, v roce 2026 zatím 8) a vzniká <b>rozpočet po změnách</b>. <b>Skutečnost</b> je to, co opravdu přišlo a odešlo z účtů.</p>
+  <div class="card">
+    <ul class="legend" aria-hidden="true"><li><span class="key" style="background:var(--o1)"></span>Schválený rozpočet</li><li><span class="key" style="background:var(--o2)"></span>Po změnách</li><li><span class="key" style="background:var(--o3)"></span>Skutečnost</li></ul>
+    <div class="split">
+      <div><h3 style="margin-top:.2rem">Výdaje</h3><div class="chart" id="ch-plan-v" role="img" aria-label="Výdaje: schválený rozpočet, rozpočet po změnách a skutečnost v letech 2024 až 2026"></div></div>
+      <div><h3 style="margin-top:.2rem">Příjmy</h3><div class="chart" id="ch-plan-p" role="img" aria-label="Příjmy: schválený rozpočet, rozpočet po změnách a skutečnost v letech 2024 až 2026"></div></div>
+    </div>
+    <p class="note">V mil. Kč, společná osa pro oba grafy. Rok 2026: skutečnost do 31. 10.</p>
+    <details><summary>Tabulka</summary><div class="tablewrap" id="tb-plan"></div></details>
+  </div>
+  <ul>
+    <li><b>2024:</b> příjmy 92,2 mil. Kč proti schváleným 74,8 mil. Kč. Rozdíl vysvětluje hlavně jednorázové vypořádání vkladů u zkrachovalé Sberbank CZ ve výši 17,7 mil. Kč (<a href="https://www.pozorice.cz/files/pozorice/gallery/10410/66699d6e5d36b_RO-4-new.pdf">rozpočtové opatření 4/2024</a>). Výdaje 66,0 mil. Kč, 84 % rozpočtu po změnách.</li>
+    <li><b>2025:</b> schválený rozpočet stavbu školy skoro neobsahoval (12,5 mil. Kč na § 3119), opatřeními se zvedl na 84,8 mil. Kč. Skutečně se na § 3119 vydalo 59,8 mil. Kč, z toho 50,8 mil. Kč za stavby. Příjmy 113,2 mil. Kč, o 47 milionů víc proti schválenému rozpočtu: dotace (mimo jiné 11,3 mil. Kč na retenční nádrž Panská zahrada) a 19,2 mil. Kč od okolních obcí na školu.</li>
+    <li><b>2026:</b> první rozpočet se schodkem v řádu stovek milionů. Výdaje 292,9 mil. Kč, příjmy 86,6 mil. Kč. Rozdíl 206,3 mil. Kč měly pokrýt úvěr 120 mil. Kč, 30 mil. Kč z termínovaného vkladu a 61,3 mil. Kč z účtů; zároveň se splácí 5 mil. Kč starších úvěrů (<a href="https://www.pozorice.cz/files/pozorice/gallery/17938/693be3d429d7e_Schvaleny-ROZPOCET-MESTYSE-POZORICE-2026-9.12.2025.pdf">schválený rozpočet 2026</a>).</li>
+  </ul>
+</section>
+
+<div id="filtr-oblasti">
+<div class="filters" role="group" aria-label="Filtr pro výdaje a příjmy">
+  <span class="label">Rok</span>
+  <div class="seg" id="f-rok"><button type="button" data-rok="2024" aria-pressed="false">2024</button><button type="button" data-rok="2025" aria-pressed="false">2025</button><button type="button" data-rok="2026" aria-pressed="true">2026 do 31. 10.</button></div>
+  <label class="check"><input type="checkbox" id="f-bezskoly"> Výdaje bez školy</label>
+</div>
+
+<section id="vydaje">
+  <small class="kicker">03　/　Výdaje</small>
+  <h2>Na co obec platí</h2>
+  <p>Výdaje podle oblastí. Sloupek ukazuje, kolik se opravdu zaplatilo, svislá čárka rozpočet po změnách. Klepnutím na oblast se rozbalí jednotlivé paragrafy rozpočtu a klepnutím na paragraf položky, tedy za co se v něm platilo (mzdy, energie, opravy, stavby…), a smlouvy, které k němu patří. Škola v roce 2026 přerůstá všechno ostatní; zbytek je lépe vidět se zaškrtnutým „Výdaje bez školy“.</p>
+  <div class="card">
+    <ul class="legend" aria-hidden="true"><li><span class="key" style="background:var(--s2)"></span>Skutečnost</li><li><span class="key tick"></span>Rozpočet po změnách</li></ul>
+    <div class="chart" id="ch-oblasti" role="group" aria-label="Výdaje podle oblastí ve vybraném roce"></div>
+    <p class="note" id="nt-oblasti"></p>
+    <details><summary>Všechny paragrafy v tabulce</summary><div class="tablewrap" id="tb-oblasti"></div></details>
+  </div>
+  <ul>
+    <li><b>Dělnický dům</b> se účtuje u kultury (§ 3392). Proto má kultura v roce 2025 16,7 mil. Kč: 13,9 mil. Kč z toho byla přestavba pro mateřskou školu.</li>
+    <li><b>Voda 2024</b>: 10,1 mil. Kč stála retenční nádrž Panská zahrada (§ 2341). Státní fond životního prostředí ji v roce 2025 proplatil dotací 11,3 mil. Kč.</li>
+    <li><b>Hasiči 2026</b>: 11,7 mil. Kč je nová cisterna CAS 30 Tatra. Ministerstvo vnitra na ni přispělo 4 mil. Kč a kraj 1,9 mil. Kč.</li>
+  </ul>
+</section>
+
+<section id="prijmy">
+  <small class="kicker">04　/　Příjmy</small>
+  <h2>Odkud peníze přicházejí</h2>
+  <p>Páteří rozpočtu jsou <b>sdílené daně</b>: stát vybere DPH a daně z příjmů a část rozdělí obcím, hlavně podle počtu obyvatel. Pozořicím z nich přišlo 53 milionů v roce 2024 a 56 milionů v roce 2025. Daň z nemovitostí a místní poplatky dají dohromady kolem 7 milionů. Dotace a příspěvky okolních obcí jsou jednorázové a vážou se ke konkrétním stavbám.</p>
+  <div class="card">
+    <ul class="legend" aria-hidden="true"><li><span class="key" style="background:var(--s1)"></span>Skutečnost</li><li><span class="key tick"></span>Rozpočet po změnách</li></ul>
+    <div class="chart" id="ch-prijmy" role="group" aria-label="Příjmy podle druhu ve vybraném roce"></div>
+    <p class="note" id="nt-prijmy"></p>
+    <details><summary>Všechny položky příjmů v tabulce</summary><div class="tablewrap" id="tb-prijmy"></div></details>
+  </div>
+</section>
+</div>
+
+<section id="skola">
+  <small class="kicker">05　/　Škola pod lupou</small>
+  <h2>Rozšíření a modernizace základní školy</h2>
+  <p>Na místě zbouraného spojovacího krčku mezi školou a tělocvičnou vzniká přístavba s devíti odbornými učebnami a výtahem. Stará budova dostane čtyři nové třídy a sportovní hala plnou herní plochu s tribunou. Stavba má čtyři etapy (<a href="https://www.pozorice.cz/default/default/18742_pristavba-zs-pozorice">popis na webu městyse</a>). Na stavbu přispívají čtyři okolní obce: Sivice, Tvarožná, Viničné Šumice a Kovalovice.</p>
+  <div class="tablewrap" id="tb-etapy"></div>
+
+  <h3>Kolik stojí stavba</h3>
+  <p>Smlouvu o dílo se sdružením <b>IMOS + STAVOS</b> (IMOS Brno, a.s., a STAVOS Brno, a.s.) schválilo zastupitelstvo 12. května 2025 za 292,1 mil. Kč bez DPH. Čtyři dodatky s vícepracemi a méněpracemi cenu zvedly na <b>300,6 mil. Kč bez DPH</b>, tedy o 8,5 mil. Kč (+2,9 %). S 21% DPH by to bylo orientačně 363,7 mil. Kč.</p>
+  <div class="card">
+    <div class="chart" id="ch-cena" role="img" aria-label="Vývoj smluvní ceny stavby školy od smlouvy po dodatek číslo 4"></div>
+    <p class="note">Cena bez DPH v mil. Kč podle data schválení v zastupitelstvu. <b>Osa nezačíná nulou</b>, aby byly změny vidět; celkový nárůst je 2,9 %.</p>
+    <div class="tablewrap" id="tb-cena"></div>
+  </div>
+
+  <h3>Další smlouvy kolem školy</h3>
+  <div class="tablewrap" id="tb-skola-dalsi"></div>
+
+  <h3>Kdo to platí</h3>
+  <div class="facts" id="fa-dotace"></div>
+  <p>Kromě Modernizačního fondu má městys na 3. a 4. patro přístavby projekt z <b>IROP</b> (<i>ZŠ Pozořice – Zlepšení kvality a dostupnosti vzdělávání</i>, CZ.06.04.01/00/22_037/0003244). Výše této dotace na webu městyse uvedená není. Dotace se většinou vyplácejí až po zaplacení faktur, takže je obec musí předfinancovat. Do 31. 10. 2026 z Modernizačního fondu podle výkazů žádné peníze nepřišly.</p>
+  <p>Okolní obce se podle smlouvy z 12. 5. 2025 podílejí na „celkových nákladech projektu“ takto:</p>
+  <div class="card">
+    <div id="sb-podily" role="img" aria-label="Podíly obcí na nákladech školy"></div>
+    <ul class="legend" id="lg-podily" aria-hidden="true"></ul>
+    <p class="note">Zdroj: <a href="https://www.pozorice.cz/files/pozorice/gallery/8293/6839a35127cb8_Vypis-usneseni-19.ZM-12.5.2025.pdf">usnesení 170/ZM/3-2025</a>. Zda se podíly počítají z ceny před dotacemi, nebo po nich, výpis usnesení neuvádí. Okolní obce zatím poslaly 19,2 mil. Kč v roce 2025 a 7,0 mil. Kč do října 2026.</p>
+  </div>
+  <h3>Úvěry na školu</h3>
+  <div class="facts" id="fa-uvery"></div>
+  <p class="note" id="nt-uvery"></p>
+
+  <h3>Kolik už bylo zaplaceno</h3>
+  <div class="facts" id="fa-zaplaceno"></div>
+  <p class="note">Výdaje paragrafu 3119 (Ostatní záležitosti základního vzdělávání) podle Monitoru MF. Obsahují i běžný příspěvek škole na provoz, asi 6,5 až 7,5 mil. Kč ročně.</p>
+
+  <h3 id="zaci">Kolik dětí bude do školy chodit</h3>
+  <p>Škola je plná. Za dvanáct let se počet žáků zdvojnásobil, z 312 ve školním roce 2012/13 na 602 v roce 2024/25. Kapacita školy se v roce 2019 zvýšila z 500 na 600 žáků a od roku 2022/23 je naplněná na 99 až 100 %. Tříd je dvakrát tolik než před deseti lety: 34 místo 17.</p>
+  <div class="facts">
+    <div class="fact"><b class="big">602 žáků</b><span>ve školním roce 2024/25 při kapacitě 600; v roce 2012/13 jich bylo 312</span></div>
+    <div class="fact"><b class="big">53 dětí ročně</b><span>se narodilo v letech 2023–2025 v pěti obcích, které do školy posílají děti; v letech 2014–2019 to bylo 82 (−35 %)</span></div>
+    <div class="fact"><b class="big">kolem 570</b><span>žáků odhadem ještě ve školním roce 2030/31 (rozpětí 500–590)</span></div>
+    <div class="fact"><b class="big">390–460</b><span>žáků odhadem v roce 2035/36, zhruba jako v letech 2017–2019</span></div>
+  </div>
+  <p>Do 1. třídy chodí hlavně děti z Pozořic a Kovalovic. Sivice, Tvarožná a Viničné Šumice mají vlastní školu pro 1. stupeň a jejich žáci přecházejí do Pozořic od 6. třídy. V pěti obcích se v letech 2014–2019 rodilo průměrně 82 dětí ročně, od roku 2023 jen 53. V samotných Pozořicích se narodilo 10 dětí v roce 2023 a 12 v roce 2025, nejméně od roku 2002. Stejně klesá počet narozených v celém Jihomoravském kraji: z 13 594 v roce 2018 na 8 912 v roce 2025 (−34 %).</p>
+  <div class="card">
+    <div class="chart" id="ch-narozeni" role="img" aria-label="Živě narozené děti v Pozořicích, Kovalovicích, Sivicích, Tvarožné a Viničných Šumicích v letech 2000 až 2025"></div>
+    <ul class="legend" id="lg-narozeni" aria-hidden="true"></ul>
+    <p class="note">Živě narozené děti podle bydliště matky, ČSÚ. Čárkované čáry: průměr let 2014–2019 a 2023–2025. Dítě narozené v roce X jde do 1. třídy zhruba v září roku X + 6.</p>
+  </div>
+  <p>Úbytek narozených se ve škole projeví se zpožděním. Na 1. stupni začíná už teď: v roce 2029 půjdou do 1. třídy děti z roku 2023, kdy se v Pozořicích a Kovalovicích narodilo dohromady 14 dětí. Na 2. stupni ale budou ještě zhruba do školního roku 2033/34 silné ročníky narozené v letech 2013–2019. Počet žáků proto podle odhadu zůstane do roku 2030 blízko kapacity a teprve potom klesne. V polovině třicátých let může být ve škole o čtvrtinu až třetinu žáků méně než dnes.</p>
+  <div class="card">
+    <div class="chart" id="ch-zaci" role="img" aria-label="Žáci ZŠ Pozořice na 1. a 2. stupni od školního roku 2012/13 do 2024/25 a odhad do roku 2036/37, s kapacitou školy"></div>
+    <ul class="legend" id="lg-zaci" aria-hidden="true"></ul>
+    <p class="note">Žáci podle výročních zpráv školy, včetně žáků s cizím státním občanstvím; zpráva za rok 2025/26 zatím nevyšla. <b>Jak vzniká odhad:</b> 1. stupeň se počítá z dětí narozených v Pozořicích a Kovalovicích před 6 až 10 lety, 2. stupeň z dětí narozených ve všech pěti obcích před 11 až 14 lety. Žáků bývá víc, než se v obcích narodilo: v posledních třech letech na 1. stupni 1,41krát, na 2. stupni 1,16krát. Patří sem přistěhované rodiny (do Pozořic se v letech 2022–2025 přistěhovalo 445 lidí, nejvíc za čtvrt století), děti z jiných obcí a méně odchodů na víceletá gymnázia. Střední varianta počítá s poměrem posledních tří let, nízká s průměrem let 2014–2024, vysoká s rokem 2024. Pro děti, které se teprve narodí (1. stupeň od roku 2032), bere stejný počet narozených jako v letech 2023–2025. Je to hrubý odhad, ne prognóza; nová výstavba nebo změna školského obvodu ho mohou posunout. Hostěnice patřily do spádového obvodu do roku 2022/23, v odhadu nejsou.</p>
+    <details><summary>Čísla po letech</summary><div class="tablewrap" id="tb-zaci"></div></details>
+  </div>
+</section>
+
+<section id="dluh">
+  <small class="kicker">06　/　Dluh a úspory</small>
+  <h2>Z úspor na úvěr</h2>
+  <p>Před stavbou školy měl městys na účtech přes 90 milionů a dluh skoro splacený. V roce 2026 se poměr otočil: peníze na účtech klesly na 61 milionů a dluh vyskočil na 80 milionů. Dluh je tak vyšší než kdykoli od roku 2010, kdy Monitor začíná.</p>
+  <div class="card">
+    <ul class="legend" aria-hidden="true"><li><span class="key line" style="background:var(--s1)"></span>Peníze na účtech</li><li><span class="key line" style="background:var(--s2)"></span>Dluh (úvěry)</li></ul>
+    <div class="chart" id="ch-dluh" role="img" aria-label="Spojnicový graf dluhu a peněz na účtech městyse Pozořice v letech 2010 až 2026"></div>
+    <p class="note">Stav na konci roku v mil. Kč; rok 2026 k 30. 9. (poslední čtvrtletní rozvaha). Zdroj: Monitor státní pokladny.</p>
+    <details><summary>Tabulka</summary><div class="tablewrap" id="tb-dluh"></div></details>
+  </div>
+</section>
+
+<section id="smlouvy">
+  <small class="kicker">07　/　Smlouvy a zakázky</small>
+  <h2>Velké smlouvy 2024–2026</h2>
+  <p>Smlouvy, zakázky, úvěry a dotace, které schválilo zastupitelstvo nebo které jsou v registru smluv. Pozořice jako obec bez rozšířené působnosti nemusí své smlouvy do registru smluv vkládat (§ 3 odst. 2 písm. l) zákona o registru smluv). Hlídač státu proto v registru najde jen 13 smluv s Pozořicemi od roku 2019, většinu z nich zveřejnila protistrana. Hlavním zdrojem jsou tedy výpisy usnesení zastupitelstva. Klepnutím na řádek se ukáže průběh smlouvy včetně dodatků a paragraf rozpočtu, ve kterém se platby objevují.</p>
+  <div class="chips" id="f-skupina" role="group" aria-label="Filtr smluv">
+    <button type="button" data-sk="" aria-pressed="true">Vše</button><button type="button" data-sk="skola" aria-pressed="false">Škola</button><button type="button" data-sk="obec" aria-pressed="false">Ostatní stavby a nákupy</button><button type="button" data-sk="uver" aria-pressed="false">Úvěry</button><button type="button" data-sk="dotace" aria-pressed="false">Dotace</button>
+  </div>
+  <div class="tablewrap" id="tb-smlouvy"></div>
+  <p class="note">Bez DPH / s DPH podle toho, jak částku uvádí zdroj. U úvěrů a darů je uvedena celková částka. Údaje o soukromých osobách jsou vynechány.</p>
+</section>
+
+<section id="spolky">
+  <small class="kicker">08　/　Spolky</small>
+  <h2>Dotace spolkům v roce 2025</h2>
+  <p>Městys rozdělil spolkům, farnosti a sociálním službám 1,49 mil. Kč; podle závěrečného účtu 2025 byly vyúčtovány beze zbytku. Mimo to dal SK Pozořice 1,02 mil. Kč na nádrž pro zálivku hřiště a v roce 2026 dar 0,9 mil. Kč.</p>
+  <div class="card">
+    <div class="chart" id="ch-spolky" role="img" aria-label="Dotace z rozpočtu městyse jednotlivým spolkům v roce 2025"></div>
+    <p class="note">V tisících Kč. Zdroj: <a href="https://www.pozorice.cz/files/pozorice/gallery/14309/6a3cf67e7da95_Zaverecny-ucet-2025.pdf">závěrečný účet 2025</a>, kapitola 3.</p>
+  </div>
+</section>
+
+<section id="chysta">
+  <small class="kicker">09　/　Chystá se</small>
+  <h2>Co je v přípravě</h2>
+  <p>V prosinci 2024 schválilo zastupitelstvo projektovou přípravu dalších akcí s odhadem ceny celkem 120 mil. Kč (<a href="https://www.pozorice.cz/files/pozorice/gallery/8293/67694bc5a6443_Vypis-usneseni-16.ZM-10.12.2024.pdf">usnesení 154/ZM/6-2024</a>). Schválení přípravy ještě neznamená, že se akce postaví.</p>
+  <div class="card">
+    <div class="chart" id="ch-chysta" role="img" aria-label="Akce schválené k projektové přípravě a jejich odhadovaná cena"></div>
+    <p class="note">Odhad ceny díla v mil. Kč. V usnesení je dále Generel dešťové kanalizace na Jezerách (bez odhadu ceny).</p>
+  </div>
+  <ul>
+    <li><b>Koupě areálu se stavbou č. ev. 57</b> (pozemky p. č. 22/3, 23/1, 23/2 a 23/9): v květnu 2026 zastupitelstvo schválilo záměr koupě za nejvýše 30,5 mil. Kč, placený z úvěru. Kupní i úvěrová smlouva musí jít znovu před zastupitelstvo (<a href="https://www.pozorice.cz/files/pozorice/gallery/8293/6a47b1af2d7b8_Vypis-usneseni-26.zasedani-ZM-ze-dne-12.05.2026.pdf">usnesení 222/ZM/2-2026</a>).</li>
+    <li><b>Sportovní hala</b>: žádost o dotaci Národní sportovní agentury (program Regiony 2026) na dostavbu haly, obec přidá až 4 mil. Kč bez DPH (usnesení 212/ZM/8-2025).</li>
+    <li><b>Domy č. p. 249 a 250 V Zámku</b>: obec v květnu 2026 nevyužila dotaci MMR na projektovou přípravu dostupného bydlení (usnesení 225/ZM/2-2026).</li>
+    <li><b>Střednědobý výhled</b> rozpočtu na roky 2026–2028, zveřejněný u rozpočtu 2025, počítá s výdaji kolem 60 mil. Kč ročně a se stavbou školy ani novými úvěry ještě nepočítá. Byl schválen 10. 12. 2024, tedy před uzavřením smluv na školu (<a href="https://www.pozorice.cz/files/pozorice/gallery/14309/68f726b0b8656_Schvaleny-strednedoby-vyhled-pro-r.2026-2028-new.pdf">PDF</a>).</li>
+  </ul>
+</section>
+
+<section id="cteni">
+  <small class="kicker">10　/　Jak číst čísla</small>
+  <h2>Jak číst tato čísla</h2>
+  <ul>
+    <li><b>Konsolidace.</b> Obec převádí peníze mezi vlastními účty (například z termínovaného vkladu na běžný účet). Ve výkazu FIN 2-12 se takový převod objeví jako příjem i výdaj. V roce 2025 tak závěrečný účet ukazuje příjmy 463 mil. Kč, ale po odečtení 350 mil. Kč převodů jde o 113 mil. Kč. Grafy na této stránce používají čísla po konsolidaci.</li>
+    <li><b>Paragraf</b> (§) říká, na co peníze jdou (např. 3119 základní škola, 2212 silnice). <b>Položka</b> říká, jakým způsobem (např. 6121 stavby, 1211 DPH).</li>
+    <li><b>Bez DPH / s DPH.</b> Smlouvy o dílo se uvádějí bez DPH. Obec si DPH u školy obvykle odečíst nemůže, takže skutečně zaplatí cenu s daní. Částky s DPH spočítané na této stránce jsou orientační.</li>
+    <li><b>Rok 2026</b> ještě neskončil. Skutečnost je k 31. 10. 2026, dluh a peníze na účtech k 30. 9. 2026.</li>
+  </ul>
+  <h3>Co v dokumentech chybí</h3>
+  <ul>
+    <li>Výše dotace z IROP na školu.</li>
+    <li>Cena smlouvy o dílo na přestavbu mateřské školy v Dělnickém domě (HALATS s.r.o.) a na chodník u silnice II/383 (PORR a.s.). Výpisy usnesení je schvalují bez částky.</li>
+    <li>Závěrečný účet 2025 uvádí školní úvěry „80 mil. Kč a 20 mil. Kč“, usnesení 171/ZM/3-2025 80 a 40 mil. Kč.</li>
+    <li>Střednědobý výhled rozpočtu, který by zahrnoval školu a nové úvěry.</li>
+    <li>Plné znění smluv na školu (zhotovitel, úvěry, příspěvky obcí). Obec je zveřejňovat nemusí, lze o ně požádat podle zákona o svobodném přístupu k informacím.</li>
+  </ul>
+</section>
+
+<section id="zdroje">
+  <small class="kicker">11　/　Zdroje</small>
+  <h2>Zdroje</h2>
+  <ul class="sources">
+    <li><a href="https://monitor.statnipokladna.gov.cz/ucetni-jednotka/00282375/prehled">Monitor státní pokladny – Městys Pozořice (IČO 00282375)</a>: konsolidované příjmy a výdaje 2020–2026, dluh a peníze na účtech. Stáhnuto <span id="stazeno">2. 12. 2026</span>.</li>
+    <li><a href="https://monitor.statnipokladna.gov.cz/datovy-katalog/transakcni-data">Otevřená data Monitoru</a>, extrakt výkazu FIN 2-12 M za roky 2020–2025: rozpad paragrafů na položky (za co se v paragrafu platilo), bez převodů mezi vlastními účty (§ 6330).</li>
+    <li>Rozpočty: <a href="https://www.pozorice.cz/files/pozorice/gallery/10410/658067cfecc52_SCHVALENY-ROZPOCET-MESTYSE-POZORICE-2024.pdf">schválený 2024</a>, <a href="https://www.pozorice.cz/files/pozorice/gallery/14309/6772618a95027_ROZPOCET-MESTYSE-POZORICE-PRO-ROK-2025-web.pdf">2025</a>, <a href="https://www.pozorice.cz/files/pozorice/gallery/17938/693be3d429d7e_Schvaleny-ROZPOCET-MESTYSE-POZORICE-2026-9.12.2025.pdf">schválený 2026</a>; rozpočtová opatření na stránkách <a href="https://www.pozorice.cz/default/default/12324_rozpocet-a-rozpoctova-opatreni-2024">2024</a>, <a href="https://www.pozorice.cz/default/default/16567_rozpocet-a-rozpoctova-opatreni-2025">2025</a> a <a href="https://www.pozorice.cz/default/default/20446_rozpocet-a-rozpoctova-opatreni-2026">2026</a>.</li>
+    <li>Závěrečné účty <a href="https://www.pozorice.cz/files/pozorice/gallery/10410/6834366394199_Zaverecny-ucet-2024.pdf">2024</a> a <a href="https://www.pozorice.cz/files/pozorice/gallery/14309/6a3cf67e7da95_Zaverecny-ucet-2025.pdf">2025</a>, výkazy FIN 2-12 M <a href="https://www.pozorice.cz/files/pozorice/gallery/10410/67eaa431bf3d6_FIN-12-2024.pdf">2024</a> a <a href="https://www.pozorice.cz/files/pozorice/gallery/14309/6a27c24f68235_FIN-2-12-2025.pdf">2025</a>.</li>
+    <li><a href="https://www.pozorice.cz/default/default/9655_ze-zasedani-zastupitelstva">Výpisy usnesení zastupitelstva</a> 2023–2026 (odkazy na jednotlivá usnesení jsou v tabulce smluv).</li>
+    <li>Škola: <a href="https://www.pozorice.cz/default/default/18742_pristavba-zs-pozorice">stránka projektu</a>, <a href="https://www.pozorice.cz/files/pozorice/gallery/16920/697c606acc23a_Billboard-ModF-ENERG-ZS-v-Pozoricich-2-projekty-5100x2400-page-001.jpeg">tabule Modernizačního fondu</a>, <a href="https://www.pozorice.cz/files/pozorice/gallery/16920/697c606c541e9_2b-Publicita-WEB-page-001.jpeg">publicita IROP</a>, <a href="https://www.zspozorice.cz/2019/08/27/vyrocni-zpravy/">výroční zprávy ZŠ a MŠ Pozořice</a> 2012/13–2024/25 (počty žáků).</li>
+    <li>ČSÚ, otevřená data <a href="https://csu.gov.cz/produkty/spv_oby04_cr">Základní údaje o pohybu obyvatel podle obcí</a> (sada OBY01B01): živě narození, přistěhovalí a počet obyvatel 2000–2025. Odhad počtu žáků počítá skript <code>tools/build_zaci.py</code>.</li>
+    <li>Registr smluv přes <a href="https://www.hlidacstatu.cz/HledatSmlouvy?Q=ico%3A00282375">Hlídač státu</a>: smlouva SFŽP o dotaci na Panskou zahradu, technický dozor VUT, cisterna Tatra.</li>
+  </ul>
+  <p class="note">Data o rozpočtu se dají obnovit skriptem <code>tools/build_data.py</code>. Najdete-li chybu, napište mi. Související stránka: <a href="../voda/">Voda v krajině Pozořic</a>.</p>
+</section>
+</main>
+<footer><a href="../">Pozořice</a></footer>
+<div class="tip" id="tip" role="tooltip"></div>
+</html>

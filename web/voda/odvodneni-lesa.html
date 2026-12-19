@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kam teče déšť z lesa nad Jezerami? | Voda v krajině Pozořic</title>
+<meta name="description" content="3D animace na skutečném terénu nad Jezerami u Pozořic. Stejný déšť na svahu se dvěma cestami a s dnešní sítí. Odtok z lesa přepadá ze skutečného 3D terénu do průhledné krychle.">
+<link rel="canonical" href="https://arcs.cz/pozorice/voda/odvodneni-lesa.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Kam teče déšť z lesa nad Jezerami?">
+<meta property="og:description" content="Jeden skutečný svah nad Jezerami, dva stejné deště a odtok z lesa do průhledné krychle.">
+<meta property="og:url" content="https://arcs.cz/pozorice/voda/odvodneni-lesa.html">
+<meta name="theme-color" content="#234f43">
+<link rel="stylesheet" href="assets/style.css?v=9eee04de3">
+<link rel="stylesheet" href="assets/odvodneni-lesa.css?v=a4fd2fd2a">
+<script src="assets/nav.js?v=725930e6"></script>
+<script src="../3D/three.min.js" defer></script>
+<script src="assets/odvodneni-lesa.js?v=0873bac82" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Voda v krajině Pozořic</a></div></header>
+<main class="odvodneni">
+  <header class="uvod">
+    <a class="zpet" href="index.html#lesni-dest">← Lesní déšť a úvod</a>
+    <h1>Kam teče déšť z lesa nad Jezerami?</h1>
+    <p class="lead">Jeden skutečný svah nad Jezerami a dva stejné deště. Nejdřív potoky a dvě lesní cesty, potom dnešní síť. Sledujte, jak voda přepadá z krajiny do průhledné krychle.</p>
+  </header>
+
+  <section class="prehravac" aria-label="3D animace odtoku z lesa nad Jezerami">
+    <div class="scena-hlavicka"><h2 id="scena-nadpis">Potoky a dvě cesty</h2><div class="scena-akce"><span id="scena-cas">Před deštěm</span><button id="prehrat" type="button" disabled>▶ Přehrát</button></div></div>
+    <div class="scena" id="scena" aria-label="Jeden 3D pohled na svah nad Jezerami a průhlednou sběrnou krychli">
+      <div id="teren" class="teren"></div>
+      <div class="stitky" id="stitky">
+        <a id="stit-s3" class="stit" href="lesni-trasy/#S3" hidden>S3 · západní úvozy</a>
+        <span id="stit-potok" class="stit" hidden>Lesní potok</span>
+        <span id="stit-krychle" class="stit krychle" hidden>Odtok z lesa</span>
+      </div>
+      <p class="nacitani" id="stav" role="status">Načítám terén nad Jezerami…</p>
+    </div>
+    <div class="legenda">
+      <label class="prepinac"><input type="checkbox" id="popisky" checked disabled> Orientační popisky</label>
+      <a href="https://www.openstreetmap.org/?mlat=49.22960&amp;mlon=16.80152#map=16/49.22960/16.80152">Skutečný výřez v mapě ↗</a>
+      <span class="zdroj"><a href="https://ags.cuzk.gov.cz/arcgis2/rest/services/dmr5g/ImageServer">DMR 5G © ČÚZK</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a></span>
+    </div>
+    <div class="ovladani">
+      <label class="osa"><span class="sr-only">Poloha v animaci</span><input id="cas" type="range" min="0" max="69" step="0.05" value="0" disabled></label>
+      <output for="cas" id="hodiny">0:00</output>
+      <button id="pohled" type="button" class="reset" disabled>Výchozí pohled</button>
+    </div>
+    <div class="faze" aria-label="Fáze animace">
+      <button type="button" data-time="0" aria-pressed="true" disabled>Potoky a dvě cesty</button>
+      <button type="button" data-time="5" aria-pressed="false" disabled>První déšť</button>
+      <button type="button" data-time="29" aria-pressed="false" disabled>Přibývají cesty</button>
+      <button type="button" data-time="41" aria-pressed="false" disabled>Druhý déšť</button>
+      <button type="button" data-time="65" aria-pressed="false" disabled>Porovnání</button>
+    </div>
+    <p class="popis-faze" id="faze-popis">Les v Pozořicích severně od Jezer. Popiska S3 ukazuje západní úvozy, které jsou na mapě lesních tras.</p>
+  </section>
+
+  <section class="vysledek" aria-labelledby="odteklo">
+    <div><h2 id="odteklo">Odtok při stejném dešti</h2><p id="srazky">30 mm za 45 minut v každém scénáři</p></div>
+    <dl class="bilance">
+      <div><dt>Potoky a dvě cesty</dt><dd id="objem-bez">0 m³</dd></div>
+      <div><dt>Dnešní síť cest</dt><dd id="objem-cesty">—</dd></div>
+      <div><dt>Rozdíl po dvou hodinách</dt><dd id="rozdil">—</dd></div>
+    </dl>
+    <p class="model">Orientační model. Síla přepadu a rozdíl hladin v krychli jsou pro názornost zvýrazněné. Krychle nemá objemovou stupnici.</p>
+  </section>
+
+  <details class="metodika">
+    <summary>Území, zdroje a předpoklady modelu</summary>
+    <p>Zobrazeno je skutečné dílčí povodí o rozloze zhruba 57 hektarů severně od Jezer, včetně západních úvozů S3. Rozvodnice a odtokové směry jsou odvozené z reliéfu ČÚZK DMR 5G převzorkovaného na rastr 8 m. Čáry vodotečí a cest pocházejí z OpenStreetMap, koruny stromů jsou schematické.</p>
+    <p>Oba běhy používají současný výškopis a stejných 30 mm srážek za 45 minut. V prvním zůstávají dvě skutečné mapované cesty, ve druhém je aktivní celá zakreslená síť. Zářezy zůstávají součástí výškopisu. Na cestách model používá menší schopnost vsakování a rychlejší proudění po klesajících propojených úsecích.</p>
+    <p>Modelová infiltrační kapacita je 22 mm/h v lese a 4 mm/h ve stopě cesty. O skutečném vsakování, stavu příkopů, propustků a napojení cest by rozhodla pozorování po dešti. V animaci voda padá z okraje výřezu do krychle při odtoku z modelovaného povodí.</p>
+    <p><a href="lesni-trasy/#S3">Trasa S3 a okolí</a> · <a href="https://www.openstreetmap.org/?mlat=49.22421&amp;mlon=16.80520#map=17/49.22421/16.80520">Místo odtoku v mapě</a></p>
+  </details>
+  <noscript><p>Pro přehrávání 3D animace je potřeba zapnout JavaScript.</p></noscript>
+</main>
+<footer><div class="wrap"><b>Voda v krajině Pozořic</b><a href="lesni-dest.html">Interaktivní animace Lesní déšť</a></div></footer>
+</body>
+</html>
