@@ -1,6 +1,6 @@
 {
     "status": "ready",
-    "updatedAt": 1797673217,
+    "updatedAt": 1798463903,
     "events": [
         {
             "date": "2026-01-08",
@@ -319,6 +319,326 @@
         },
         {
             "date": "2026-12-30",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-01-13",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-01-14",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-01-21",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-01-27",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-02-10",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-02-11",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-02-18",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-02-24",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-03-04",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-03-10",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-03-11",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-03-18",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-03-24",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-04-01",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-04-07",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-04-08",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-04-15",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-04-21",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-04-29",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-05-05",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-05-06",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-05-13",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-05-19",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-05-27",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-06-02",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-06-03",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-06-10",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-06-16",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-06-24",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-06-30",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-07-01",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-07-08",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-07-14",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-07-15",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-07-22",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-07-28",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-07-29",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-08-05",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-08-11",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-08-12",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-08-19",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-08-25",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-08-26",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-09-02",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-09-08",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-09-16",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-09-22",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-09-23",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-09-30",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-10-06",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-10-14",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-10-20",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-10-21",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-10-28",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-11-03",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-11-11",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-11-17",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-11-18",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-11-25",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-12-01",
+            "kind": "paper",
+            "title": "Pozořice: svoz papíru"
+        },
+        {
+            "date": "2027-12-15",
+            "kind": "plastic",
+            "title": "Pozořice: svoz plastu"
+        },
+        {
+            "date": "2027-12-16",
+            "kind": "mixed",
+            "title": "Pozořice: svoz směsného odpadu"
+        },
+        {
+            "date": "2027-12-23",
+            "kind": "bio",
+            "title": "Pozořice: svoz bioodpadu"
+        },
+        {
+            "date": "2027-12-29",
             "kind": "paper",
             "title": "Pozořice: svoz papíru"
         }
